@@ -1,11 +1,75 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-11-28T07:40:41.428212+00:00",
+  "generatedAt": "2026-11-28T19:57:06.297798+00:00",
   "total": 114,
   "sources": [
     "RSS",
     "OpenAlex"
   ],
   "papers": [
+    {
+      "id": "rss-18068a57d683",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation",
+      "authors": "Medical Xpress",
+      "abstract": "A common cold can quickly trigger an asthma episode, with respiratory viruses such as rhinovirus being among the most common culprits. During these viral flare-ups, levels of G-CSF (granulocyte colony-stimulating factor) rise in the body. This growth factor protein regulates the production, release and survival of neutrophils, a type of white blood cell that helps fight infections. A recent study investigated how the single protein G-CSF acts as a master driver of severe lung inflammation during viral asthma flare-ups and whether blocking it could lead to a powerful new treatment.",
+      "date": "2026-11-28",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-11-common-cold-trigger-asthma-flare.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "common",
+        "asthma",
+        "protein",
+        "cold",
+        "trigger",
+        "single",
+        "inflammation",
+        "during"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-11-28T19:57:06.091023+00:00"
+    },
+    {
+      "id": "rss-ddb3d5ea6d0f",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "The hippocampus helps people infer new relationships from familiar patterns, experiments suggest",
+      "authors": "Medical Xpress",
+      "abstract": "When trying to understand a new situation or scenario, humans usually try to work out connections between the different elements involved. If they recognize a familiar pattern, they can use mental connections established from past experiences to guide their interpretation and decisions.",
+      "date": "2026-11-28",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-11-hippocampus-people-infer-relationships-familiar.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "familiar",
+        "connections",
+        "they",
+        "hippocampus",
+        "helps",
+        "people",
+        "infer",
+        "relationships"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-11-28T19:57:06.091196+00:00"
+    },
     {
       "id": "rss-5406ccb3706b",
       "discipline": "clinical",
@@ -36,7 +100,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.782116+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.091391+00:00"
     },
     {
       "id": "rss-043a9a2b8fe8",
@@ -68,7 +132,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.782299+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.091536+00:00"
     },
     {
       "id": "rss-5a31ddfbb7a3",
@@ -100,7 +164,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.782467+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.091677+00:00"
     },
     {
       "id": "rss-d7db61356717",
@@ -132,7 +196,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.782630+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.091818+00:00"
     },
     {
       "id": "rss-6396f87caa86",
@@ -164,7 +228,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.782843+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.091973+00:00"
     },
     {
       "id": "rss-45d0ba0d2fe2",
@@ -196,7 +260,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.782986+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.092099+00:00"
     },
     {
       "id": "rss-b2b882a8d5c2",
@@ -228,7 +292,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.783194+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.092278+00:00"
     },
     {
       "id": "rss-c537eb1acb6d",
@@ -260,7 +324,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.783347+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.092426+00:00"
     },
     {
       "id": "rss-52162bd58be5",
@@ -292,7 +356,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.783495+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.092561+00:00"
     },
     {
       "id": "rss-e89544f10382",
@@ -324,7 +388,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.783652+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.092701+00:00"
     },
     {
       "id": "rss-8f07bc1fb812",
@@ -356,7 +420,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.783833+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.092844+00:00"
     },
     {
       "id": "rss-f6b19069c578",
@@ -388,71 +452,71 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.783975+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.092964+00:00"
     },
     {
-      "id": "rss-96725c8cc184",
-      "discipline": "clinical",
+      "id": "rss-1a145bed5cc6",
+      "discipline": "cs",
       "type": "news",
-      "title": "Does drinking raw milk actually deliver extra health benefits? Here's the science",
-      "authors": "Medical Xpress",
-      "abstract": "The popularity of raw milk in Google searches and Instagram post topics has soared over the past 10 years, spurred on by influencers claiming there are benefits to consuming raw milk.",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "authors": "TechCrunch AI",
+      "abstract": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
       "date": "2026-11-28",
       "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-raw-extra-health-benefits-science.html",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "milk",
-        "benefits",
-        "does",
-        "drinking",
-        "actually",
-        "deliver",
-        "extra",
-        "health"
+        "openai",
+        "countersuit",
+        "apple",
+        "accuses",
+        "unlawfully",
+        "pressuring",
+        "vendors",
+        "after"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.784121+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.115512+00:00"
     },
     {
-      "id": "rss-9e4fd8cdfe01",
-      "discipline": "clinical",
+      "id": "rss-d4dcee6eeeb8",
+      "discipline": "cs",
       "type": "news",
-      "title": "Got a frozen shoulder? It could be due to your blood sugar and genes",
-      "authors": "Medical Xpress",
-      "abstract": "Frozen shoulder can develop seemingly out of nowhere. One day your shoulder feels uncomfortable. A few months later, even putting on a coat or reaching into a cupboard can be difficult. Research on blood sugar offers a clue to why some people are more likely to develop it, particularly those living with diabetes.",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "authors": "TechCrunch AI",
+      "abstract": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
       "date": "2026-11-28",
       "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-frozen-shoulder-due-blood-sugar.html",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "shoulder",
-        "frozen",
-        "your",
-        "blood",
-        "sugar",
-        "develop",
-        "could",
-        "genes"
+        "sakana",
+        "homegrown",
+        "japan",
+        "says",
+        "about",
+        "more",
+        "than",
+        "national"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.784281+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.115646+00:00"
     },
     {
       "id": "rss-fec441c97930",
@@ -484,7 +548,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.855550+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.115750+00:00"
     },
     {
       "id": "rss-ab27bfd4b05f",
@@ -516,7 +580,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.855738+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.115853+00:00"
     },
     {
       "id": "openalex-006d5aadaa68",
@@ -548,7 +612,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.721437+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.003737+00:00"
     },
     {
       "id": "openalex-b11d43e8145b",
@@ -580,7 +644,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.721530+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.004027+00:00"
     },
     {
       "id": "rss-bcb685c51e7b",
@@ -612,7 +676,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.855866+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.115951+00:00"
     },
     {
       "id": "rss-7ae288618b0f",
@@ -644,7 +708,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.855976+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.116041+00:00"
     },
     {
       "id": "rss-41f98a0fcf85",
@@ -676,7 +740,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.856087+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.116140+00:00"
     },
     {
       "id": "rss-2963bd215a19",
@@ -708,7 +772,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.856211+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.116246+00:00"
     },
     {
       "id": "rss-30524168351b",
@@ -740,7 +804,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.856322+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.116359+00:00"
     },
     {
       "id": "rss-2bc2686cbeba",
@@ -772,7 +836,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.856436+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.116466+00:00"
     },
     {
       "id": "rss-dd65f3c0311b",
@@ -804,7 +868,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.856598+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.116608+00:00"
     },
     {
       "id": "rss-c025d44341ed",
@@ -836,7 +900,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.856706+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.116695+00:00"
     },
     {
       "id": "rss-7656693acbc4",
@@ -868,7 +932,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.856820+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.116795+00:00"
     },
     {
       "id": "rss-267ad8bc96ad",
@@ -900,71 +964,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.856982+00:00"
-    },
-    {
-      "id": "rss-f68996a7c83b",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-      "authors": "TechCrunch AI",
-      "abstract": "It's a remarkable stance for a company that spent the last two weeks finding out what happens without its founder.",
-      "date": "2026-11-24",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "jensen",
-        "huang",
-        "still",
-        "thinks",
-        "succession",
-        "plan",
-        "creates",
-        "unnecessary"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.857083+00:00"
-    },
-    {
-      "id": "rss-8658d5cd83de",
-      "discipline": "cs",
-      "type": "news",
-      "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-      "authors": "TechCrunch AI",
-      "abstract": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
-      "date": "2026-11-24",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "all-hands",
-        "meeting",
-        "jensen",
-        "huang",
-        "thanks",
-        "white",
-        "house",
-        "says"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.857194+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.116936+00:00"
     },
     {
       "id": "rss-18f6fe74a977",
@@ -996,7 +996,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.971076+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.148016+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1028,7 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:41.189760+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.188888+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1060,7 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:41.190555+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.189640+00:00"
     },
     {
       "id": "rss-b32ac07624da",
@@ -1092,7 +1092,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.971201+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.148125+00:00"
     },
     {
       "id": "rss-0b0fc91a6fe7",
@@ -1124,7 +1124,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.971325+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.148232+00:00"
     },
     {
       "id": "rss-8f43ebd24f86",
@@ -1156,7 +1156,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:41.190872+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.189907+00:00"
     },
     {
       "id": "rss-1be0c8be1e90",
@@ -1188,7 +1188,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:41.191022+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.190043+00:00"
     },
     {
       "id": "rss-221852fdc1d5",
@@ -1220,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.971446+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.148357+00:00"
     },
     {
       "id": "rss-919b9e2571a0",
@@ -1252,7 +1252,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.971553+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.148456+00:00"
     },
     {
       "id": "rss-ed058fad0abe",
@@ -1284,7 +1284,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.971660+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.148552+00:00"
     },
     {
       "id": "rss-14aaaf5d0ed3",
@@ -1316,7 +1316,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:41.191167+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.190181+00:00"
     },
     {
       "id": "rss-38f03c05cd46",
@@ -1348,7 +1348,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.971794+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.148654+00:00"
     },
     {
       "id": "rss-3a9a5bd5a16e",
@@ -1380,7 +1380,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.971905+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.148752+00:00"
     },
     {
       "id": "rss-d64bb8f2ab80",
@@ -1412,7 +1412,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.972005+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.148848+00:00"
     },
     {
       "id": "rss-ba4aafa8c0e1",
@@ -1444,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.972103+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.148940+00:00"
     },
     {
       "id": "rss-d75f12a13840",
@@ -1476,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.972198+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.149042+00:00"
     },
     {
       "id": "rss-226d0308c9bb",
@@ -1508,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.972299+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.149144+00:00"
     },
     {
       "id": "rss-a3318adbd022",
@@ -1540,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.972394+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.149233+00:00"
     },
     {
       "id": "rss-319b5da90ee2",
@@ -1572,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:40.972494+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.149348+00:00"
     },
     {
       "id": "rss-00819e71329f",
@@ -1604,7 +1604,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:41.191274+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.190285+00:00"
     },
     {
       "id": "rss-52c6da3b3f36",
@@ -1636,7 +1636,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:41.191395+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.190420+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1668,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.313594+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.305964+00:00"
     },
     {
       "id": "rss-ee3b71fee41a",
@@ -1700,7 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:41.191606+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.190620+00:00"
     },
     {
       "id": "rss-948f337f76fa",
@@ -1732,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:41.191775+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.190767+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1760,11 +1760,11 @@ window.LIVE_FEED_DATA = {
         "Information and Cyber Security"
       ],
       "readTime": "2 min",
-      "citedBy": 516,
+      "citedBy": 517,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.511523+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.219235+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -1796,7 +1796,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.191013+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.613952+00:00"
     },
     {
       "id": "rss-36da62e14d67",
@@ -1828,7 +1828,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:41.192241+00:00"
+      "_retrievedAt": "2026-11-28T19:57:06.191177+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -1860,7 +1860,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.189908+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.612895+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -1892,7 +1892,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.311889+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.304365+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -1924,7 +1924,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.190323+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.613280+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -1956,7 +1956,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.312910+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.305328+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -1988,7 +1988,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.513258+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.220812+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2020,7 +2020,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.188639+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.611785+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2052,7 +2052,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.720308+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.002726+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2084,7 +2084,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.312380+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.304821+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2116,7 +2116,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.720065+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.002515+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2148,7 +2148,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.313152+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.305555+00:00"
     },
     {
       "id": "openalex-e93dd4d183a9",
@@ -2176,11 +2176,11 @@ window.LIVE_FEED_DATA = {
         "Natural Language Processing Techniques"
       ],
       "readTime": "1 min",
-      "citedBy": 242,
+      "citedBy": 243,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.514362+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.221820+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2212,7 +2212,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.310847+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.303409+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2240,43 +2240,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 1095,
+      "citedBy": 1102,
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.510912+00:00"
-    },
-    {
-      "id": "openalex-7a98c2b5c551",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Distant lymph nodes compensate for resected tumor-draining lymph nodes during cancer immunotherapy",
-      "authors": "Lutz Menzel, Hengbo Zhou, James W. Baish, Meghan J. O’Melia, Laurel B. Darragh, Derek N Effiom",
-      "abstract": "Surgical removal of tumor-draining lymph nodes (tdLNs) is commonly performed in cancer patients. Here, we investigated whether immune checkpoint blockade (ICB) responses persist after resection of tdLNs, important sites for the initiation and maintenance of anti-cancer immunity. Melanoma patients remained responsive to programmed death 1 (PD-1) blockade after regional LN dissection. Similarly, ICB efficacy persisted after tdLN resection in orthotopic murine melanoma and mammary carcinoma models. Following tdLN removal, interstitial fluid containing soluble antigen was diverted through interstitial spaces across lymphosome boundaries to distant LNs, wherein cancer-derived antigen was acquired and presented to T cells by LN-resident type I conventional dendritic cells. These responses persisted after primary tumor resection and supported ICB-induced systemic immunity. Locoregional deliv...",
-      "date": "2026-10-01",
-      "year": 2026,
-      "journal": "Immunity",
-      "source": "Immunity",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1016/j.immuni.2026.09.009",
-      "doi": "10.1016/j.immuni.2026.09.009",
-      "pdfUrl": "https://doi.org/10.1016/j.immuni.2026.09.009",
-      "keywords": [
-        "Lymph",
-        "Cancer immunotherapy",
-        "Immunotherapy",
-        "Cancer",
-        "Medicine",
-        "Cancer Immunotherapy and Biomarkers",
-        "Immunotherapy and Immune Responses",
-        "T-cell and B-cell Immunology"
-      ],
-      "readTime": "1 min",
-      "citedBy": 17,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.721757+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.218649+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2308,7 +2276,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.311589+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.304089+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2336,11 +2304,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 749,
+      "citedBy": 752,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.511182+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.218919+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2368,11 +2336,11 @@ window.LIVE_FEED_DATA = {
         "Software Engineering Research"
       ],
       "readTime": "1 min",
-      "citedBy": 516,
+      "citedBy": 517,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.511784+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.219478+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2404,7 +2372,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.512251+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.219895+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2432,11 +2400,11 @@ window.LIVE_FEED_DATA = {
         "Ethics and Social Impacts of AI"
       ],
       "readTime": "1 min",
-      "citedBy": 331,
+      "citedBy": 332,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.513046+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.220622+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2452,7 +2420,7 @@ window.LIVE_FEED_DATA = {
       "sourceApi": "OpenAlex",
       "url": "https://proceedings.mlr.press/v306/qu26a.html",
       "doi": "10.48550/arxiv.2602.11139",
-      "pdfUrl": "https://arxiv.org/pdf/2602.11139",
+      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/qu26a/qu26a.pdf",
       "keywords": [
         "Softmax function",
         "Computer science",
@@ -2464,11 +2432,11 @@ window.LIVE_FEED_DATA = {
         "Neural Networks and Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 265,
+      "citedBy": 266,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.513696+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.221190+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2496,11 +2464,11 @@ window.LIVE_FEED_DATA = {
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 224,
+      "citedBy": 229,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.514593+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.222028+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2532,7 +2500,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.188933+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.612024+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2564,7 +2532,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.310166+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.302781+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2580,7 +2548,7 @@ window.LIVE_FEED_DATA = {
       "sourceApi": "OpenAlex",
       "url": "https://proceedings.mlr.press/v306/han26v.html",
       "doi": "10.48550/arxiv.2406.14399",
-      "pdfUrl": "https://arxiv.org/pdf/2406.14399",
+      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/han26v/han26v.pdf",
       "keywords": [
         "Benchmark (surveying)",
         "Scale (ratio)",
@@ -2596,7 +2564,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.310633+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.303208+00:00"
     },
     {
       "id": "openalex-be9ca80f43dd",
@@ -2628,7 +2596,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.313824+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.306159+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2660,7 +2628,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.187338+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.610688+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2692,7 +2660,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.712176+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.995068+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -2724,7 +2692,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.719653+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.002142+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -2756,7 +2724,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.719870+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.002335+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -2788,7 +2756,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.187617+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.610937+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -2820,7 +2788,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.310412+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.303006+00:00"
     },
     {
       "id": "openalex-4eeff6704837",
@@ -2852,7 +2820,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.313382+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.305772+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -2884,7 +2852,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.721039+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.003381+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -2916,7 +2884,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.189168+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.612236+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -2944,11 +2912,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 369,
+      "citedBy": 371,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.512530+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.220144+00:00"
     },
     {
       "id": "openalex-ee7054085a86",
@@ -2976,11 +2944,11 @@ window.LIVE_FEED_DATA = {
         "Multimodal Machine Learning Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 252,
+      "citedBy": 254,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.513926+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.221418+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3008,11 +2976,11 @@ window.LIVE_FEED_DATA = {
         "Probability and Statistical Research"
       ],
       "readTime": "1 min",
-      "citedBy": 246,
+      "citedBy": 247,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.514095+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.221577+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3044,7 +3012,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.720837+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.003189+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3076,7 +3044,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.311053+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.303605+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3108,7 +3076,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.312151+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.304610+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3140,7 +3108,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.719150+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.001692+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3168,11 +3136,11 @@ window.LIVE_FEED_DATA = {
         "T-cell and B-cell Immunology"
       ],
       "readTime": "1 min",
-      "citedBy": 58,
+      "citedBy": 59,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.187899+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.611125+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3200,11 +3168,11 @@ window.LIVE_FEED_DATA = {
         "Cardiac Ischemia and Reperfusion"
       ],
       "readTime": "21 min",
-      "citedBy": 65,
+      "citedBy": 67,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.716097+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.999012+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3232,11 +3200,11 @@ window.LIVE_FEED_DATA = {
         "Cardiovascular and exercise physiology"
       ],
       "readTime": "19 min",
-      "citedBy": 61,
+      "citedBy": 62,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.718823+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.001391+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3264,11 +3232,11 @@ window.LIVE_FEED_DATA = {
         "Robot Manipulation and Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 420,
+      "citedBy": 422,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.512044+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.219713+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3300,7 +3268,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.190534+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.613524+00:00"
     },
     {
       "id": "openalex-26237de6c6dd",
@@ -3328,11 +3296,11 @@ window.LIVE_FEED_DATA = {
         "Single-cell and spatial transcriptomics"
       ],
       "readTime": "1 min",
-      "citedBy": 47,
+      "citedBy": 48,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.188153+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.611352+00:00"
     },
     {
       "id": "openalex-506180faa30c",
@@ -3364,7 +3332,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.189416+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.612471+00:00"
     },
     {
       "id": "openalex-5d6d48b88b97",
@@ -3396,7 +3364,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.190116+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.613088+00:00"
     },
     {
       "id": "openalex-50c318e007c8",
@@ -3424,11 +3392,11 @@ window.LIVE_FEED_DATA = {
         "Robotic Locomotion and Control"
       ],
       "readTime": "1 min",
-      "citedBy": 364,
+      "citedBy": 368,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.512802+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.220401+00:00"
     },
     {
       "id": "openalex-df09ae142fc6",
@@ -3456,11 +3424,43 @@ window.LIVE_FEED_DATA = {
         "Chromatin Remodeling and Cancer"
       ],
       "readTime": "1 min",
-      "citedBy": 19,
+      "citedBy": 20,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.190754+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.613721+00:00"
+    },
+    {
+      "id": "openalex-9848aacf7bb1",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "A compendium of next-generation patient-derived models for diverse cancers",
+      "authors": "Dina ElHarouni, Mushriq Al‐Jazrawe, Seongmin Choi, Merve Dede, Toshinori Hinoue, Sean A. Misek",
+      "abstract": "The development of new therapeutics and the validation of pathogenetic cancer mechanisms require representative laboratory models1,2. However, existing collections represent only a fraction of the diversity observed in human cancer2-4. Recent technologies have enabled efficient in vitro model derivation (for example, tumour organoids)5. However, whether these maintain essential properties of patient tumours during long-term expansion has not been systematically investigated. Here we present results of a large-scale international programme-the Human Cancer Models Initiative-which involved the generation of a resource of 665 next-generation models from 2,780 donors with 25 cancer types and integrated tumour-model whole genome, exome, methylome and transcriptome analyses. The resource provides 522 models with comprehensive clinical data, 153 models of rare cancers and 71 models from part...",
+      "date": "2026-08-05",
+      "year": 2026,
+      "journal": "Nature",
+      "source": "Nature",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1038/s41586-026-10806-y",
+      "doi": "10.1038/s41586-026-10806-y",
+      "pdfUrl": "https://doi.org/10.1038/s41586-026-10806-y",
+      "keywords": [
+        "Computational biology",
+        "Compendium",
+        "Epigenetics",
+        "Cancer",
+        "Transcriptome",
+        "Cancer Genomics and Diagnostics",
+        "Cancer Cells and Metastasis",
+        "Chromatin Remodeling and Cancer"
+      ],
+      "readTime": "1 min",
+      "citedBy": 18,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-11-28T19:57:01.003944+00:00"
     },
     {
       "id": "openalex-8f980c3bafcc",
@@ -3492,7 +3492,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.311264+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.303800+00:00"
     },
     {
       "id": "openalex-838b1babffe0",
@@ -3524,7 +3524,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:34.513468+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.220987+00:00"
     },
     {
       "id": "openalex-23e74f3e558d",
@@ -3556,7 +3556,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.720555+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.002938+00:00"
     },
     {
       "id": "openalex-22d15dc3d4da",
@@ -3584,11 +3584,11 @@ window.LIVE_FEED_DATA = {
         "Genetic Associations and Epidemiology"
       ],
       "readTime": "1 min",
-      "citedBy": 47,
+      "citedBy": 48,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.188379+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.611555+00:00"
     },
     {
       "id": "openalex-64bfea83b2bd",
@@ -3616,11 +3616,11 @@ window.LIVE_FEED_DATA = {
         "Cancer Genomics and Diagnostics"
       ],
       "readTime": "1 min",
-      "citedBy": 35,
+      "citedBy": 36,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:35.189698+00:00"
+      "_retrievedAt": "2026-11-28T19:57:00.612709+00:00"
     },
     {
       "id": "openalex-7d24a7f15d87",
@@ -3652,7 +3652,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-28T07:40:36.312605+00:00"
+      "_retrievedAt": "2026-11-28T19:57:01.305025+00:00"
     }
   ]
 };
