@@ -1,11 +1,43 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-11-29T07:18:05.070567+00:00",
+  "generatedAt": "2026-11-29T20:26:54.080874+00:00",
   "total": 114,
   "sources": [
     "RSS",
     "OpenAlex"
   ],
   "papers": [
+    {
+      "id": "rss-c77cfb0e1131",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Thousands of training trials reveal how motor skills improve beyond initial gains",
+      "authors": "Medical Xpress",
+      "abstract": "Learning to move in unfamiliar conditions, for instance while using a new tool or after a physical injury, often involves a trial-and-error process. This learning can be done via sensorimotor adaptation, which entails adjusting movements based on information gathered via the senses.",
+      "date": "2026-11-29",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-11-thousands-trials-reveal-motor-skills.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "learning",
+        "thousands",
+        "training",
+        "trials",
+        "reveal",
+        "motor",
+        "skills",
+        "improve"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-11-29T20:26:53.509278+00:00"
+    },
     {
       "id": "rss-18068a57d683",
       "discipline": "clinical",
@@ -36,7 +68,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.380886+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.509561+00:00"
     },
     {
       "id": "rss-ddb3d5ea6d0f",
@@ -68,7 +100,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.381085+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.509759+00:00"
     },
     {
       "id": "rss-5406ccb3706b",
@@ -100,7 +132,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.381291+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.510005+00:00"
     },
     {
       "id": "rss-043a9a2b8fe8",
@@ -132,7 +164,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.381447+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.510183+00:00"
     },
     {
       "id": "rss-5a31ddfbb7a3",
@@ -164,7 +196,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.381601+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.510366+00:00"
     },
     {
       "id": "rss-d7db61356717",
@@ -196,7 +228,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.381756+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.510550+00:00"
     },
     {
       "id": "rss-6396f87caa86",
@@ -228,7 +260,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.381941+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.510757+00:00"
     },
     {
       "id": "rss-45d0ba0d2fe2",
@@ -260,7 +292,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.382082+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.510961+00:00"
     },
     {
       "id": "rss-b2b882a8d5c2",
@@ -292,7 +324,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.382280+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.511206+00:00"
     },
     {
       "id": "rss-c537eb1acb6d",
@@ -324,7 +356,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.382423+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.511380+00:00"
     },
     {
       "id": "rss-52162bd58be5",
@@ -356,7 +388,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.382565+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.511553+00:00"
     },
     {
       "id": "rss-e89544f10382",
@@ -388,7 +420,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.382719+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.511740+00:00"
     },
     {
       "id": "rss-8f07bc1fb812",
@@ -420,39 +452,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.382896+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.511969+00:00"
     },
     {
-      "id": "rss-f6b19069c578",
-      "discipline": "clinical",
+      "id": "rss-294bec55f3d3",
+      "discipline": "cs",
       "type": "news",
-      "title": "No, eating celery won't make you lose weight. How we fell for the myth of negative calories",
-      "authors": "Medical Xpress",
-      "abstract": "Back in my early days as a dietitian, I used to hear about the miracle properties of celery.",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "authors": "TechCrunch AI",
+      "abstract": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
       "date": "2026-11-29",
       "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-celery-wont-weight-fell-myth.html",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "celery",
-        "eating",
-        "make",
-        "lose",
-        "weight",
-        "fell",
-        "myth",
-        "negative"
+        "rocket",
+        "indian",
+        "rival",
+        "lovable",
+        "replit",
+        "shutting",
+        "down",
+        "backed"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.383029+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.553298+00:00"
     },
     {
       "id": "rss-3797a8ece65b",
@@ -484,7 +516,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.483407+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.553477+00:00"
     },
     {
       "id": "rss-1a145bed5cc6",
@@ -516,7 +548,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.483555+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.553607+00:00"
     },
     {
       "id": "rss-d4dcee6eeeb8",
@@ -548,7 +580,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.483669+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.553732+00:00"
     },
     {
       "id": "rss-fec441c97930",
@@ -580,7 +612,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.483777+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.553898+00:00"
     },
     {
       "id": "rss-ab27bfd4b05f",
@@ -612,7 +644,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.483907+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.554031+00:00"
     },
     {
       "id": "openalex-006d5aadaa68",
@@ -620,7 +652,7 @@ window.LIVE_FEED_DATA = {
       "type": "paper",
       "title": "Recomendaciones para diagnóstico y tratamiento del cáncer de colon y recto en México",
       "authors": "Laura Torrecillas-Torres, María G. Cervantes-Sánchez, Ignacio Adame-González, Leticia Bornstein-Quevedo, Germán Calderillo-Ruiz, Eduardo Cárdenas-Cárdenas",
-      "abstract": "ARTÍCULO ESPECIAL ResumenEl cáncer colorrectal (CCR) es la tercera causa mundial de muerte y afecta principalmente a mayores de 50 años, aunque en los últimos años se ha detectado un aumento de la incidencia en menores de esta edad.En el CCR es muy importante la prevención, la detección y tratamiento precoces con el fin de limitar su evolución.Los avances científicos y técnicos ocurridos en los últimos años han propiciado la elaboración de recomendaciones para el diagnóstico y tratamiento del CCR aplicables a la población mexicana y realizadas por un grupo de expertos mexicanos de todas las áreas implicadas en el cuidado de estos pacientes.A continuación, se presentan las recomendaciones del panel multidisciplinario mexicano de expertos en CCR.",
+      "abstract": "ARTÍCULO ESPECIAL ResumenEl cáncer colorrectal (CCR) es la tercera causa mundial de muerte y afecta principalmente a mayores de 50 años, aunque en los últimos años se ha detectado un aumento de la incidencia en menores de esta edad. En el CCR es muy importante la prevención, la detección y tratamiento precoces con el fin de limitar su evolución. Los avances científicos y técnicos ocurridos en los últimos años han propiciado la elaboración de recomendaciones para el diagnóstico y tratamiento del CCR aplicables a la población mexicana y realizadas por un grupo de expertos mexicanos de todas las áreas implicadas en el cuidado de estos pacientes.A continuación, se presentan las recomendaciones del panel multidisciplinario mexicano de expertos en CCR.",
       "date": "2026-11-25",
       "year": 2026,
       "journal": "Gaceta Mexicana de Oncología",
@@ -644,7 +676,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:59.480386+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.099736+00:00"
     },
     {
       "id": "openalex-b11d43e8145b",
@@ -676,7 +708,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:59.480708+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.100132+00:00"
     },
     {
       "id": "rss-bcb685c51e7b",
@@ -708,7 +740,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.484018+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.554160+00:00"
     },
     {
       "id": "rss-7ae288618b0f",
@@ -740,7 +772,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.484118+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.554277+00:00"
     },
     {
       "id": "rss-41f98a0fcf85",
@@ -772,7 +804,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.484225+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.554404+00:00"
     },
     {
       "id": "rss-2963bd215a19",
@@ -804,7 +836,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.484345+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.554550+00:00"
     },
     {
       "id": "rss-30524168351b",
@@ -836,7 +868,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.484452+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.554680+00:00"
     },
     {
       "id": "rss-2bc2686cbeba",
@@ -868,7 +900,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.484563+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.554833+00:00"
     },
     {
       "id": "rss-dd65f3c0311b",
@@ -900,7 +932,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.484723+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.555030+00:00"
     },
     {
       "id": "rss-c025d44341ed",
@@ -932,39 +964,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.484831+00:00"
-    },
-    {
-      "id": "rss-7656693acbc4",
-      "discipline": "cs",
-      "type": "news",
-      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "authors": "TechCrunch AI",
-      "abstract": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
-      "date": "2026-11-25",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "megaspeed",
-        "huang",
-        "nvidia",
-        "about",
-        "questions",
-        "jensen",
-        "will",
-        "still"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.484947+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.555158+00:00"
     },
     {
       "id": "rss-18f6fe74a977",
@@ -996,7 +996,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.585115+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.639152+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1028,7 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.816034+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.859885+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1060,7 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.816844+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.860805+00:00"
     },
     {
       "id": "rss-b32ac07624da",
@@ -1092,7 +1092,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.585239+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.639296+00:00"
     },
     {
       "id": "rss-0b0fc91a6fe7",
@@ -1124,7 +1124,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.585360+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.639438+00:00"
     },
     {
       "id": "rss-8f43ebd24f86",
@@ -1156,7 +1156,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.817162+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.861152+00:00"
     },
     {
       "id": "rss-1be0c8be1e90",
@@ -1188,7 +1188,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.817316+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.861328+00:00"
     },
     {
       "id": "rss-221852fdc1d5",
@@ -1220,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.585481+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.639578+00:00"
     },
     {
       "id": "rss-919b9e2571a0",
@@ -1252,7 +1252,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.585587+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.639701+00:00"
     },
     {
       "id": "rss-ed058fad0abe",
@@ -1284,7 +1284,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.585695+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.639852+00:00"
     },
     {
       "id": "rss-14aaaf5d0ed3",
@@ -1316,7 +1316,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.817466+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.861559+00:00"
     },
     {
       "id": "rss-38f03c05cd46",
@@ -1348,7 +1348,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.585827+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.639992+00:00"
     },
     {
       "id": "rss-3a9a5bd5a16e",
@@ -1380,7 +1380,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.585942+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.640123+00:00"
     },
     {
       "id": "rss-d64bb8f2ab80",
@@ -1412,7 +1412,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.586042+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.640241+00:00"
     },
     {
       "id": "rss-ba4aafa8c0e1",
@@ -1444,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.586141+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.640360+00:00"
     },
     {
       "id": "rss-d75f12a13840",
@@ -1476,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.586238+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.640473+00:00"
     },
     {
       "id": "rss-226d0308c9bb",
@@ -1508,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.586339+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.640595+00:00"
     },
     {
       "id": "rss-a3318adbd022",
@@ -1540,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.586434+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.640711+00:00"
     },
     {
       "id": "rss-319b5da90ee2",
@@ -1572,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.586530+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.640842+00:00"
     },
     {
       "id": "rss-00819e71329f",
@@ -1604,7 +1604,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.817578+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.861689+00:00"
     },
     {
       "id": "rss-52c6da3b3f36",
@@ -1636,7 +1636,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.817704+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.861853+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1668,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.125995+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.687220+00:00"
     },
     {
       "id": "rss-ee3b71fee41a",
@@ -1700,7 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.817938+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.862107+00:00"
     },
     {
       "id": "rss-948f337f76fa",
@@ -1732,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.818101+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.862294+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1760,11 +1760,11 @@ window.LIVE_FEED_DATA = {
         "Information and Cyber Security"
       ],
       "readTime": "2 min",
-      "citedBy": 517,
+      "citedBy": 520,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.250963+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.888442+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -1796,7 +1796,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.884160+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.487498+00:00"
     },
     {
       "id": "rss-36da62e14d67",
@@ -1828,7 +1828,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:04.818586+00:00"
+      "_retrievedAt": "2026-11-29T20:26:53.863250+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -1860,7 +1860,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.883050+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.486177+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -1892,7 +1892,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.124488+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.685394+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -1920,11 +1920,11 @@ window.LIVE_FEED_DATA = {
         "Sphingolipid Metabolism and Signaling"
       ],
       "readTime": "1 min",
-      "citedBy": 21,
+      "citedBy": 22,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.883465+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.486427+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -1956,7 +1956,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.125281+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.686371+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -1984,11 +1984,11 @@ window.LIVE_FEED_DATA = {
         "Explainable Artificial Intelligence (XAI)"
       ],
       "readTime": "1 min",
-      "citedBy": 300,
+      "citedBy": 301,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.252728+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.890472+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2020,7 +2020,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.881800+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.484686+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2052,7 +2052,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:59.479278+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.098431+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2084,7 +2084,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.124981+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.686002+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2116,7 +2116,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:59.479042+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.098163+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2148,7 +2148,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.125526+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.686659+00:00"
     },
     {
       "id": "openalex-e93dd4d183a9",
@@ -2180,7 +2180,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.253856+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.891906+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2208,11 +2208,11 @@ window.LIVE_FEED_DATA = {
         "Face and Expression Recognition"
       ],
       "readTime": "1 min",
-      "citedBy": 24,
+      "citedBy": 25,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.123456+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.684179+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2240,11 +2240,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 1102,
+      "citedBy": 1104,
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.250299+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.887660+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2276,7 +2276,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.124208+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.685057+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2304,11 +2304,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 752,
+      "citedBy": 754,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.250567+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.888035+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2336,11 +2336,11 @@ window.LIVE_FEED_DATA = {
         "Software Engineering Research"
       ],
       "readTime": "1 min",
-      "citedBy": 517,
+      "citedBy": 518,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.251250+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.888729+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2372,7 +2372,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.251716+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.889620+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2404,7 +2404,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.252518+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.890221+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2436,7 +2436,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.253164+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.891003+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2464,11 +2464,11 @@ window.LIVE_FEED_DATA = {
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 229,
+      "citedBy": 232,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.254095+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.892200+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2500,7 +2500,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.882066+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.485035+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2532,7 +2532,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.122774+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.683352+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2564,7 +2564,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.123258+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.683936+00:00"
     },
     {
       "id": "openalex-be9ca80f43dd",
@@ -2580,7 +2580,7 @@ window.LIVE_FEED_DATA = {
       "sourceApi": "OpenAlex",
       "url": "https://proceedings.mlr.press/v306/xu26ca.html",
       "doi": "10.48550/arxiv.2510.00072",
-      "pdfUrl": "https://arxiv.org/pdf/2510.00072",
+      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xu26ca/xu26ca.pdf",
       "keywords": [
         "Geospatial analysis",
         "Computer science",
@@ -2596,7 +2596,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.126214+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.687481+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2628,7 +2628,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.880558+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.483213+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2660,7 +2660,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:59.471274+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.088690+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -2692,7 +2692,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:59.478636+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.097682+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -2724,7 +2724,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:59.478845+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.097932+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -2756,7 +2756,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.880852+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.483561+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -2788,7 +2788,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.123036+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.683639+00:00"
     },
     {
       "id": "openalex-4eeff6704837",
@@ -2820,7 +2820,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.125772+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.686961+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -2852,7 +2852,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:59.479999+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.099273+00:00"
     },
     {
       "id": "openalex-554ee5013027",
@@ -2884,7 +2884,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.126458+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.687760+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -2916,7 +2916,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.882303+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.485311+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -2944,11 +2944,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 371,
+      "citedBy": 372,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.252017+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.889373+00:00"
     },
     {
       "id": "openalex-ee7054085a86",
@@ -2976,11 +2976,11 @@ window.LIVE_FEED_DATA = {
         "Multimodal Machine Learning Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 254,
+      "citedBy": 256,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.253392+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.891277+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3008,11 +3008,11 @@ window.LIVE_FEED_DATA = {
         "Probability and Statistical Research"
       ],
       "readTime": "1 min",
-      "citedBy": 247,
+      "citedBy": 248,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.253563+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.891535+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3044,7 +3044,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:59.479796+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.099034+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3076,7 +3076,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.123669+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.684419+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3108,7 +3108,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.124742+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.685704+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3140,7 +3140,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:59.478136+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.097106+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3172,7 +3172,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.881072+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.483852+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3204,7 +3204,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:59.475199+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.093677+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3232,11 +3232,11 @@ window.LIVE_FEED_DATA = {
         "Cardiovascular and exercise physiology"
       ],
       "readTime": "19 min",
-      "citedBy": 62,
+      "citedBy": 66,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:59.477813+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.096716+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3268,7 +3268,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.251507+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.889051+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3300,7 +3300,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.883676+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.487192+00:00"
     },
     {
       "id": "openalex-26237de6c6dd",
@@ -3332,7 +3332,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.881306+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.484385+00:00"
     },
     {
       "id": "openalex-506180faa30c",
@@ -3364,7 +3364,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.882551+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.485597+00:00"
     },
     {
       "id": "openalex-5d6d48b88b97",
@@ -3396,7 +3396,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.883256+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.486668+00:00"
     },
     {
       "id": "openalex-50c318e007c8",
@@ -3428,7 +3428,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.252279+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.889935+00:00"
     },
     {
       "id": "openalex-df09ae142fc6",
@@ -3456,11 +3456,11 @@ window.LIVE_FEED_DATA = {
         "Chromatin Remodeling and Cancer"
       ],
       "readTime": "1 min",
-      "citedBy": 20,
+      "citedBy": 21,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.883901+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.486941+00:00"
     },
     {
       "id": "openalex-9848aacf7bb1",
@@ -3492,7 +3492,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:59.480619+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.100022+00:00"
     },
     {
       "id": "openalex-8f980c3bafcc",
@@ -3524,7 +3524,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:18:00.123891+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.684666+00:00"
     },
     {
       "id": "openalex-838b1babffe0",
@@ -3556,7 +3556,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.252945+00:00"
+      "_retrievedAt": "2026-11-29T20:26:47.890716+00:00"
     },
     {
       "id": "openalex-23e74f3e558d",
@@ -3588,7 +3588,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:59.479517+00:00"
+      "_retrievedAt": "2026-11-29T20:26:49.098703+00:00"
     },
     {
       "id": "openalex-22d15dc3d4da",
@@ -3616,11 +3616,11 @@ window.LIVE_FEED_DATA = {
         "Genetic Associations and Epidemiology"
       ],
       "readTime": "1 min",
-      "citedBy": 48,
+      "citedBy": 49,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.881531+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.484118+00:00"
     },
     {
       "id": "openalex-64bfea83b2bd",
@@ -3652,7 +3652,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T07:17:58.882832+00:00"
+      "_retrievedAt": "2026-11-29T20:26:48.485925+00:00"
     }
   ]
 };
