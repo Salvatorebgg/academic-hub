@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:26:54.080874+00:00",
+  "generatedAt": "2026-11-30T08:08:19.150604+00:00",
   "total": 114,
   "sources": [
     "RSS",
@@ -7,13 +7,45 @@
   ],
   "papers": [
     {
+      "id": "rss-98ba563c2b60",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Tonsil surgery reduces pain, symptoms more effectively than conservative management",
+      "authors": "Medical Xpress",
+      "abstract": "For people with chronic or recurrent tonsillitis, partial or full surgery can alleviate symptoms compared with treatment using pain relievers, mouth rinses and other nonsurgical approaches, according to a Finnish study in CMAJ (Canadian Medical Association Journal) .",
+      "date": "2026-11-30",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-11-tonsil-surgery-pain-symptoms-effectively.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "surgery",
+        "pain",
+        "symptoms",
+        "tonsil",
+        "reduces",
+        "more",
+        "effectively",
+        "than"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-11-30T08:08:18.688432+00:00"
+    },
+    {
       "id": "rss-c77cfb0e1131",
       "discipline": "clinical",
       "type": "news",
       "title": "Thousands of training trials reveal how motor skills improve beyond initial gains",
       "authors": "Medical Xpress",
       "abstract": "Learning to move in unfamiliar conditions, for instance while using a new tool or after a physical injury, often involves a trial-and-error process. This learning can be done via sensorimotor adaptation, which entails adjusting movements based on information gathered via the senses.",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -36,7 +68,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.509278+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.688719+00:00"
     },
     {
       "id": "rss-18068a57d683",
@@ -45,7 +77,7 @@
       "title": "Why a common cold can trigger an asthma flare: A single protein may fuel two kinds of inflammation",
       "authors": "Medical Xpress",
       "abstract": "A common cold can quickly trigger an asthma episode, with respiratory viruses such as rhinovirus being among the most common culprits. During these viral flare-ups, levels of G-CSF (granulocyte colony-stimulating factor) rise in the body. This growth factor protein regulates the production, release and survival of neutrophils, a type of white blood cell that helps fight infections. A recent study investigated how the single protein G-CSF acts as a master driver of severe lung inflammation during viral asthma flare-ups and whether blocking it could lead to a powerful new treatment.",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -68,7 +100,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.509561+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.689045+00:00"
     },
     {
       "id": "rss-ddb3d5ea6d0f",
@@ -77,7 +109,7 @@
       "title": "The hippocampus helps people infer new relationships from familiar patterns, experiments suggest",
       "authors": "Medical Xpress",
       "abstract": "When trying to understand a new situation or scenario, humans usually try to work out connections between the different elements involved. If they recognize a familiar pattern, they can use mental connections established from past experiences to guide their interpretation and decisions.",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -100,7 +132,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.509759+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.689287+00:00"
     },
     {
       "id": "rss-5406ccb3706b",
@@ -109,7 +141,7 @@
       "title": "The sleepy sickness in Vilhelmina—100-year-old mystery investigated",
       "authors": "Medical Xpress",
       "abstract": "Researchers at CEDAR have studied and perhaps found an important piece in understanding one of the biggest medicinal mysteries of our time: the Sleepy Sickness that swept over Europe in the early 1900´s. During the 1920's, Sweden was one of the hardest-hit countries in the world, with the highest number of reported cases in Västerbotten, and especially the inland community of Vilhelmina.",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -132,7 +164,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.510005+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.689564+00:00"
     },
     {
       "id": "rss-043a9a2b8fe8",
@@ -141,7 +173,7 @@
       "title": "Board game brings oral health inequalities research to life",
       "authors": "Medical Xpress",
       "abstract": "A new board game developed by University of Liverpool researchers is creating opportunities for students, health professionals and other stakeholders to explore the social factors that influence oral health and access to dental care.",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -164,7 +196,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.510183+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.689785+00:00"
     },
     {
       "id": "rss-5a31ddfbb7a3",
@@ -173,7 +205,7 @@
       "title": "New analysis: Swedish aid for access to contraception saves women's lives",
       "authors": "Medical Xpress",
       "abstract": "Swedish aid for modern contraceptives is estimated to have prevented 1.3 million unintended pregnancies and about 1,500 maternal deaths in low- and middle-income countries in 2024, according to a new analysis from Karolinska Institutet, the ONE Campaign and the Guttmacher Institute.",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -196,7 +228,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.510366+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.690053+00:00"
     },
     {
       "id": "rss-d7db61356717",
@@ -205,7 +237,7 @@
       "title": "Cancer can evade immune attack by disrupting the teamwork of immune cells",
       "authors": "Medical Xpress",
       "abstract": "The immune system's attack on cancer depends on more than cells capable of killing tumors. It also requires a coordinated effort in which some immune cells recognize danger, rally reinforcements and help train other components in a vast disease-fighting network.",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -228,7 +260,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.510550+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.690298+00:00"
     },
     {
       "id": "rss-6396f87caa86",
@@ -237,7 +269,7 @@
       "title": "Artificial protein activates faulty insulin receptors and lowers blood sugar in mice",
       "authors": "Medical Xpress",
       "abstract": "The body relies on a finely tuned network of receptors that unlock their docking sites in response to specific chemical signals. In some genetic diseases, however, mutations can leave these receptors unable to do their job. A recent study published in Science Translational Medicine has offered a way around this problem with an artificial protein designed to activate one such mutated receptor.",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -260,7 +292,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.510757+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.690573+00:00"
     },
     {
       "id": "rss-45d0ba0d2fe2",
@@ -269,7 +301,7 @@
       "title": "mRNA Ebola vaccine trial starts in Uganda: Institute",
       "authors": "Medical Xpress",
       "abstract": "Trials of an experimental Ebola vaccine aimed at the strain behind the current outbreak in the Democratic Republic of Congo have begun in neighboring Uganda, its virus research institute said Friday.",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -292,7 +324,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.510961+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.690790+00:00"
     },
     {
       "id": "rss-b2b882a8d5c2",
@@ -301,7 +333,7 @@
       "title": "In a first, ultrasound maps blood flow through an entire human kidney in 3D",
       "authors": "Medical Xpress",
       "abstract": "For the first time, a research team at the Inserm Institute of Physics for Medicine (Inserm/ESPCI Paris-PSL/CNRS) in Paris has succeeded in visualizing the entire vascular network and blood flow in a human kidney. This breakthrough opens up promising clinical prospects: improving our understanding and diagnosis of kidney diseases linked to vascular defects. To achieve this, the researchers used a new ultrasound technique developed in their laboratory and previously tested in animals, which could eventually be extended to other organs. The results are published in The Lancet Medical Imaging & Theranostics.",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -324,7 +356,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.511206+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.691117+00:00"
     },
     {
       "id": "rss-c537eb1acb6d",
@@ -333,7 +365,7 @@
       "title": "A new map reveals how individual brain cells use different RNA versions of the same genes",
       "authors": "Medical Xpress",
       "abstract": "In complex organisms such as humans, the same gene can produce different RNA molecules. This is known as alternative splicing. The differently spliced RNA molecules, called isoforms, may in turn result in different proteins.",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -356,7 +388,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.511380+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.691352+00:00"
     },
     {
       "id": "rss-52162bd58be5",
@@ -365,7 +397,7 @@
       "title": "Scientists identify brain circuit behind sensory hypersensitivity in autism",
       "authors": "Medical Xpress",
       "abstract": "For many people with autism spectrum disorder (ASD), ordinary sensory experiences can be unusually intense or overwhelming. A light touch or a mildly uncomfortable sensation may provoke a disproportionately strong response, making everyday activities difficult.",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -388,7 +420,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.511553+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.691578+00:00"
     },
     {
       "id": "rss-e89544f10382",
@@ -397,7 +429,7 @@
       "title": "PROLIFIC risk score made publicly available to pulmonary fibrosis researchers",
       "authors": "Medical Xpress",
       "abstract": "The Pulmonary Fibrosis Foundation and Prognostic Lung Fibrosis Consortium (PROLIFIC) have published a paper in The Lancet Respiratory Medicine detailing the development and validation of the PROLIFIC Risk Score, a novel blood biomarker-based tool designed to predict disease progression in people with idiopathic pulmonary fibrosis (IPF).",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -420,39 +452,103 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.511740+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.691815+00:00"
     },
     {
-      "id": "rss-8f07bc1fb812",
-      "discipline": "clinical",
+      "id": "rss-688ee3547fa4",
+      "discipline": "cs",
       "type": "news",
-      "title": "Plant‑based 'tuna' or pea chips? Focus groups suggest new recipes for local, sustainable protein alternatives",
-      "authors": "Medical Xpress",
-      "abstract": "People prefer plant-based products to be local and sustainable, minimally processed and familiar, according to our latest research. This is alongside typical consumer expectations for food products such as taste and value.",
-      "date": "2026-11-29",
+      "title": "A new model helps AI and humans team up effectively",
+      "authors": "MIT News AI",
+      "abstract": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+      "date": "2026-11-30",
       "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
+      "journal": "MIT News AI",
+      "source": "MIT News AI",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-plantbased-tuna-pea-chips-focus.html",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "local",
-        "sustainable",
-        "products",
-        "plant",
-        "tuna",
-        "chips",
-        "focus",
-        "groups"
+        "helps",
+        "humans",
+        "team",
+        "effectively",
+        "researchers",
+        "developed",
+        "system",
+        "that"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.511969+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.794750+00:00"
+    },
+    {
+      "id": "rss-a8f02b51fdbd",
+      "discipline": "cs",
+      "type": "news",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "authors": "TechCrunch AI",
+      "abstract": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "date": "2026-11-29",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "smart",
+        "human",
+        "contact",
+        "lenses",
+        "bandages",
+        "tech",
+        "getting",
+        "closer"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-11-30T08:08:18.766382+00:00"
+    },
+    {
+      "id": "rss-35206d26551e",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "authors": "TechCrunch AI",
+      "abstract": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "date": "2026-11-29",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "secretly",
+        "dates",
+        "whatever",
+        "record",
+        "your",
+        "hedge",
+        "fund",
+        "manager"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-11-30T08:08:18.766613+00:00"
     },
     {
       "id": "rss-294bec55f3d3",
@@ -484,7 +580,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.553298+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.766790+00:00"
     },
     {
       "id": "rss-3797a8ece65b",
@@ -516,7 +612,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.553477+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.766968+00:00"
     },
     {
       "id": "rss-1a145bed5cc6",
@@ -548,7 +644,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.553607+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.767177+00:00"
     },
     {
       "id": "rss-d4dcee6eeeb8",
@@ -580,7 +676,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.553732+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.767348+00:00"
     },
     {
       "id": "rss-fec441c97930",
@@ -612,7 +708,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.553898+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.767508+00:00"
     },
     {
       "id": "rss-ab27bfd4b05f",
@@ -644,7 +740,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.554031+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.767678+00:00"
     },
     {
       "id": "openalex-006d5aadaa68",
@@ -676,7 +772,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.099736+00:00"
+      "_retrievedAt": "2026-11-30T08:08:13.318429+00:00"
     },
     {
       "id": "openalex-b11d43e8145b",
@@ -708,7 +804,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.100132+00:00"
+      "_retrievedAt": "2026-11-30T08:08:13.318881+00:00"
     },
     {
       "id": "rss-bcb685c51e7b",
@@ -740,7 +836,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.554160+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.767848+00:00"
     },
     {
       "id": "rss-7ae288618b0f",
@@ -772,7 +868,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.554277+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.768022+00:00"
     },
     {
       "id": "rss-41f98a0fcf85",
@@ -804,7 +900,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.554404+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.768193+00:00"
     },
     {
       "id": "rss-2963bd215a19",
@@ -836,7 +932,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.554550+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.768380+00:00"
     },
     {
       "id": "rss-30524168351b",
@@ -868,7 +964,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.554680+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.768547+00:00"
     },
     {
       "id": "rss-2bc2686cbeba",
@@ -900,71 +996,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.554833+00:00"
-    },
-    {
-      "id": "rss-dd65f3c0311b",
-      "discipline": "cs",
-      "type": "news",
-      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-      "authors": "TechCrunch AI",
-      "abstract": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck. ⁠Anita Verma-Lallian⁠ has been selling exactly that. […]",
-      "date": "2026-11-25",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "that",
-        "neoclouds",
-        "more",
-        "centers",
-        "becoming",
-        "harder",
-        "build",
-        "feeling"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.555030+00:00"
-    },
-    {
-      "id": "rss-c025d44341ed",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "authors": "TechCrunch AI",
-      "abstract": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "date": "2026-11-25",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "amazon",
-        "meta",
-        "blockade",
-        "muse",
-        "reportedly",
-        "talks",
-        "lift",
-        "agent"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.555158+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.768720+00:00"
     },
     {
       "id": "rss-18f6fe74a977",
@@ -996,7 +1028,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.639152+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.794954+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1028,7 +1060,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.859885+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.971252+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1060,7 +1092,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.860805+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.972326+00:00"
     },
     {
       "id": "rss-b32ac07624da",
@@ -1092,7 +1124,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.639296+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.795171+00:00"
     },
     {
       "id": "rss-0b0fc91a6fe7",
@@ -1124,7 +1156,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.639438+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.795353+00:00"
     },
     {
       "id": "rss-8f43ebd24f86",
@@ -1156,7 +1188,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.861152+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.972727+00:00"
     },
     {
       "id": "rss-1be0c8be1e90",
@@ -1188,7 +1220,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.861328+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.972937+00:00"
     },
     {
       "id": "rss-221852fdc1d5",
@@ -1220,7 +1252,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.639578+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.795533+00:00"
     },
     {
       "id": "rss-919b9e2571a0",
@@ -1252,7 +1284,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.639701+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.795694+00:00"
     },
     {
       "id": "rss-ed058fad0abe",
@@ -1284,7 +1316,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.639852+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.795858+00:00"
     },
     {
       "id": "rss-14aaaf5d0ed3",
@@ -1316,7 +1348,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.861559+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.973176+00:00"
     },
     {
       "id": "rss-38f03c05cd46",
@@ -1348,7 +1380,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.639992+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.796067+00:00"
     },
     {
       "id": "rss-3a9a5bd5a16e",
@@ -1380,7 +1412,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.640123+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.796244+00:00"
     },
     {
       "id": "rss-d64bb8f2ab80",
@@ -1412,7 +1444,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.640241+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.796412+00:00"
     },
     {
       "id": "rss-ba4aafa8c0e1",
@@ -1444,7 +1476,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.640360+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.796569+00:00"
     },
     {
       "id": "rss-d75f12a13840",
@@ -1476,7 +1508,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.640473+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.796719+00:00"
     },
     {
       "id": "rss-226d0308c9bb",
@@ -1508,7 +1540,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.640595+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.796881+00:00"
     },
     {
       "id": "rss-a3318adbd022",
@@ -1540,39 +1572,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.640711+00:00"
-    },
-    {
-      "id": "rss-319b5da90ee2",
-      "discipline": "cs",
-      "type": "news",
-      "title": "New AI “copilot” helps engineers design better structures",
-      "authors": "MIT News AI",
-      "abstract": "The system asks humans for feedback to increase trust in machine-generated designs for buildings and bridges.",
-      "date": "2026-11-13",
-      "year": 2026,
-      "journal": "MIT News AI",
-      "source": "MIT News AI",
-      "sourceApi": "RSS",
-      "url": "https://news.mit.edu/2026/new-ai-copilot-helps-engineers-design-better-structures-1113",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "copilot",
-        "helps",
-        "engineers",
-        "design",
-        "better",
-        "structures",
-        "system",
-        "asks"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.640842+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.797054+00:00"
     },
     {
       "id": "rss-00819e71329f",
@@ -1604,7 +1604,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.861689+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.973344+00:00"
     },
     {
       "id": "rss-52c6da3b3f36",
@@ -1636,7 +1636,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.861853+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.973531+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1668,7 +1668,7 @@
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.687220+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.035343+00:00"
     },
     {
       "id": "rss-ee3b71fee41a",
@@ -1700,7 +1700,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.862107+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.973834+00:00"
     },
     {
       "id": "rss-948f337f76fa",
@@ -1732,7 +1732,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.862294+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.974108+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1764,7 +1764,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.888442+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.714885+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -1796,7 +1796,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.487498+00:00"
+      "_retrievedAt": "2026-11-30T08:08:12.707300+00:00"
     },
     {
       "id": "rss-36da62e14d67",
@@ -1828,7 +1828,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:53.863250+00:00"
+      "_retrievedAt": "2026-11-30T08:08:18.974719+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -1860,7 +1860,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.486177+00:00"
+      "_retrievedAt": "2026-11-30T08:08:12.705770+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -1892,7 +1892,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.685394+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.033263+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -1924,7 +1924,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.486427+00:00"
+      "_retrievedAt": "2026-11-30T08:08:12.706068+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -1956,7 +1956,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.686371+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.034364+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -1988,7 +1988,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.890472+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.717252+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2020,7 +2020,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.484686+00:00"
+      "_retrievedAt": "2026-11-30T08:08:12.704468+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2052,7 +2052,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.098431+00:00"
+      "_retrievedAt": "2026-11-30T08:08:13.316894+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2084,7 +2084,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.686002+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.033944+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2116,7 +2116,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.098163+00:00"
+      "_retrievedAt": "2026-11-30T08:08:13.316578+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2148,7 +2148,7 @@
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.686659+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.034701+00:00"
     },
     {
       "id": "openalex-e93dd4d183a9",
@@ -2180,7 +2180,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.891906+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.718763+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2212,7 +2212,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.684179+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.031813+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2244,7 +2244,39 @@
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.887660+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.714081+00:00"
+    },
+    {
+      "id": "openalex-7a98c2b5c551",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Distant lymph nodes compensate for resected tumor-draining lymph nodes during cancer immunotherapy",
+      "authors": "Lutz Menzel, Hengbo Zhou, James W. Baish, Meghan J. O’Melia, Laurel B. Darragh, Derek N Effiom",
+      "abstract": "Surgical removal of tumor-draining lymph nodes (tdLNs) is commonly performed in cancer patients. Here, we investigated whether immune checkpoint blockade (ICB) responses persist after resection of tdLNs, important sites for the initiation and maintenance of anti-cancer immunity. Melanoma patients remained responsive to programmed death 1 (PD-1) blockade after regional LN dissection. Similarly, ICB efficacy persisted after tdLN resection in orthotopic murine melanoma and mammary carcinoma models. Following tdLN removal, interstitial fluid containing soluble antigen was diverted through interstitial spaces across lymphosome boundaries to distant LNs, wherein cancer-derived antigen was acquired and presented to T cells by LN-resident type I conventional dendritic cells. These responses persisted after primary tumor resection and supported ICB-induced systemic immunity. Locoregional deliv...",
+      "date": "2026-10-01",
+      "year": 2026,
+      "journal": "Immunity",
+      "source": "Immunity",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1016/j.immuni.2026.09.009",
+      "doi": "10.1016/j.immuni.2026.09.009",
+      "pdfUrl": "https://doi.org/10.1016/j.immuni.2026.09.009",
+      "keywords": [
+        "Lymph",
+        "Cancer immunotherapy",
+        "Immunotherapy",
+        "Cancer",
+        "Medicine",
+        "Cancer Immunotherapy and Biomarkers",
+        "Immunotherapy and Immune Responses",
+        "T-cell and B-cell Immunology"
+      ],
+      "readTime": "1 min",
+      "citedBy": 17,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-11-30T08:08:13.319185+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2276,7 +2308,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.685057+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.032848+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2308,7 +2340,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.888035+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.714433+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2340,7 +2372,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.888729+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.715245+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2372,7 +2404,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.889620+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.716260+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2404,7 +2436,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.890221+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.716928+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2436,7 +2468,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.891003+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.717830+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2468,7 +2500,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.892200+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.719092+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2500,7 +2532,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.485035+00:00"
+      "_retrievedAt": "2026-11-30T08:08:12.704817+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2532,7 +2564,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.683352+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.030859+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2564,7 +2596,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.683936+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.031527+00:00"
     },
     {
       "id": "openalex-be9ca80f43dd",
@@ -2596,7 +2628,7 @@
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.687481+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.035641+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2628,7 +2660,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.483213+00:00"
+      "_retrievedAt": "2026-11-30T08:08:12.703145+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2660,7 +2692,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.088690+00:00"
+      "_retrievedAt": "2026-11-30T08:08:13.306643+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -2692,7 +2724,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.097682+00:00"
+      "_retrievedAt": "2026-11-30T08:08:13.316028+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -2724,7 +2756,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.097932+00:00"
+      "_retrievedAt": "2026-11-30T08:08:13.316310+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -2756,7 +2788,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.483561+00:00"
+      "_retrievedAt": "2026-11-30T08:08:12.703508+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -2788,7 +2820,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.683639+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.031219+00:00"
     },
     {
       "id": "openalex-4eeff6704837",
@@ -2820,7 +2852,7 @@
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.686961+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.035046+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -2852,7 +2884,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.099273+00:00"
+      "_retrievedAt": "2026-11-30T08:08:13.317870+00:00"
     },
     {
       "id": "openalex-554ee5013027",
@@ -2884,7 +2916,7 @@
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.687760+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.035970+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -2916,7 +2948,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.485311+00:00"
+      "_retrievedAt": "2026-11-30T08:08:12.705150+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -2948,7 +2980,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.889373+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.715957+00:00"
     },
     {
       "id": "openalex-ee7054085a86",
@@ -2980,7 +3012,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.891277+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.718169+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3012,7 +3044,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.891535+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.718406+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3044,7 +3076,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.099034+00:00"
+      "_retrievedAt": "2026-11-30T08:08:13.317592+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3076,7 +3108,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.684419+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.032114+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3108,7 +3140,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.685704+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.033626+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3140,7 +3172,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.097106+00:00"
+      "_retrievedAt": "2026-11-30T08:08:13.315690+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3172,7 +3204,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.483852+00:00"
+      "_retrievedAt": "2026-11-30T08:08:12.703792+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3204,7 +3236,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.093677+00:00"
+      "_retrievedAt": "2026-11-30T08:08:13.311798+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3236,7 +3268,39 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.096716+00:00"
+      "_retrievedAt": "2026-11-30T08:08:13.315262+00:00"
+    },
+    {
+      "id": "openalex-772b7b4bc42c",
+      "discipline": "bio",
+      "type": "paper",
+      "title": "Dynamic neuro-immune regulation of psychiatric risk loci in human neurons",
+      "authors": "Kayla G. Townsley, S. H. Lee, Sarah Williams, Sam Cartwright, Sophie Cohen, Annabel Sen",
+      "abstract": "The immune environment influences neurodevelopment and subsequent clinical trajectories for psychiatric outcomes in childhood and adolescence. Yet it remains unclear if the impact of maternal and fetal immune activation varies with distinct polygenic risk profiles. Therefore, here we catalog genotype and environment (GxE) interactions, contrasting allele-specific regulatory activity between inflammatory cues. We report a cue-specific neuronal massively parallel reporter assay (MPRA) of 152 loci from genome-wide association studies (GWAS) of ten brain traits/disorders, empirically dissecting the impact of interleukin-6 (IL-6) and interferon-alpha (IFNα) on transcriptional activity. In human induced pluripotent stem cell (hiPSC)-derived glutamatergic neurons, 1,156 active candidate regulatory risk sequences (MPRA-active CRSs) are resolved, including 267 with variant-specific effects (MP...",
+      "date": "2026-08-27",
+      "year": 2026,
+      "journal": "Nature Communications",
+      "source": "Nature Communications",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1038/s41467-026-77114-x",
+      "doi": "10.1038/s41467-026-77114-x",
+      "pdfUrl": "https://www.nature.com/articles/s41467-026-77114-x_reference.pdf",
+      "keywords": [
+        "Biology",
+        "Pleiotropy",
+        "Chromatin",
+        "Immune system",
+        "Neuroscience",
+        "Genetic Associations and Epidemiology",
+        "Genomics and Chromatin Dynamics",
+        "Tryptophan and brain disorders"
+      ],
+      "readTime": "1 min",
+      "citedBy": 17,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-11-30T08:08:12.707940+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3268,7 +3332,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.889051+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.715594+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3300,7 +3364,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.487192+00:00"
+      "_retrievedAt": "2026-11-30T08:08:12.706935+00:00"
     },
     {
       "id": "openalex-26237de6c6dd",
@@ -3332,7 +3396,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.484385+00:00"
+      "_retrievedAt": "2026-11-30T08:08:12.704123+00:00"
     },
     {
       "id": "openalex-506180faa30c",
@@ -3364,7 +3428,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.485597+00:00"
+      "_retrievedAt": "2026-11-30T08:08:12.705482+00:00"
     },
     {
       "id": "openalex-5d6d48b88b97",
@@ -3396,7 +3460,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.486668+00:00"
+      "_retrievedAt": "2026-11-30T08:08:12.706352+00:00"
     },
     {
       "id": "openalex-50c318e007c8",
@@ -3428,7 +3492,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.889935+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.716602+00:00"
     },
     {
       "id": "openalex-df09ae142fc6",
@@ -3460,11 +3524,11 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.486941+00:00"
+      "_retrievedAt": "2026-11-30T08:08:12.706649+00:00"
     },
     {
       "id": "openalex-9848aacf7bb1",
-      "discipline": "clinical",
+      "discipline": "bio",
       "type": "paper",
       "title": "A compendium of next-generation patient-derived models for diverse cancers",
       "authors": "Dina ElHarouni, Mushriq Al‐Jazrawe, Seongmin Choi, Merve Dede, Toshinori Hinoue, Sean A. Misek",
@@ -3492,7 +3556,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.100022+00:00"
+      "_retrievedAt": "2026-11-30T08:08:12.707616+00:00"
     },
     {
       "id": "openalex-8f980c3bafcc",
@@ -3524,7 +3588,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.684666+00:00"
+      "_retrievedAt": "2026-11-30T08:08:14.032416+00:00"
     },
     {
       "id": "openalex-838b1babffe0",
@@ -3556,7 +3620,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:47.890716+00:00"
+      "_retrievedAt": "2026-11-30T08:08:11.717539+00:00"
     },
     {
       "id": "openalex-23e74f3e558d",
@@ -3588,71 +3652,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:49.098703+00:00"
-    },
-    {
-      "id": "openalex-22d15dc3d4da",
-      "discipline": "bio",
-      "type": "paper",
-      "title": "Mapping enhancer–gene regulatory interactions from single-cell data",
-      "authors": "Maya U. Sheth, Wei‐Lin Qiu, X. Rosa Ma, Andreas R. Gschwind, Evelyn Jagoda, Anthony S. Tan",
-      "abstract": "Mapping enhancers and their target genes in specific cell types is crucial for understanding gene regulation and human disease genetics. However, accurately predicting enhancer-gene regulatory interactions from single-cell datasets has been challenging. Here we introduce a family of classification models, scE2G, to predict enhancer-gene regulation. These models use features from single-cell assay for transposase-accessible chromatin with sequencing (ATAC-seq) or multiomic RNA and ATAC-seq data, and are trained on a CRISPR perturbation dataset including >10,000 evaluated element-gene pairs. We benchmark scE2G models against CRISPR perturbations, fine-mapped expression quantitative trait loci and genome-wide association study variant-gene associations and demonstrate state-of-the-art performance at prediction tasks across several cell types and categories of perturbations. We apply scE2...",
-      "date": "2026-08-01",
-      "year": 2026,
-      "journal": "Nature Genetics",
-      "source": "Nature Genetics",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1038/s41588-026-02695-8",
-      "doi": "10.1038/s41588-026-02695-8",
-      "pdfUrl": "https://www.nature.com/articles/s41588-026-02695-8.pdf",
-      "keywords": [
-        "Enhancer",
-        "Computational biology",
-        "Gene",
-        "Cell",
-        "Biology",
-        "Genomics and Chromatin Dynamics",
-        "Single-cell and spatial transcriptomics",
-        "Genetic Associations and Epidemiology"
-      ],
-      "readTime": "1 min",
-      "citedBy": 49,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.484118+00:00"
-    },
-    {
-      "id": "openalex-64bfea83b2bd",
-      "discipline": "bio",
-      "type": "paper",
-      "title": "Acquired resistance to the RAS(ON) multi-selective inhibitor daraxonrasib guides rational combination therapy strategies in pancreatic cancer",
-      "authors": "Ida Aronchik, Sumit Kar, Yongxian Zhuang, Ethan Ahler, Lo Lai, Vidya Seshadri",
-      "abstract": "Daraxonrasib is an orally bioavailable RAS(ON) multi-selective tri-complex inhibitor of the oncogenic mutant and wild-type variants of N, H and KRAS. We previously reported encouraging efficacy in a phase 1/2 clinical trial evaluating daraxonrasib monotherapy at clinically active dose levels in patients with previously treated, RAS mutant metastatic pancreatic adenocarcinoma (PDAC), providing the basis for confirmatory evaluation in the randomized phase 3 RASolute 302 clinical trial. Here we report mechanisms of acquired resistance to daraxonrasib monotherapy observed through targeted sequencing of over 800 genes in paired pretreatment and end of treatment circulating tumor DNA samples from 44 patients in the phase 1/2 clinical trial. Treatment-emergent genomic alterations in the RAS signaling pathway were observed in more than half (26 of 44; 59%) of these patients, including, most n...",
-      "date": "2026-08-01",
-      "year": 2026,
-      "journal": "Nature Medicine",
-      "source": "Nature Medicine",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1038/s41591-026-04537-w",
-      "doi": "10.1038/s41591-026-04537-w",
-      "pdfUrl": "https://www.nature.com/articles/s41591-026-04537-w.pdf",
-      "keywords": [
-        "KRAS",
-        "Pancreatic cancer",
-        "Cancer research",
-        "Medicine",
-        "Combination therapy",
-        "Pancreatic and Hepatic Oncology Research",
-        "Protein Kinase Regulation and GTPase Signaling",
-        "Cancer Genomics and Diagnostics"
-      ],
-      "readTime": "1 min",
-      "citedBy": 36,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-11-29T20:26:48.485925+00:00"
+      "_retrievedAt": "2026-11-30T08:08:13.317233+00:00"
     }
   ]
 }
