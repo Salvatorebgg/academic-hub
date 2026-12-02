@@ -1,5 +1,5 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-12-01T01:53:11.811784+00:00",
+  "generatedAt": "2026-12-02T02:11:29.374170+00:00",
   "total": 114,
   "sources": [
     "RSS",
@@ -7,412 +7,124 @@ window.LIVE_FEED_DATA = {
   ],
   "papers": [
     {
-      "id": "rss-bb30d1b22223",
+      "id": "rss-81239cf8e20f",
       "discipline": "clinical",
       "type": "news",
-      "title": "How space medicine research could drive disability inclusion",
+      "title": "Heat waves may raise the risk of falls, especially in adults 75 and older",
       "authors": "Medical Xpress",
-      "abstract": "TMU researcher Dr. Farhan Asrar explores how innovations developed for space could inform new approaches to accessibility and rehabilitation ahead of the International Day of Persons with Disabilities on Dec. 3.",
-      "date": "2026-12-01",
+      "abstract": "There is a strong link between heat waves and falls, particularly among older adults, women and children—according to new James Cook University research. The study is the first of its kind to review existing international evidence on falls and heat. It is published in the Australian and New Zealand Journal of Public Health.",
+      "date": "2026-12-02",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-space-medicine-disability-inclusion.html",
+      "url": "https://medicalxpress.com/news/2026-12-falls-adults-older.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "space",
-        "could",
-        "medicine",
-        "drive",
-        "disability",
-        "inclusion",
-        "researcher",
-        "farhan"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.829068+00:00"
-    },
-    {
-      "id": "rss-e11c05586007",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "US-born Black and Hispanic adults face higher overdose mortality than foreign-born adults in Florida",
-      "authors": "Medical Xpress",
-      "abstract": "When we discuss the drug overdose crisis in the United States, we often describe disparities using broad racial and ethnic categories. But what if these categories conceal some of the most striking differences in overdose mortality?",
-      "date": "2026-12-01",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-born-black-hispanic-adults-higher.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "overdose",
+        "heat",
+        "falls",
+        "waves",
         "adults",
-        "mortality",
-        "categories",
-        "us-born",
-        "black",
-        "hispanic",
-        "face"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.829290+00:00"
-    },
-    {
-      "id": "rss-a5008d06568a",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Night shifts not associated with breast cancer risk in Dutch nurses",
-      "authors": "Medical Xpress",
-      "abstract": "A large Dutch study involving more than 55,000 female nurses found no link between working night shifts and their risk of breast cancer. Researchers from the Netherlands Cancer Institute and Utrecht University found no overall association after a follow-up of 13 years. They publish their findings in the Journal of the National Cancer Institute, providing important evidence for a research question that has long been plagued by conflicting results.",
-      "date": "2026-12-01",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-night-shifts-breast-cancer-dutch.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "cancer",
-        "night",
-        "shifts",
-        "breast",
+        "older",
+        "raise",
         "risk",
-        "dutch",
-        "nurses",
-        "found"
+        "especially"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.829528+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.847553+00:00"
     },
     {
-      "id": "rss-358790f438b8",
+      "id": "rss-5395df8f3660",
       "discipline": "clinical",
       "type": "news",
-      "title": "The warning signs of work burnout and how to start the conversation",
+      "title": "Colorectal cancer in young adults: Expert shares risk factors, prevention tips",
       "authors": "Medical Xpress",
-      "abstract": "Burnout: It's a common enough concept, but how do you know if you're experiencing it at work and at home? If you are, you're not alone.",
-      "date": "2026-12-01",
+      "abstract": "You may think that colorectal cancer only strikes older adults. Unfortunately, a growing number of people under 50 are being diagnosed with colorectal cancer. Many younger adults don't consider themselves at risk, since screening for colorectal cancer typically doesn't start until age 45. Dr. Derek Ebner, a gastroenterologist at Mayo Clinic, shares risk factors and tips for prevention.",
+      "date": "2026-12-02",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-burnout-conversation.html",
+      "url": "https://medicalxpress.com/news/2026-12-colorectal-cancer-young-adults-expert.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "work",
-        "burnout",
-        "warning",
-        "signs",
-        "start",
-        "conversation",
-        "common",
-        "enough"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.829693+00:00"
-    },
-    {
-      "id": "rss-7dc0a96deea1",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "AI can predict a patient's risk of death simply by looking at a photograph",
-      "authors": "Medical Xpress",
-      "abstract": "A single photograph of a patient's face can contain surprisingly accurate information about their health. In fact, it may reveal enough to predict their risk of death and when they are likely to die.",
-      "date": "2026-12-01",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "predict",
-        "patient",
-        "risk",
-        "death",
-        "photograph",
-        "their",
-        "simply",
-        "looking"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.829868+00:00"
-    },
-    {
-      "id": "rss-6c891326d297",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Fewer newborns are getting the hepatitis B shot at birth, leaving some babies at risk",
-      "authors": "Medical Xpress",
-      "abstract": "The share of U.S. newborns getting a hepatitis B shot at birth has dropped sharply over a few years, falling from about 80% to under 66%.",
-      "date": "2026-12-01",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-newborns-hepatitis-shot-birth-babies.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "newborns",
-        "getting",
-        "hepatitis",
-        "shot",
-        "birth",
-        "fewer",
-        "leaving",
-        "some"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.830049+00:00"
-    },
-    {
-      "id": "rss-42903a89b6e0",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Number of missing or replaced teeth tied to chronic kidney disease risk",
-      "authors": "Medical Xpress",
-      "abstract": "There is a significant dose-response relationship between the number of missing or replaced teeth and chronic kidney disease (CKD) risk, according to a study recently published in BMC Oral Health.",
-      "date": "2026-12-01",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-teeth-chronic-kidney-disease.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "number",
-        "missing",
-        "replaced",
-        "teeth",
-        "chronic",
-        "kidney",
-        "disease",
-        "risk"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.830219+00:00"
-    },
-    {
-      "id": "rss-f062a7b8bdd9",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Drug duo clears aging cells and cuts liver tumor rates in preclinical models",
-      "authors": "Medical Xpress",
-      "abstract": "Worldwide, liver cancer is the third-leading cause of cancer death, claiming more than 730,000 lives each year. Because the disease is frequently diagnosed at an advanced stage when treatment options are limited, identifying ways to prevent it in high-risk aging adults is a major public health priority. To investigate this, a research team from the University of Minnesota focused on senescent cells, which are aging cells that can no longer divide to create healthy new tissue but continue to linger in the body rather than dying off.",
-      "date": "2026-12-01",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-drug-duo-aging-cells-liver.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "aging",
-        "cells",
-        "liver",
+        "colorectal",
         "cancer",
-        "than",
-        "drug",
-        "clears",
-        "cuts"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.830450+00:00"
-    },
-    {
-      "id": "rss-3312c43484d7",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Live imaging reveals how skin cells seal the gap over the developing spinal cord",
-      "authors": "Medical Xpress",
-      "abstract": "Researchers at UCL have used live imaging to watch, for the first time, how cells coordinate the final stages of spinal cord closure in mice, revealing a key mechanism that helps prevent spina bifida. The study, published in PLOS Biology, shows how cells that will form the skin meet at the midline as the spinal neural tube closes. This process of neural tube closure starts in the third week of gestation in humans and in the second week in mouse embryos.",
-      "date": "2026-12-01",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-imaging-reveals-skin-cells-gap.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "cells",
-        "spinal",
-        "live",
-        "imaging",
-        "skin",
-        "cord",
-        "closure",
-        "that"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.830670+00:00"
-    },
-    {
-      "id": "rss-d0e738bf9247",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Alcohol use has complex associations with mortality",
-      "authors": "Medical Xpress",
-      "abstract": "A prospective cohort study found that long-term, moderate alcohol consumption was associated with a lower risk of all-cause and cardiovascular mortality compared with low alcohol consumption. However, people who never drank alcohol had the lowest risk of all-cause, cardiovascular and cancer mortality. Heavy drinking was associated with a substantially increased risk of death from liver disease.",
-      "date": "2026-12-01",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-alcohol-complex-associations-mortality.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "alcohol",
-        "mortality",
+        "adults",
         "risk",
-        "consumption",
-        "associated",
-        "all-cause",
-        "cardiovascular",
-        "complex"
+        "shares",
+        "factors",
+        "prevention",
+        "tips"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.830860+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.847842+00:00"
     },
     {
-      "id": "rss-3ce6a40fd04b",
+      "id": "rss-c82496346430",
       "discipline": "clinical",
       "type": "news",
-      "title": "Global lung cancer trial shows potential path to reduce recurrence after surgery",
+      "title": "Complex constellation of factors influences where US health systems operate",
       "authors": "Medical Xpress",
-      "abstract": "Promising results from a global clinical trial co-led by Trinity College Dublin professor Patrick Forde show a potential new path to reducing cancer recurrence in lung cancer patients after surgery.",
-      "date": "2026-12-01",
+      "abstract": "In 1970, 90% of hospitals in the U.S. were independently owned, but by 2019, 68% of hospitals had been acquired by larger companies known as \"health systems,\" according to the Bipartisan Policy Center. That number is continuing to increase, according to a team of Penn State researchers, who said that understanding why health systems own or manage hospitals in specific markets may provide insights about which people have access to technologically advanced care and how much certain demographic groups pay for health care.",
+      "date": "2026-12-02",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-global-lung-cancer-trial-potential.html",
+      "url": "https://medicalxpress.com/news/2026-12-complex-constellation-factors-health.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "cancer",
-        "global",
-        "lung",
-        "trial",
-        "potential",
-        "path",
-        "recurrence",
-        "after"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.831058+00:00"
-    },
-    {
-      "id": "rss-8c2ff9046f82",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Reliable electricity reduces deaths in health facilities: Study shows how much is enough to save lives",
-      "authors": "Medical Xpress",
-      "abstract": "Electricity is central to almost everything a modern health facility does. It keeps the lights on, powers refrigeration so vaccines stay cold and is needed for sterilization, diagnostic equipment and other essential services.",
-      "date": "2026-12-01",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-reliable-electricity-deaths-health-facilities.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "electricity",
         "health",
-        "reliable",
-        "reduces",
-        "deaths",
-        "facilities",
-        "shows",
-        "much"
+        "systems",
+        "hospitals",
+        "according",
+        "that",
+        "care",
+        "complex",
+        "constellation"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.831233+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.848125+00:00"
     },
     {
-      "id": "rss-ae9f580ffd1f",
+      "id": "rss-2cdca2810da9",
       "discipline": "clinical",
       "type": "news",
-      "title": "New X-ray tech points to clearer medical scans",
+      "title": "Study examines how the brain plans escape from danger",
       "authors": "Medical Xpress",
-      "abstract": "RMIT University researchers and collaborators have developed a prototype X-ray detector about the size of a postage stamp that could help make future medical scans more accurate and reliable.",
-      "date": "2026-12-01",
+      "abstract": "University of Mississippi researchers have identified a neural pathway that helps coordinate the body's response to danger, research that could have implications for mental and physical health.",
+      "date": "2026-12-02",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-ray-tech-clearer-medical-scans.html",
+      "url": "https://medicalxpress.com/news/2026-12-brain-danger.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "x-ray",
-        "medical",
-        "scans",
-        "tech",
-        "points",
-        "clearer",
-        "rmit",
+        "danger",
+        "have",
+        "that",
+        "examines",
+        "brain",
+        "plans",
+        "escape",
         "university"
       ],
       "readTime": "1 min",
@@ -420,391 +132,871 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.831394+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.848342+00:00"
     },
     {
-      "id": "rss-b6e82c3f2564",
+      "id": "rss-22748c38221b",
       "discipline": "clinical",
       "type": "news",
-      "title": "Spanish-language vaccine misinformation on TikTok reveals gaps in automated moderation",
+      "title": "Combining molecular data reveals hidden tissue structure in brain tumors and Alzheimer's",
       "authors": "Medical Xpress",
-      "abstract": "Research from Universidad Carlos III de Madrid (UC3M) analyzing Spanish-language anti-vaccine videos on TikTok reveals the strategies content creators use to evade the platform's moderation systems through \"linguistic evasion\" techniques, such as using coded words. The study also identifies other tactics that facilitate the spread of these messages, including false scientific references and conspiracy theories. Understanding how these elements combine can help design more effective responses to health misinformation.",
-      "date": "2026-12-01",
+      "abstract": "Researchers at the National University of Singapore (NUS) have developed DIRAC, a computational tool that combines different types of molecular information to map cells within tissues, providing new insights into cancer, Alzheimer's disease and immune function.",
+      "date": "2026-12-02",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-11-spanish-language-vaccine-misinformation-tiktok.html",
+      "url": "https://medicalxpress.com/news/2026-12-combining-molecular-reveals-hidden-tissue.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "spanish-language",
-        "misinformation",
-        "tiktok",
+        "molecular",
+        "alzheimer",
+        "combining",
         "reveals",
-        "moderation",
-        "these",
-        "vaccine",
-        "gaps"
+        "hidden",
+        "tissue",
+        "structure",
+        "brain"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.831608+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.848588+00:00"
     },
     {
-      "id": "rss-cf34f50135b7",
-      "discipline": "cs",
+      "id": "rss-ecd9e02e4f02",
+      "discipline": "clinical",
       "type": "news",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "authors": "TechCrunch AI",
-      "abstract": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "date": "2026-11-30",
+      "title": "Sleep apnea linked to cardiovascular aging",
+      "authors": "Medical Xpress",
+      "abstract": "A study involving Marshall University researchers is shedding new light on how obstructive sleep apnea may contribute to cardiovascular disease and accelerated biological aging.",
+      "date": "2026-12-02",
       "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "url": "https://medicalxpress.com/news/2026-12-apnea-linked-cardiovascular-aging.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "openai",
-        "anthropic",
-        "pace",
-        "echoes",
-        "call",
-        "minus",
-        "details",
-        "hours"
+        "sleep",
+        "apnea",
+        "cardiovascular",
+        "aging",
+        "linked",
+        "involving",
+        "marshall",
+        "university"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.912863+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.848796+00:00"
     },
     {
-      "id": "rss-ca48ed30a227",
-      "discipline": "cs",
+      "id": "rss-889354e49ba9",
+      "discipline": "clinical",
       "type": "news",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "authors": "TechCrunch AI",
-      "abstract": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "date": "2026-11-30",
+      "title": "Eating for the gut microbiome could help you stay healthy and prevent chronic diseases",
+      "authors": "Medical Xpress",
+      "abstract": "Nutrition advice, especially online, can feel like a battleground. Advocates of ketogenic, carnivore, Mediterranean and vegan diets all sound equally convinced, despite recommending very different foods. But could the microbes living in our gut help us decide what to eat?",
+      "date": "2026-12-02",
       "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "url": "https://medicalxpress.com/news/2026-12-gut-microbiome-stay-healthy-chronic.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "openai",
-        "latest",
-        "cracked",
-        "historical",
-        "mystery",
+        "could",
+        "help",
+        "eating",
+        "microbiome",
+        "stay",
+        "healthy",
+        "prevent",
+        "chronic"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:28.849023+00:00"
+    },
+    {
+      "id": "rss-881c5d22d7d6",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Depression during the menopausal transition linked to increased mortality",
+      "authors": "Medical Xpress",
+      "abstract": "Women with depression between the ages of 45 and 55 had a higher risk of dying in the following years compared with women of the same age without such a diagnosis. The association was particularly pronounced for suicide, with the risk almost five times higher, according to a study from Karolinska Institutet published in BMC Medicine.",
+      "date": "2026-12-02",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-depression-menopausal-transition-linked-mortality.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "depression",
+        "women",
+        "higher",
+        "risk",
+        "during",
+        "menopausal",
+        "transition",
+        "linked"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:28.849258+00:00"
+    },
+    {
+      "id": "rss-5acb63b10ecf",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Childhood food allergy rates declining",
+      "authors": "Medical Xpress",
+      "abstract": "Childhood food allergy rates have decreased by almost a third in Australia following changes to infant feeding guidelines a decade ago, according to a new study.",
+      "date": "2026-12-02",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-childhood-food-allergy-declining.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "childhood",
+        "food",
+        "allergy",
+        "rates",
+        "declining",
+        "have",
+        "decreased",
+        "almost"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:28.849457+00:00"
+    },
+    {
+      "id": "rss-18370273606c",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Declining well-being raises red flag for women approaching menopause",
+      "authors": "Medical Xpress",
+      "abstract": "New Monash University research has found that premenopausal women aged 40 and over have significantly poorer psychological well-being than women of the same age a decade ago, raising concerns about their vulnerability as they approach menopause.",
+      "date": "2026-12-02",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-declining-red-flag-women-approaching.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "women",
+        "well-being",
+        "menopause",
+        "declining",
+        "raises",
+        "flag",
+        "approaching",
+        "monash"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:28.849705+00:00"
+    },
+    {
+      "id": "rss-15fa49449fe5",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Zooming in on virtual brains to identify the roots of epilepsy",
+      "authors": "Medical Xpress",
+      "abstract": "Epilepsy covers a wide range of complex neurological disorders that share one characteristic: recurring and unpredictable seizures. But in most patients, the brain mechanisms that cause these seizures remain unknown. This makes finding effective treatments or cures for individuals both urgent and extremely challenging.",
+      "date": "2026-12-02",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-virtual-brains-roots-epilepsy.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "epilepsy",
         "that",
-        "warning",
-        "future"
+        "seizures",
+        "zooming",
+        "virtual",
+        "brains",
+        "identify",
+        "roots"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.913146+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.849943+00:00"
     },
     {
-      "id": "rss-a3b4dce564a8",
-      "discipline": "cs",
+      "id": "rss-c982acf7d611",
+      "discipline": "clinical",
       "type": "news",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "authors": "TechCrunch AI",
-      "abstract": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "date": "2026-11-30",
+      "title": "20-second snapshots reveal how the brain wakes up after a nap",
+      "authors": "Medical Xpress",
+      "abstract": "Researchers at Kochi University of Technology tracked how the brain recovers after waking from deep sleep during an afternoon nap. They analyzed brain activity in consecutive 20-second windows to study sleep inertia, the grogginess people can experience just after waking. The recovery timing varied across brain regions and brainwave frequencies. The team recorded brainwaves using electroencephalography (EEG) while measuring pupil responses and performance on a working memory task.",
+      "date": "2026-12-02",
       "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "url": "https://medicalxpress.com/news/2026-12-snapshots-reveal-brain-nap.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "discovery",
-        "ai-driven",
-        "chemistry",
-        "points",
-        "alien",
-        "google",
-        "molecule",
-        "used"
+        "brain",
+        "after",
+        "second",
+        "waking",
+        "sleep",
+        "snapshots",
+        "reveal",
+        "wakes"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.913303+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.850200+00:00"
     },
     {
-      "id": "rss-8ff12b6cb407",
-      "discipline": "cs",
+      "id": "rss-29de065eeae4",
+      "discipline": "clinical",
       "type": "news",
-      "title": "Google backtracks on controversial AI training policy",
-      "authors": "TechCrunch AI",
-      "abstract": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "date": "2026-11-30",
+      "title": "Dengue infections surge more than 12-fold as world falls behind on 2030 health targets",
+      "authors": "Medical Xpress",
+      "abstract": "Dengue infections have surged worldwide over the past three decades, with an estimated 37.5 million symptomatic infections and 52,700 deaths in 2023, according to a new Global Burden of Disease (GBD) study published in The Lancet Infectious Diseases. Researchers found dengue was the only major communicable disease whose age-standardized health burden increased on average globally between 2000 and 2023, setting it apart from broader progress against infectious diseases.",
+      "date": "2026-12-02",
       "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "url": "https://medicalxpress.com/news/2026-12-dengue-infections-surge-world-falls.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "google",
-        "training",
-        "backtracks",
-        "controversial",
-        "policy",
-        "reversal",
-        "follows",
-        "criticism"
+        "dengue",
+        "infections",
+        "health",
+        "burden",
+        "disease",
+        "infectious",
+        "diseases",
+        "surge"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.913425+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.850461+00:00"
     },
     {
-      "id": "rss-275fa4cb809b",
-      "discipline": "cs",
+      "id": "rss-2dbb3caf54d7",
+      "discipline": "clinical",
       "type": "news",
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "authors": "TechCrunch AI",
-      "abstract": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-      "date": "2026-11-30",
+      "title": "Largest study of its kind maps type 2 diabetes risk in muscle, one cell at a time",
+      "authors": "Medical Xpress",
+      "abstract": "Skeletal muscle, which helps the body perform a wide range of movements, makes up about 40% of body mass.",
+      "date": "2026-12-02",
       "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "url": "https://medicalxpress.com/news/2026-12-largest-kind-diabetes-muscle-cell.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "nvidia",
-        "tightens",
-        "chip",
-        "controls",
-        "hires",
-        "tracking",
-        "requirements",
-        "look"
+        "muscle",
+        "body",
+        "largest",
+        "kind",
+        "maps",
+        "type",
+        "diabetes",
+        "risk"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.913547+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.850688+00:00"
     },
     {
-      "id": "rss-c523792c0afc",
+      "id": "rss-3c284067934c",
       "discipline": "cs",
       "type": "news",
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
       "authors": "TechCrunch AI",
-      "abstract": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "date": "2026-11-30",
+      "abstract": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "date": "2026-12-01",
       "year": 2026,
       "journal": "TechCrunch AI",
       "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "anthropic",
-        "next",
-        "delays",
-        "amodei",
-        "calls",
-        "laws",
-        "slow",
-        "frontier"
+        "jensen",
+        "huang",
+        "timeline",
+        "unfolding",
+        "scandal",
+        "updated",
+        "what",
+        "occurred"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.913673+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.888860+00:00"
     },
     {
-      "id": "rss-d1b26eb482ba",
+      "id": "rss-964ba9d40347",
       "discipline": "cs",
       "type": "news",
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "title": "You can now use Claude by talking to your Apple Watch",
       "authors": "TechCrunch AI",
-      "abstract": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-      "date": "2026-11-30",
+      "abstract": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "date": "2026-12-01",
       "year": 2026,
       "journal": "TechCrunch AI",
       "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "gigabyte",
-        "says",
-        "nvidia",
-        "servers",
-        "reportedly",
-        "china",
-        "were",
-        "shipped"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.913800+00:00"
-    },
-    {
-      "id": "rss-6f70fc680eb6",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "authors": "TechCrunch AI",
-      "abstract": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-      "date": "2026-11-30",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
+        "claude",
         "apple",
-        "news",
-        "strikes",
-        "deals",
-        "publishers",
-        "make",
-        "siri",
-        "more"
+        "watch",
+        "talking",
+        "your",
+        "dedicated",
+        "means",
+        "users"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.913926+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.889066+00:00"
     },
     {
-      "id": "rss-7281d5139d25",
+      "id": "rss-588e770be20d",
       "discipline": "cs",
       "type": "news",
-      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
       "authors": "TechCrunch AI",
-      "abstract": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-      "date": "2026-11-30",
+      "abstract": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "date": "2026-12-01",
       "year": 2026,
       "journal": "TechCrunch AI",
       "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "uses",
+        "spacex",
+        "planning",
+        "launch",
+        "billion",
+        "chips",
         "space",
-        "this",
-        "startup",
-        "predict",
-        "building",
-        "bridge",
-        "collapses"
+        "every",
+        "year"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.914075+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.889225+00:00"
     },
     {
-      "id": "rss-a9891235128e",
+      "id": "rss-5db263d2db5b",
       "discipline": "cs",
       "type": "news",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
       "authors": "TechCrunch AI",
-      "abstract": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-      "date": "2026-11-30",
+      "abstract": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "date": "2026-12-01",
       "year": 2026,
       "journal": "TechCrunch AI",
       "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "startup",
-        "next-gen",
-        "nuvacore",
-        "hits",
-        "valuation",
-        "eight-month-old",
-        "raised",
-        "million"
+        "character",
+        "once",
+        "worth",
+        "over",
+        "bankrupt",
+        "poised",
+        "sell",
+        "user"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.914185+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.889398+00:00"
     },
     {
-      "id": "rss-36cc8c6eacce",
+      "id": "rss-42047fd53373",
       "discipline": "cs",
       "type": "news",
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
       "authors": "TechCrunch AI",
-      "abstract": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
-      "date": "2026-11-30",
+      "abstract": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "date": "2026-12-01",
       "year": 2026,
       "journal": "TechCrunch AI",
       "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "tools",
+        "there",
+        "open-source",
+        "robotics",
+        "sudden",
+        "nugget",
+        "stood",
+        "hugging",
+        "face"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:28.889589+00:00"
+    },
+    {
+      "id": "rss-a1816f27c3e6",
+      "discipline": "cs",
+      "type": "news",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "authors": "TechCrunch AI",
+      "abstract": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "date": "2026-12-01",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "spacex",
+        "power",
+        "starmind",
+        "pollution",
+        "regulations",
+        "wants",
+        "center",
+        "skirting"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:28.889756+00:00"
+    },
+    {
+      "id": "rss-8c960f58bf68",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "authors": "TechCrunch AI",
+      "abstract": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "date": "2026-12-01",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "officially",
+        "meta",
+        "muse",
+        "charm",
+        "sale",
+        "social",
+        "media",
+        "giant"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:28.889915+00:00"
+    },
+    {
+      "id": "rss-58c34ef5f1fb",
+      "discipline": "cs",
+      "type": "news",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "authors": "TechCrunch AI",
+      "abstract": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "date": "2026-12-01",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "openai",
+        "anthropic",
+        "less",
+        "than",
+        "rivals",
+        "find",
+        "agents",
+        "cheat"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:28.890092+00:00"
+    },
+    {
+      "id": "rss-2590ba4e0541",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "authors": "TechCrunch AI",
+      "abstract": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "date": "2026-12-01",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "first",
+        "protect",
         "amazon",
-        "launches",
-        "ai-native",
-        "docs",
-        "sheets",
-        "slides",
-        "challenge"
+        "releases",
+        "open-weight",
+        "ergo",
+        "enterprise",
+        "exhaust"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.914304+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.890269+00:00"
+    },
+    {
+      "id": "rss-795131fb3a50",
+      "discipline": "cs",
+      "type": "news",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "authors": "TechCrunch AI",
+      "abstract": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "date": "2026-12-01",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "judge",
+        "lawyer",
+        "admonishes",
+        "almost",
+        "entirely",
+        "depended",
+        "real-time",
+        "court"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:28.890431+00:00"
+    },
+    {
+      "id": "rss-0f94630a81e1",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "authors": "TechCrunch AI",
+      "abstract": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "date": "2026-12-01",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "google",
+        "search",
+        "traffic",
+        "expands",
+        "tools",
+        "publishers",
+        "dries",
+        "expanding"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:28.890609+00:00"
+    },
+    {
+      "id": "rss-2cbedfe2e7c2",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "authors": "TechCrunch AI",
+      "abstract": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "date": "2026-12-01",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "huang",
+        "china",
+        "national",
+        "security",
+        "violations",
+        "defends",
+        "chip",
+        "strategy"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:28.890778+00:00"
+    },
+    {
+      "id": "rss-2924953f7b6a",
+      "discipline": "cs",
+      "type": "news",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "authors": "TechCrunch AI",
+      "abstract": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "date": "2026-12-01",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "device",
+        "foodmarble",
+        "raises",
+        "breath",
+        "tests",
+        "decode",
+        "microbiome",
+        "startup"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:28.890947+00:00"
+    },
+    {
+      "id": "rss-73f58416bccf",
+      "discipline": "cs",
+      "type": "news",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "authors": "TechCrunch AI",
+      "abstract": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "date": "2026-12-01",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "soket",
+        "india",
+        "leads",
+        "round",
+        "after",
+        "balked",
+        "ambitions",
+        "already"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:28.891114+00:00"
+    },
+    {
+      "id": "rss-c420932bef02",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Children, AI, and chatbots",
+      "authors": "MIT News AI",
+      "abstract": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
+      "date": "2026-12-01",
+      "year": 2026,
+      "journal": "MIT News AI",
+      "source": "MIT News AI",
+      "sourceApi": "RSS",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "children",
+        "chatbots",
+        "during",
+        "this",
+        "year",
+        "arthur",
+        "miller",
+        "lecture"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:28.956882+00:00"
+    },
+    {
+      "id": "rss-09ead2eea28d",
+      "discipline": "cs",
+      "type": "news",
+      "title": "A new form of memory helps robots learn complex skills",
+      "authors": "MIT News AI",
+      "abstract": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+      "date": "2026-12-01",
+      "year": 2026,
+      "journal": "MIT News AI",
+      "source": "MIT News AI",
+      "sourceApi": "RSS",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "form",
+        "memory",
+        "helps",
+        "robots",
+        "learn",
+        "complex",
+        "skills",
+        "method"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:28.957076+00:00"
+    },
+    {
+      "id": "openalex-88c8bbfa038c",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Objective Bayes Factor Based Model Selection for Zero-Inflated Microbiome Count Data Under Jeffreys Prior",
+      "authors": "Paramahansa Pramanik, Arnab K. Maity",
+      "abstract": "Microbiome omics data including 16S rRNA reveal intriguing dynamic associations between the human microbiome and various disease states. Drastic changes in microbiota can be associated with factors like diet, hormonal cycles, diseases, and medical interventions. Along with the identification of specific bacteria taxa associated with diseases, recent advancements give evidence that metabolism, genetics, and environmental factors can model these microbial effects. As a result, often the interest is to select an appropriate model to carry out the further analysis. Toward this end, we propose the Bayes factor approach for model selection based on negative binomial, Poisson, zero-inflated negative binomial, and zero-inflated Poisson models with non-informative Jeffreys prior. We find that both in simulation studies and real data analysis, our Bayes factor remarkably outperform traditional...",
+      "date": "2026-11-30",
+      "year": 2026,
+      "journal": "Statistics in Biopharmaceutical Research",
+      "source": "Statistics in Biopharmaceutical Research",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1080/19466315.2026.2739408",
+      "doi": "10.1080/19466315.2026.2739408",
+      "pdfUrl": "https://arxiv.org/pdf/2401.03649",
+      "keywords": [
+        "Bayes factor",
+        "Microbiome",
+        "Akaike information criterion",
+        "Model selection",
+        "Bayes' theorem",
+        "Statistical Methods and Bayesian Inference",
+        "Statistical Methods and Inference",
+        "Statistical Distribution Estimation and Applications"
+      ],
+      "readTime": "1 min",
+      "citedBy": 30,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:17.631113+00:00"
     },
     {
       "id": "rss-1d67d5f0e2f7",
@@ -836,7 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.063169+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.957255+00:00"
     },
     {
       "id": "rss-688ee3547fa4",
@@ -868,103 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.063317+00:00"
-    },
-    {
-      "id": "rss-a8f02b51fdbd",
-      "discipline": "cs",
-      "type": "news",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "authors": "TechCrunch AI",
-      "abstract": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "date": "2026-11-29",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "smart",
-        "human",
-        "contact",
-        "lenses",
-        "bandages",
-        "tech",
-        "getting",
-        "closer"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.914428+00:00"
-    },
-    {
-      "id": "rss-35206d26551e",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "authors": "TechCrunch AI",
-      "abstract": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "date": "2026-11-29",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "secretly",
-        "dates",
-        "whatever",
-        "record",
-        "your",
-        "hedge",
-        "fund",
-        "manager"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.914557+00:00"
-    },
-    {
-      "id": "rss-294bec55f3d3",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "authors": "TechCrunch AI",
-      "abstract": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "date": "2026-11-29",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "rocket",
-        "indian",
-        "rival",
-        "lovable",
-        "replit",
-        "shutting",
-        "down",
-        "backed"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:10.914678+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.957418+00:00"
     },
     {
       "id": "openalex-006d5aadaa68",
@@ -996,7 +1092,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.191544+00:00"
+      "_retrievedAt": "2026-12-02T02:11:17.632918+00:00"
     },
     {
       "id": "openalex-b11d43e8145b",
@@ -1028,7 +1124,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.191923+00:00"
+      "_retrievedAt": "2026-12-02T02:11:17.633379+00:00"
     },
     {
       "id": "rss-18f6fe74a977",
@@ -1060,7 +1156,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.063475+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.957628+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1092,7 +1188,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.385265+00:00"
+      "_retrievedAt": "2026-12-02T02:11:29.138906+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1124,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.386219+00:00"
+      "_retrievedAt": "2026-12-02T02:11:29.139955+00:00"
     },
     {
       "id": "rss-b32ac07624da",
@@ -1156,7 +1252,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.063595+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.957785+00:00"
     },
     {
       "id": "rss-0b0fc91a6fe7",
@@ -1188,7 +1284,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.063731+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.957956+00:00"
     },
     {
       "id": "rss-8f43ebd24f86",
@@ -1220,7 +1316,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.386568+00:00"
+      "_retrievedAt": "2026-12-02T02:11:29.140375+00:00"
     },
     {
       "id": "rss-1be0c8be1e90",
@@ -1252,7 +1348,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.386749+00:00"
+      "_retrievedAt": "2026-12-02T02:11:29.140614+00:00"
     },
     {
       "id": "rss-221852fdc1d5",
@@ -1284,7 +1380,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.063873+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.958135+00:00"
     },
     {
       "id": "rss-919b9e2571a0",
@@ -1316,7 +1412,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.064021+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.958290+00:00"
     },
     {
       "id": "rss-ed058fad0abe",
@@ -1348,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.064146+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.958453+00:00"
     },
     {
       "id": "rss-14aaaf5d0ed3",
@@ -1380,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.386944+00:00"
+      "_retrievedAt": "2026-12-02T02:11:29.140839+00:00"
     },
     {
       "id": "rss-38f03c05cd46",
@@ -1412,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.064278+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.958646+00:00"
     },
     {
       "id": "rss-3a9a5bd5a16e",
@@ -1444,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.064404+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.958816+00:00"
     },
     {
       "id": "rss-d64bb8f2ab80",
@@ -1476,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.064521+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.958971+00:00"
     },
     {
       "id": "rss-ba4aafa8c0e1",
@@ -1508,71 +1604,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.064638+00:00"
-    },
-    {
-      "id": "rss-d75f12a13840",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Putting a spotlight on AI, society, and humanity",
-      "authors": "MIT News AI",
-      "abstract": "Supported by the MIT Human Insight Collaborative, scholars are exploring how AI is impacting the human experience and reshaping higher education.",
-      "date": "2026-11-17",
-      "year": 2026,
-      "journal": "MIT News AI",
-      "source": "MIT News AI",
-      "sourceApi": "RSS",
-      "url": "https://news.mit.edu/2026/putting-spotlight-ai-society-humanity-1117",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "human",
-        "putting",
-        "spotlight",
-        "society",
-        "humanity",
-        "supported",
-        "insight",
-        "collaborative"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.064749+00:00"
-    },
-    {
-      "id": "rss-226d0308c9bb",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Q&A: Why building math muscles remains important in the AI era",
-      "authors": "MIT News AI",
-      "abstract": "Assistant Professor John Urschel explains why learning the fundamental skills of mathematics is still essential despite the evolution of AI tools.",
-      "date": "2026-11-17",
-      "year": 2026,
-      "journal": "MIT News AI",
-      "source": "MIT News AI",
-      "sourceApi": "RSS",
-      "url": "https://news.mit.edu/2026/qa-why-building-math-muscles-remains-important-ai-era-1117",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "building",
-        "math",
-        "muscles",
-        "remains",
-        "important",
-        "assistant",
-        "professor",
-        "john"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.064867+00:00"
+      "_retrievedAt": "2026-12-02T02:11:28.959126+00:00"
     },
     {
       "id": "rss-00819e71329f",
@@ -1604,7 +1636,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.387088+00:00"
+      "_retrievedAt": "2026-12-02T02:11:29.141009+00:00"
     },
     {
       "id": "rss-52c6da3b3f36",
@@ -1636,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.387243+00:00"
+      "_retrievedAt": "2026-12-02T02:11:29.141197+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1668,7 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.891308+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.323473+00:00"
     },
     {
       "id": "rss-ee3b71fee41a",
@@ -1700,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.387502+00:00"
+      "_retrievedAt": "2026-12-02T02:11:29.141497+00:00"
     },
     {
       "id": "rss-948f337f76fa",
@@ -1732,7 +1764,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.387703+00:00"
+      "_retrievedAt": "2026-12-02T02:11:29.141766+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1764,7 +1796,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.245250+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.364978+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -1792,11 +1824,11 @@ window.LIVE_FEED_DATA = {
         "Single-cell and spatial transcriptomics"
       ],
       "readTime": "1 min",
-      "citedBy": 18,
+      "citedBy": 19,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.145071+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.848835+00:00"
     },
     {
       "id": "rss-36da62e14d67",
@@ -1828,7 +1860,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:11.388274+00:00"
+      "_retrievedAt": "2026-12-02T02:11:29.142378+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -1860,7 +1892,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.143595+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.847304+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -1892,7 +1924,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.890059+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.322070+00:00"
+    },
+    {
+      "id": "openalex-c377d8711286",
+      "discipline": "cs",
+      "type": "paper",
+      "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
+      "authors": "Yaxuan Li, Yuxin Zuo, Bingxiang He, Jinqian Zhang, Chaojun Xiao, Cheng Qian",
+      "abstract": "On-policy distillation (OPD) has become a core technique in the post-training of large language models, yet its training dynamics remain poorly understood. This paper provides a systematic investigation of OPD dynamics and mechanisms. We first identify that two conditions govern whether OPD succeeds or fails: (i) the student and teacher should share compatible thinking patterns; and (ii) even with consistent thinking patterns and higher scores, the teacher must offer genuinely new capabilities beyond what the student has seen during training. We validate these findings through weak-to-strong reverse distillation, showing that same-family 1.5B and 7B teachers are distributionally indistinguishable from the student's perspective. Probing into the token-level mechanism, we show that successful OPD is characterized by progressive alignment on high-probability tokens at student-visited sta...",
+      "date": "2026-11-01",
+      "year": 2026,
+      "journal": "Transactions on machine learning research",
+      "source": "Transactions on machine learning research",
+      "sourceApi": "OpenAlex",
+      "url": "https://openreview.net/forum?id=IiwJEHxlA1",
+      "doi": "10.48550/arxiv.2604.13016",
+      "pdfUrl": "https://openreview.net/forum?id=IiwJEHxlA1",
+      "keywords": [
+        "Set (abstract data type)",
+        "Distillation",
+        "Computer science",
+        "Raising (metalworking)",
+        "Recipe",
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "readTime": "1 min",
+      "citedBy": 387,
+      "qualityScore": 84.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:16.365641+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -1924,7 +1988,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.143848+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.847606+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -1956,7 +2020,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.891020+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.323178+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -1984,11 +2048,11 @@ window.LIVE_FEED_DATA = {
         "Explainable Artificial Intelligence (XAI)"
       ],
       "readTime": "1 min",
-      "citedBy": 306,
+      "citedBy": 308,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.247311+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.367292+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2020,7 +2084,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.142403+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.845997+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2052,7 +2116,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.190259+00:00"
+      "_retrievedAt": "2026-12-02T02:11:17.631726+00:00"
+    },
+    {
+      "id": "openalex-a364e3e2386e",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "CADS: a comprehensive anatomical dataset and segmentation for whole-body anatomy in computed tomography",
+      "authors": "Murong Xu, Fernando A. Navarro, Maksym Fritsak, İbrahim Ethem Hamamcı, Suprosanna Shit, Bastian Wittmann",
+      "abstract": "Volumetric computed tomography (CT) segmentation supports quantitative image analysis, but most AI-based methods remain organ-specific, with fragmented models, inconsistent label definitions, and heterogeneous training and evaluation protocols. Here we present CADS, a unified data-model framework for scalable and generalizable whole-body CT segmentation. We construct a SNOMED-CT-referenced anatomical label space harmonizing heterogeneous cohorts from over 100 imaging centers, yielding complete annotations of 167 structures across 22,022 CT volumes and markedly expanding anatomical coverage and scale beyond existing resources. To complete labels on sparsely annotated CTs, we combine self-training with shape-informed quality control based on neural implicit functions, curating high-quality pseudo-labels. Trained on this resource, CADS shows robust whole-body segmentation across distribu...",
+      "date": "2026-10-28",
+      "year": 2026,
+      "journal": "Nature Communications",
+      "source": "Nature Communications",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1038/s41467-026-78732-1",
+      "doi": "10.1038/s41467-026-78732-1",
+      "pdfUrl": "https://doi.org/10.1038/s41467-026-78732-1",
+      "keywords": [
+        "Segmentation",
+        "Computer science",
+        "Artificial intelligence",
+        "Computed tomography",
+        "Software",
+        "Medical Image Segmentation Techniques",
+        "Medical Imaging and Analysis",
+        "Anatomy and Medical Technology"
+      ],
+      "readTime": "1 min",
+      "citedBy": 17,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:17.633689+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2084,7 +2180,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.890650+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.322767+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2116,7 +2212,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.189980+00:00"
+      "_retrievedAt": "2026-12-02T02:11:17.631385+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2148,7 +2244,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.891639+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.323822+00:00"
     },
     {
       "id": "openalex-e93dd4d183a9",
@@ -2180,7 +2276,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.248626+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.368861+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2208,11 +2304,11 @@ window.LIVE_FEED_DATA = {
         "Face and Expression Recognition"
       ],
       "readTime": "1 min",
-      "citedBy": 25,
+      "citedBy": 26,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.888813+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.320611+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2240,11 +2336,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 1115,
+      "citedBy": 1128,
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.244399+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.363791+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2276,7 +2372,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.192187+00:00"
+      "_retrievedAt": "2026-12-02T02:11:17.633981+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2308,7 +2404,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.889708+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.321661+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2336,11 +2432,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 757,
+      "citedBy": 764,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.244749+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.364167+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2368,11 +2464,11 @@ window.LIVE_FEED_DATA = {
         "Software Engineering Research"
       ],
       "readTime": "1 min",
-      "citedBy": 520,
+      "citedBy": 523,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.245549+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.364501+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2400,11 +2496,11 @@ window.LIVE_FEED_DATA = {
         "Topic Modeling"
       ],
       "readTime": "1 min",
-      "citedBy": 374,
+      "citedBy": 376,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.246444+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.366654+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2432,11 +2528,11 @@ window.LIVE_FEED_DATA = {
         "Ethics and Social Impacts of AI"
       ],
       "readTime": "1 min",
-      "citedBy": 332,
+      "citedBy": 333,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.247052+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.366993+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2464,43 +2560,11 @@ window.LIVE_FEED_DATA = {
         "Neural Networks and Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 266,
+      "citedBy": 271,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.247809+00:00"
-    },
-    {
-      "id": "openalex-d7c355c004f5",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos",
-      "authors": "Shenyuan Gao, William Liang, Kaiyuan Zheng, Ayaan Malik, Seonghyeon Ye, Sihyun Yu",
-      "abstract": "Being able to simulate the outcomes of actions in varied environments will revolutionize the development of generalist agents at scale. However, modeling these world dynamics, especially for dexterous robotics tasks, poses significant challenges due to limited data coverage and scarce action labels. As an endeavor towards this end, we introduce DreamDojo, a foundation world model that learns diverse interactions and dexterous controls from 44k hours of egocentric human videos. Our data mixture represents the largest video dataset to date for world model pretraining, spanning a wide range of daily scenarios with diverse objects and skills. To address the scarcity of action labels, we introduce continuous latent actions as unified proxy actions, enhancing interaction knowledge transfer from unlabeled videos. After post-training on small-scale target robot data, DreamDojo demonstrates a...",
-      "date": "2026-09-29",
-      "year": 2026,
-      "journal": "International Conference on Machine Learning",
-      "source": "International Conference on Machine Learning",
-      "sourceApi": "OpenAlex",
-      "url": "https://proceedings.mlr.press/v306/gao26q.html",
-      "doi": "10.48550/arxiv.2602.06949",
-      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gao26q/gao26q.pdf",
-      "keywords": [
-        "Artificial intelligence",
-        "Computer science",
-        "Action (physics)",
-        "Context (archaeology)",
-        "Robotics",
-        "Reinforcement Learning in Robotics",
-        "Robot Manipulation and Learning",
-        "AI-based Problem Solving and Planning"
-      ],
-      "readTime": "1 min",
-      "citedBy": 235,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.248903+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.367912+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2532,7 +2596,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.142718+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.846684+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2564,7 +2628,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.888025+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.319700+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2596,7 +2660,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.888579+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.320327+00:00"
     },
     {
       "id": "openalex-fd45ad4000a4",
@@ -2628,7 +2692,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.891876+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.324092+00:00"
     },
     {
       "id": "openalex-be9ca80f43dd",
@@ -2660,7 +2724,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.892168+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.324392+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2692,7 +2756,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.141207+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.844667+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2724,39 +2788,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.180913+00:00"
-    },
-    {
-      "id": "openalex-88c8bbfa038c",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Objective Bayes Factor Based Model Selection for Zero-Inflated Microbiome Count Data Under Jeffreys Prior",
-      "authors": "Paramahansa Pramanik, Arnab K. Maity",
-      "abstract": "Microbiome omics data including 16S rRNA reveal intriguing dynamic associations between the human microbiome and various disease states. Drastic changes in microbiota can be associated with factors like diet, hormonal cycles, diseases, and medical interventions. Along with the identification of specific bacteria taxa associated with diseases, recent advancements give evidence that metabolism, genetics, and environmental factors can model these microbial effects. As a result, often the interest is to select an appropriate model to carry out the further analysis. Toward this end, we propose the Bayes factor approach for model selection based on negative binomial, Poisson, zero-inflated negative binomial, and zero-inflated Poisson models with non-informative Jeffreys prior. We find that both in simulation studies and real data analysis, our Bayes factor remarkably outperform traditional...",
-      "date": "2026-09-25",
-      "year": 2026,
-      "journal": "Statistics in Biopharmaceutical Research",
-      "source": "Statistics in Biopharmaceutical Research",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1080/19466315.2026.2739408",
-      "doi": "10.1080/19466315.2026.2739408",
-      "pdfUrl": "https://arxiv.org/pdf/2401.03649",
-      "keywords": [
-        "Bayes factor",
-        "Microbiome",
-        "Akaike information criterion",
-        "Model selection",
-        "Bayes' theorem",
-        "Statistical Methods and Bayesian Inference",
-        "Statistical Methods and Inference",
-        "Statistical Distribution Estimation and Applications"
-      ],
-      "readTime": "1 min",
-      "citedBy": 30,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.189741+00:00"
+      "_retrievedAt": "2026-12-02T02:11:17.621622+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -2788,7 +2820,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.189480+00:00"
+      "_retrievedAt": "2026-12-02T02:11:17.630808+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -2820,7 +2852,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.141537+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.845035+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -2852,7 +2884,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.888322+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.320028+00:00"
     },
     {
       "id": "openalex-4eeff6704837",
@@ -2884,7 +2916,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.892492+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.324734+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -2916,7 +2948,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.191086+00:00"
+      "_retrievedAt": "2026-12-02T02:11:17.632360+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -2944,11 +2976,11 @@ window.LIVE_FEED_DATA = {
         "Genomics and Chromatin Dynamics"
       ],
       "readTime": "1 min",
-      "citedBy": 39,
+      "citedBy": 40,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.143023+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.846314+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -2976,11 +3008,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 377,
+      "citedBy": 379,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.246200+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.366000+00:00"
     },
     {
       "id": "openalex-ee7054085a86",
@@ -3008,11 +3040,11 @@ window.LIVE_FEED_DATA = {
         "Multimodal Machine Learning Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 257,
+      "citedBy": 258,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.248095+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.368222+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3040,11 +3072,11 @@ window.LIVE_FEED_DATA = {
         "Probability and Statistical Research"
       ],
       "readTime": "1 min",
-      "citedBy": 250,
+      "citedBy": 251,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.248304+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.368464+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3076,7 +3108,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.190840+00:00"
+      "_retrievedAt": "2026-12-02T02:11:17.632083+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3108,7 +3140,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.889070+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.320899+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3140,7 +3172,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.890371+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.322432+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3172,7 +3204,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.189238+00:00"
+      "_retrievedAt": "2026-12-02T02:11:17.630525+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3200,43 +3232,11 @@ window.LIVE_FEED_DATA = {
         "T-cell and B-cell Immunology"
       ],
       "readTime": "1 min",
-      "citedBy": 59,
+      "citedBy": 61,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.141784+00:00"
-    },
-    {
-      "id": "openalex-a3a6db878676",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Fifth Universal Definition of Myocardial Infarction (2026)",
-      "authors": "Nicholas L. Mills, Laura Kristin Newby, Sarah J. Zaman, Wael A. Almahmeed, Chiara Bucciarelli‐Ducci, Monica M Colvin",
-      "abstract": "1. Executive summary 4 2. Context 4 3. Objective 5 4. What is new 5 5. Definition of myocardial infarction 5 6. Acute and chronic myocardial injury 7 6.1. Acute myocardial injury 8 6.2. Chronic myocardial injury 8 7. Classification of myocardial infarction 9 7.1. Approaches to the classification of myocardial infarction 9 7.1.1. Classification based on aetiology 9 7.1.2. Classification based on the electrocardiogram 10 7.2. Clinical classification of myocardial infarction 10 7.2.1. Primary myocardial infarction 10 7.2.2. Secondary myocardial infarction 13 7.2.3. Procedure-related myocardial infarction 16 8. Diagnosis of myocardial infarction following sudden death 19 9. Silent or unrecognized myocardial infarction 20 10. Unstable angina 20 11. Myocardial injury with non-obstructive coronary arteries 21 12. Symptoms of myocardial infarction 21 13. The electrocardiogram 21 14. Cardiac b...",
-      "date": "2026-08-28",
-      "year": 2026,
-      "journal": "Journal of the American College of Cardiology",
-      "source": "Journal of the American College of Cardiology",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1016/j.jacc.2026.07.025",
-      "doi": "10.1016/j.jacc.2026.07.025",
-      "pdfUrl": "https://academic.oup.com/eurheartj/advance-article-pdf/doi/10.1093/eurheartj/ehag101/70792021/ehag101.pdf",
-      "keywords": [
-        "Medicine",
-        "Myocardial infarction",
-        "Cardiology",
-        "Internal medicine",
-        "Task force",
-        "Acute Myocardial Infarction Research",
-        "Cardiac Imaging and Diagnostics",
-        "Cardiac Ischemia and Reperfusion"
-      ],
-      "readTime": "21 min",
-      "citedBy": 67,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.185816+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.845320+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3264,11 +3264,43 @@ window.LIVE_FEED_DATA = {
         "Cardiovascular and exercise physiology"
       ],
       "readTime": "19 min",
-      "citedBy": 66,
+      "citedBy": 70,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.188853+00:00"
+      "_retrievedAt": "2026-12-02T02:11:17.626270+00:00"
+    },
+    {
+      "id": "openalex-a3a6db878676",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Fifth Universal Definition of Myocardial Infarction (2026)",
+      "authors": "Nicholas L. Mills, Laura Kristin Newby, Sarah J. Zaman, Wael A. Almahmeed, Chiara Bucciarelli‐Ducci, Monica M Colvin",
+      "abstract": "1. Executive summary 4 2. Context 4 3. Objective 5 4. What is new 5 5. Definition of myocardial infarction 5 6. Acute and chronic myocardial injury 7 6.1. Acute myocardial injury 8 6.2. Chronic myocardial injury 8 7. Classification of myocardial infarction 9 7.1. Approaches to the classification of myocardial infarction 9 7.1.1. Classification based on aetiology 9 7.1.2. Classification based on the electrocardiogram 10 7.2. Clinical classification of myocardial infarction 10 7.2.1. Primary myocardial infarction 10 7.2.2. Secondary myocardial infarction 13 7.2.3. Procedure-related myocardial infarction 16 8. Diagnosis of myocardial infarction following sudden death 19 9. Silent or unrecognized myocardial infarction 20 10. Unstable angina 20 11. Myocardial injury with non-obstructive coronary arteries 21 12. Symptoms of myocardial infarction 21 13. The electrocardiogram 21 14. Cardiac b...",
+      "date": "2026-08-28",
+      "year": 2026,
+      "journal": "Journal of the American College of Cardiology",
+      "source": "Journal of the American College of Cardiology",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1016/j.jacc.2026.07.025",
+      "doi": "10.1016/j.jacc.2026.07.025",
+      "pdfUrl": "https://academic.oup.com/eurheartj/advance-article-pdf/doi/10.1093/eurheartj/ehag101/70792021/ehag101.pdf",
+      "keywords": [
+        "Medicine",
+        "Myocardial infarction",
+        "Cardiology",
+        "Internal medicine",
+        "Task force",
+        "Acute Myocardial Infarction Research",
+        "Cardiac Imaging and Diagnostics",
+        "Cardiac Ischemia and Reperfusion"
+      ],
+      "readTime": "21 min",
+      "citedBy": 68,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-02T02:11:17.630080+00:00"
     },
     {
       "id": "openalex-772b7b4bc42c",
@@ -3300,7 +3332,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.145640+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.849472+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3328,11 +3360,11 @@ window.LIVE_FEED_DATA = {
         "Robot Manipulation and Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 424,
+      "citedBy": 432,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.245857+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.365322+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3364,7 +3396,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.144684+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.848474+00:00"
     },
     {
       "id": "openalex-26237de6c6dd",
@@ -3396,7 +3428,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.142092+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.845651+00:00"
     },
     {
       "id": "openalex-506180faa30c",
@@ -3428,7 +3460,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.143332+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.847019+00:00"
     },
     {
       "id": "openalex-5d6d48b88b97",
@@ -3460,7 +3492,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.144136+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.847892+00:00"
     },
     {
       "id": "openalex-50c318e007c8",
@@ -3488,11 +3520,11 @@ window.LIVE_FEED_DATA = {
         "Robotic Locomotion and Control"
       ],
       "readTime": "1 min",
-      "citedBy": 370,
+      "citedBy": 379,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.246746+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.366344+00:00"
     },
     {
       "id": "openalex-df09ae142fc6",
@@ -3524,7 +3556,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.144408+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.848188+00:00"
     },
     {
       "id": "openalex-9848aacf7bb1",
@@ -3556,7 +3588,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:05.145358+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.849153+00:00"
     },
     {
       "id": "openalex-8f980c3bafcc",
@@ -3584,11 +3616,11 @@ window.LIVE_FEED_DATA = {
         "Artificial Intelligence in Healthcare and Education"
       ],
       "readTime": "1 min",
-      "citedBy": 16,
+      "citedBy": 17,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.889326+00:00"
+      "_retrievedAt": "2026-12-02T02:11:18.321194+00:00"
     },
     {
       "id": "openalex-838b1babffe0",
@@ -3620,39 +3652,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:04.247566+00:00"
-    },
-    {
-      "id": "openalex-23e74f3e558d",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Cancer drug response and resistance: molecular mechanisms and combating strategies",
-      "authors": "Xiaoxia Cheng, Miaochun Xu, Juncheng Wei, Canhui Cao",
-      "abstract": "Despite remarkable advances in cancer drug treatment, including chemotherapy, targeted therapy, and immunotherapy, therapeutic resistance remains a formidable clinical barrier, limiting durable responses and long-term survival. Drug resistance can be broadly categorized as intrinsic, where tumors fail to respond to initial treatment, or acquired, which emerges during or after therapy due to adaptive or evolutionary processes. A comprehensive understanding of the multifactorial and dynamic nature of resistance is essential for improving treatment efficacy. In this review, we systematically examine the molecular and cellular determinants of drug response and resistance across 22 cancer types, highlighting key resistance mechanisms such as compensatory pathway activation, phenotypic plasticity, immune evasion, enhanced DNA damage repair, and the survival of drug-tolerant persister cells....",
-      "date": "2026-08-03",
-      "year": 2026,
-      "journal": "Signal Transduction and Targeted Therapy",
-      "source": "Signal Transduction and Targeted Therapy",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1038/s41392-026-02924-w",
-      "doi": "10.1038/s41392-026-02924-w",
-      "pdfUrl": "https://www.nature.com/articles/s41392-026-02924-w.pdf",
-      "keywords": [
-        "Medicine",
-        "Drug",
-        "Cancer",
-        "Drug response",
-        "Cancer drugs",
-        "Cancer Cells and Metastasis",
-        "Drug Transport and Resistance Mechanisms",
-        "Lung Cancer Treatments and Mutations"
-      ],
-      "readTime": "1 min",
-      "citedBy": 22,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-01T01:53:06.190533+00:00"
+      "_retrievedAt": "2026-12-02T02:11:16.367609+00:00"
     }
   ]
 };
