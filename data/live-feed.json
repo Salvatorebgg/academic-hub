@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:42:20.488869+00:00",
+  "generatedAt": "2026-12-09T20:46:20.840269+00:00",
   "total": 115,
   "sources": [
     "RSS",
@@ -7,452 +7,772 @@
   ],
   "papers": [
     {
-      "id": "rss-05ca2fd5a72a",
+      "id": "rss-0a08333aa232",
       "discipline": "clinical",
       "type": "news",
-      "title": "Schizophrenia patients are dying from undiagnosed heart disease",
+      "title": "Particle 101: Antibiotic resistance",
       "authors": "Medical Xpress",
-      "abstract": "People with schizophrenia have a life expectancy that is 14.5 years shorter than that of the general population. This has long been known, but researchers are now on the trail of potential causes. A new study from NTNU, published in Psychiatry Research, shows that people with schizophrenia die more than twice as often from ischemic heart disease as the general population. Yet they are not diagnosed with the disease nearly as frequently as the mortality rate would suggest. The condition often goes undetected until it is too late, and treatment is not initiated in time.",
+      "abstract": "The human race has been playing an ongoing game of hide-and-seek with bacteria for eons.",
       "date": "2026-12-09",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-schizophrenia-patients-dying-undiagnosed-heart.html",
+      "url": "https://medicalxpress.com/news/2026-12-particle-antibiotic-resistance.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "schizophrenia",
-        "disease",
-        "that",
-        "heart",
-        "people",
-        "than",
-        "general",
-        "population"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.151292+00:00"
-    },
-    {
-      "id": "rss-1ed1314a329b",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "New York single-payer plan would cut health spending by nearly $45 billion annually, according to new analysis",
-      "authors": "Medical Xpress",
-      "abstract": "Universal health care legislation pending in the New York State Senate and Assembly could provide single-payer coverage to all 20 million New Yorkers and raise payments to doctors and hospitals while reducing health spending by 11.2%, or nearly $45 billion annually, according to an economic analysis released today by the Political Economy Research Institute (PERI) at the University of Massachusetts Amherst.",
-      "date": "2026-12-09",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-york-payer-health-billion-annually.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "health",
-        "york",
-        "single-payer",
-        "spending",
-        "nearly",
-        "billion",
-        "annually",
-        "according"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.151667+00:00"
-    },
-    {
-      "id": "rss-dec30af33469",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Scientists once dismissed these body parts as useless—now they're finding out what they do",
-      "authors": "Medical Xpress",
-      "abstract": "For decades, the pyramidalis, a small triangular muscle in the lower abdomen, was thought to serve no purpose. Now, researchers in Australia have shown that it does have a job.",
-      "date": "2026-12-09",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-scientists-dismissed-body-useless-theyre.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "they",
-        "have",
-        "scientists",
-        "once",
-        "dismissed",
-        "these",
-        "body",
-        "parts"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.151926+00:00"
-    },
-    {
-      "id": "rss-64c38c2f580e",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Closing gambling venues linked to fewer suicides",
-      "authors": "Medical Xpress",
-      "abstract": "Closing gambling venues has been linked to a fall in the number of suicides among people living nearby in a study led by a University of Manchester researcher.",
-      "date": "2026-12-09",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-gambling-venues-linked-suicides.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "closing",
-        "gambling",
-        "venues",
-        "linked",
-        "suicides",
-        "fewer",
+        "particle",
+        "antibiotic",
+        "resistance",
+        "human",
+        "race",
         "been",
-        "fall"
+        "playing",
+        "ongoing"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.152141+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.108450+00:00"
     },
     {
-      "id": "rss-2dbdafe6f5ca",
+      "id": "rss-962ff9d1c584",
       "discipline": "clinical",
       "type": "news",
-      "title": "Exercise likely lessens relapse risk in multiple sclerosis",
+      "title": "Blocking a gene pair may boost cancer immunotherapy responses",
       "authors": "Medical Xpress",
-      "abstract": "Exercise very likely reduces the risk of relapse in people with multiple sclerosis (MS) and may offer additional benefits beyond symptom management, suggests a pooled data analysis of the current evidence, published online in the Journal of Neurology Neurosurgery & Psychiatry.",
+      "abstract": "Researchers at the Broad Institute and the Massachusetts General Hospital Center for Cancer Research have discovered an unexpected pair of genes that help tumors evade the immune system. Known as a \"paralog pair,\" the genes perform the same function in suppressing antitumor immunity. The researchers discovered the pair only by blocking both genes in unison, which had never been done before. They found that inhibiting both genes improved immunotherapy response in animal tumor models.",
       "date": "2026-12-09",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-lessens-relapse-multiple-sclerosis.html",
+      "url": "https://medicalxpress.com/news/2026-12-blocking-gene-pair-boost-cancer.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "exercise",
-        "likely",
-        "relapse",
+        "pair",
+        "genes",
+        "blocking",
+        "cancer",
+        "immunotherapy",
+        "researchers",
+        "discovered",
+        "that"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.108737+00:00"
+    },
+    {
+      "id": "rss-fbfb92a48706",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Cancer and vitamin D: Better survival odds with adequate levels",
+      "authors": "Medical Xpress",
+      "abstract": "Vitamin D deficiency is especially common among older adults and has been linked to higher cancer mortality in numerous observational studies. However, large intervention trials conducted in the United States and Australia, the VITAL trial and the D-Health trial, found no reduction in cancer mortality or new cancer diagnoses with regular vitamin D supplementation.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-cancer-vitamin-d-survival-odds.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "cancer",
+        "vitamin",
+        "mortality",
+        "trial",
+        "better",
+        "survival",
+        "odds",
+        "adequate"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.108959+00:00"
+    },
+    {
+      "id": "rss-b334d650707a",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "How sensory nerves shape the development of heat-producing fat",
+      "authors": "Medical Xpress",
+      "abstract": "Fat is more than a storage site for excess energy. It is a dynamic tissue that responds to signals from the nervous system, helping the body adapt to changes in temperature and nutritional conditions. But how do sensory nerves, best known for detecting pain and temperature, influence the development of heat-producing fat?",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-sensory-nerves-fat.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "sensory",
+        "nerves",
+        "development",
+        "heat-producing",
+        "temperature",
+        "shape",
+        "more",
+        "than"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.109161+00:00"
+    },
+    {
+      "id": "rss-640b370e6656",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "'Rewired' immunity may raise heart disease risk even after treatment of hypertension",
+      "authors": "Medical Xpress",
+      "abstract": "Researchers at Vanderbilt Health and Indiana University may have solved a long-standing medical mystery—why patients with hypertension are at an elevated risk of heart disease, even after medication has lowered their blood pressure to normal.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-rewired-immunity-heart-disease-treatment.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "heart",
+        "disease",
         "risk",
+        "even",
+        "after",
+        "hypertension",
+        "rewired",
+        "immunity"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.109372+00:00"
+    },
+    {
+      "id": "rss-d14c28b18386",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Brief discontinuation of methotrexate beneficial after recombinant zoster vaccine in RA",
+      "authors": "Medical Xpress",
+      "abstract": "For patients with rheumatoid arthritis (RA), temporary discontinuation of methotrexate for two weeks after each recombinant zoster vaccine (RZV) dose enhances humoral and cellular immune responses, according to a study published online Nov. 30 in Arthritis & Rheumatology.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-discontinuation-methotrexate-beneficial-recombinant-zoster.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "discontinuation",
+        "methotrexate",
+        "after",
+        "recombinant",
+        "zoster",
+        "vaccine",
+        "arthritis",
+        "brief"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.109573+00:00"
+    },
+    {
+      "id": "rss-bdb0c475395a",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Maternal biological signature during pregnancy predicts offspring eczema risk",
+      "authors": "Medical Xpress",
+      "abstract": "Researchers from the National University of Singapore (NUS) have uncovered a maternal-prenatal biological profile that disrupts early-life gut microbial establishment in infants, increasing the risk of eczema development.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-maternal-biological-signature-pregnancy-offspring.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "biological",
+        "eczema",
+        "risk",
+        "maternal",
+        "signature",
+        "during",
+        "pregnancy",
+        "predicts"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.109768+00:00"
+    },
+    {
+      "id": "rss-47fbc4a858a2",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Jekyll-and-Hyde cells could be key to new multiple sclerosis treatments",
+      "authors": "Medical Xpress",
+      "abstract": "As multiple sclerosis progresses, it causes vision problems, memory troubles, mobility challenges and much, much more. It affects just about every aspect of a person's life, and although new drugs have made it easier to live with MS, there is no cure.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-jekyll-hyde-cells-key-multiple.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
         "multiple",
         "sclerosis",
-        "lessens",
-        "very"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.152377+00:00"
-    },
-    {
-      "id": "rss-0961f3de9b7d",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "UK doctors' safeguarding training hasn't kept up with kids' online gaming risks",
-      "authors": "Medical Xpress",
-      "abstract": "U.K. doctors' safeguarding training hasn't kept up with the risks a growing number of child online gamers face from adult predators on these platforms, suggests an opinion piece published online in the Archives of Disease in Childhood.",
-      "date": "2026-12-09",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-uk-doctors-safeguarding-hasnt-kids.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "online",
-        "doctors",
-        "safeguarding",
-        "training",
-        "hasn",
-        "kept",
-        "risks",
-        "kids"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.152624+00:00"
-    },
-    {
-      "id": "rss-1b8cef751351",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "SARS-CoV-2 protein may have pathogenic effects beyond helping the virus replicate",
-      "authors": "Medical Xpress",
-      "abstract": "Researchers found that Nsp12, a protein at the core of SARS-CoV-2's RNA-copying machinery, was associated with reduced movement in female mice and mitochondrial abnormalities in the heart and cerebellum, suggesting pathogenic effects beyond its established role in viral replication.",
-      "date": "2026-12-09",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-sars-cov-protein-pathogenic-effects.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "sars-cov-",
-        "protein",
-        "pathogenic",
-        "effects",
-        "beyond",
-        "have",
-        "helping",
-        "virus"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.152869+00:00"
-    },
-    {
-      "id": "rss-fb0ab46cfcfe",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Guardian of the jaw: Receptor keeps temporomandibular joint cartilage healthy",
-      "authors": "Medical Xpress",
-      "abstract": "The temporomandibular joint (TMJ) relies on healthy cartilage to support jaw movement and withstand mechanical stress. Researchers from Science Tokyo have identified p75ᴺᵀᴿ as a key regulator of TMJ development, mechanical adaptation and cartilage maintenance. Reduced p75ᴺᵀᴿ expression in degenerated human TMJs highlights its potential as a therapeutic target for TMJ disorders.",
-      "date": "2026-12-09",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-guardian-jaw-receptor-temporomandibular-joint.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "cartilage",
-        "temporomandibular",
-        "joint",
-        "healthy",
-        "mechanical",
-        "guardian",
-        "receptor",
-        "keeps"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.153136+00:00"
-    },
-    {
-      "id": "rss-98ca7ff456f8",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Protein structures reveal how an epilepsy mutation jams a key brain transporter",
-      "authors": "Medical Xpress",
-      "abstract": "Scientists at St. Jude Children's Research Hospital have solved structures of the vesicular transporter protein VGAT. GABA and glycine are neurotransmitters that regulate neuronal activity. Before they can be released, these molecules must first be loaded into containers called synaptic vesicles by VGAT. Despite its vital role, little was known about how VGAT functions at the molecular level or how its disruption can lead to diseases such as epilepsy.",
-      "date": "2026-12-09",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-protein-reveal-epilepsy-mutation-key.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "vgat",
-        "protein",
-        "structures",
-        "epilepsy",
-        "transporter",
-        "reveal",
-        "mutation",
-        "jams"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.153411+00:00"
-    },
-    {
-      "id": "rss-8f19a4d96c8f",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "A Jell-O-like scaffold helps lab-grown tissue better mimic early human brain development",
-      "authors": "Medical Xpress",
-      "abstract": "UC Irvine researchers have moved one step closer to modeling how the human brain develops using engineered cerebral organoids. These 3D \"mini-brains\" are grown in the lab from human stem cells and immersed in engineered soft matrix environments that aid in their organized growth. The goal of the new models is to help researchers better understand what goes wrong in diseases.",
-      "date": "2026-12-09",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-jell-scaffold-lab-grown-tissue.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "human",
-        "better",
-        "brain",
-        "researchers",
-        "engineered",
-        "jell-o-like",
-        "scaffold",
-        "helps"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.153696+00:00"
-    },
-    {
-      "id": "rss-a9241783c903",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Rural trial across 13 states addresses social isolation and barriers to care",
-      "authors": "Medical Xpress",
-      "abstract": "Social isolation is associated with substance use and drug overdoses, suicide and negative physical health outcomes, including cardiovascular disease and cancer mortality. Rural areas can be particularly affected by many of these challenges, including elevated risks of harms from drug use resulting from economic distress, limited transportation, stigmatization of drug use and policies that restrict drug treatment services. Additionally, rural residents nationwide are less likely to get tested for HIV and hepatitis C virus (HCV).",
-      "date": "2026-12-09",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-rural-trial-states-social-isolation.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "drug",
-        "rural",
-        "social",
-        "isolation",
-        "including",
-        "trial",
-        "across",
-        "states"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.153976+00:00"
-    },
-    {
-      "id": "rss-022500f3e0fa",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Illinois detects potentially deadly tick-borne virus after state's first reported human case",
-      "authors": "Medical Xpress",
-      "abstract": "Infection with the Powassan virus is bad news for humans. While many who are infected are asymptomatic, many others develop neuroinvasive disease. Of those, 10% to 15% die from severe encephalitis, meningitis or other complications, and about 50% of the survivors experience lasting neurological deficits. There is no vaccine to bolster the immune system against the virus, and there is no known treatment for infection.",
-      "date": "2026-12-09",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-illinois-potentially-deadly-borne-virus.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "virus",
-        "infection",
-        "many",
-        "there",
-        "illinois",
-        "detects",
-        "potentially",
-        "deadly"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.154234+00:00"
-    },
-    {
-      "id": "rss-cf755cdb4bbf",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Pressure from movement helps immune cells build a protective barrier in the knee, study suggests",
-      "authors": "Medical Xpress",
-      "abstract": "Our joints are constantly exposed to physical forces as we walk, run and move. These movements cause tissues to stretch and compress, helping to maintain healthy cartilage and other joint structures. However, much less is understood about how these forces affect the immune cells that live within joints.",
-      "date": "2026-12-09",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-pressure-movement-immune-cells-barrier.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "immune",
+        "much",
+        "jekyll-and-hyde",
         "cells",
-        "joints",
-        "forces",
-        "these",
-        "pressure",
-        "movement",
-        "helps"
+        "could",
+        "treatments",
+        "progresses"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.154477+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.109961+00:00"
     },
     {
-      "id": "rss-6f0e96928c2a",
+      "id": "rss-378111099c09",
       "discipline": "clinical",
       "type": "news",
-      "title": "Review offers guide to the nature, diagnosis and treatment of ADHD",
+      "title": "Chronic illnesses can make older people feel more isolated at Christmas. Here's how to help",
       "authors": "Medical Xpress",
-      "abstract": "A comprehensive new clinical review provides clinicians, patients and families with an authoritative, up-to-date roadmap for diagnosing and treating attention-deficit/hyperactivity disorder (ADHD) from preschool through older adulthood.",
+      "abstract": "Chronic conditions affect around 80% of older Australians—that's close to 3 million people over 65 with at least one chronic health condition.",
       "date": "2026-12-09",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-nature-diagnosis-treatment-adhd.html",
+      "url": "https://medicalxpress.com/news/2026-12-chronic-illnesses-older-people-isolated.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "review",
-        "adhd",
-        "offers",
-        "guide",
-        "nature",
-        "diagnosis",
-        "treatment",
-        "comprehensive"
+        "chronic",
+        "older",
+        "people",
+        "illnesses",
+        "make",
+        "feel",
+        "more",
+        "isolated"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.154711+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.110147+00:00"
+    },
+    {
+      "id": "rss-91fb5dd1d08e",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "When the brain goes blank: Mechanisms behind the absence of thoughts revealed",
+      "authors": "Medical Xpress",
+      "abstract": "Why do we sometimes feel as though we're thinking of nothing? An international team of neuroscientists, comprising researchers from the University of Liège (Belgium), Monash University (Australia), the French National Institute for Health Research (Inserm) and the Paris Brain Institute (France), has shed new light on this phenomenon known as mind-blanking. By combining two techniques for imaging and measuring brain activity, the researchers have shown that these moments of apparent thoughtlessness correspond to different brain states, particularly those linked to our level of alertness. These findings contribute to a better understanding of the mechanisms of consciousness and the way in which our brain generates, sustains or interrupts the flow of our thoughts.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-brain-blank-mechanisms-absence-thoughts.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "brain",
+        "mechanisms",
+        "thoughts",
+        "researchers",
+        "university",
+        "institute",
+        "these",
+        "when"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.110460+00:00"
+    },
+    {
+      "id": "rss-bf16889a8aba",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Personalized blood test thresholds may improve early detection of pancreatic cancer",
+      "authors": "Medical Xpress",
+      "abstract": "Researchers at the Johns Hopkins Sidney Kimmel Comprehensive Cancer Center and Sol Goldman Pancreatic Cancer Research Center have developed a more personalized approach to interpreting blood tests used in pancreatic cancer surveillance that could improve early detection of the disease and substantially reduce false-positive results.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-personalized-blood-thresholds-early-pancreatic.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "cancer",
+        "pancreatic",
+        "personalized",
+        "blood",
+        "improve",
+        "early",
+        "detection",
+        "center"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.110674+00:00"
+    },
+    {
+      "id": "rss-98f925610606",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "A doctor's take: What should people know about RSV?",
+      "authors": "Medical Xpress",
+      "abstract": "With all the news about rising flu and COVID infections, respiratory syncytial virus (RSV) is easy to overlook. It typically causes what feels like a common cold, but it can also lead to more serious lung infections—especially in infants, older adults and people with certain health conditions.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-doctor-people-rsv.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "what",
+        "people",
+        "about",
+        "infections",
+        "doctor",
+        "take",
+        "should",
+        "know"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.110886+00:00"
+    },
+    {
+      "id": "rss-04a58c44139d",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Dengue growing faster and more intensely than previously thought",
+      "authors": "Medical Xpress",
+      "abstract": "Annual reported dengue cases worldwide rose 34-fold between 1990 and 2024, from around 433,000 to 14.7 million, according to a new study led by researchers at the London School of Hygiene & Tropical Medicine (LSHTM). The research, published in Nature, estimates an average annual growth rate of 9%, which is around 60% higher than the previous global estimate.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-dengue-faster-intensely-previously-thought.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "dengue",
+        "than",
+        "annual",
+        "around",
+        "growing",
+        "faster",
+        "more",
+        "intensely"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.111089+00:00"
+    },
+    {
+      "id": "rss-8cc785a1f358",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Women benefit from knowing about incidental breast arterial calcification",
+      "authors": "Medical Xpress",
+      "abstract": "Disclosing the incidental detection of breast arterial calcification (BAC) in a mammogram lay letter promotes diagnosis of previously undetected cardiovascular disease, according to a study presented at the annual meeting of the Radiological Society of North America, held from Nov. 29 to Dec. 3 in Chicago.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-women-benefit-incidental-breast-arterial.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "incidental",
+        "breast",
+        "arterial",
+        "calcification",
+        "women",
+        "benefit",
+        "knowing",
+        "about"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.111272+00:00"
+    },
+    {
+      "id": "rss-9e1688a592bf",
+      "discipline": "cs",
+      "type": "news",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "authors": "TechCrunch AI",
+      "abstract": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "jevons",
+        "paradox",
+        "spending",
+        "losing",
+        "steam",
+        "citadel",
+        "securities",
+        "corporate"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.217478+00:00"
+    },
+    {
+      "id": "rss-34aa8043b0d1",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "authors": "TechCrunch AI",
+      "abstract": "Anthropic is also releasing a curated page of public artifacts.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "page",
+        "artifacts",
+        "claude",
+        "explore",
+        "will",
+        "find",
+        "created",
+        "your"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.217676+00:00"
+    },
+    {
+      "id": "rss-1f2dd574b643",
+      "discipline": "cs",
+      "type": "news",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "authors": "TechCrunch AI",
+      "abstract": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "muse",
+        "them",
+        "google",
+        "launches",
+        "agent",
+        "minis",
+        "meta",
+        "comes"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.217859+00:00"
+    },
+    {
+      "id": "rss-43cd8ad63c03",
+      "discipline": "cs",
+      "type": "news",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "authors": "TechCrunch AI",
+      "abstract": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "chatgpt",
+        "google",
+        "once",
+        "again",
+        "apple",
+        "most",
+        "downloaded",
+        "free"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.217994+00:00"
+    },
+    {
+      "id": "rss-31fa144f2de3",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "authors": "TechCrunch AI",
+      "abstract": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "businesses",
+        "founder",
+        "sold",
+        "amazon",
+        "raises",
+        "bring",
+        "vibe",
+        "coding"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.218121+00:00"
+    },
+    {
+      "id": "rss-e7c0d4d28e7b",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "authors": "TechCrunch AI",
+      "abstract": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "chamath",
+        "palihapitiya",
+        "betting",
+        "arizona",
+        "next",
+        "center",
+        "billionaire",
+        "investor"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.218259+00:00"
+    },
+    {
+      "id": "rss-17dee29533a8",
+      "discipline": "cs",
+      "type": "news",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "authors": "TechCrunch AI",
+      "abstract": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "agents",
+        "phone",
+        "numbers",
+        "agentphone",
+        "raises",
+        "give",
+        "their",
+        "yc-backed"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.218375+00:00"
+    },
+    {
+      "id": "rss-80cdef8b6123",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "authors": "TechCrunch AI",
+      "abstract": "Google has launched its own breed of cute little AI helpers.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "google",
+        "cute",
+        "launches",
+        "gemini",
+        "minis",
+        "assistants",
+        "like",
+        "dots"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.218487+00:00"
+    },
+    {
+      "id": "rss-bd00d6ebf9fa",
+      "discipline": "cs",
+      "type": "news",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "authors": "TechCrunch AI",
+      "abstract": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "amazon",
+        "that",
+        "this",
+        "tiny",
+        "pink",
+        "gadget",
+        "listened",
+        "conversations"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.218620+00:00"
+    },
+    {
+      "id": "rss-b2d74476935f",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "authors": "TechCrunch AI",
+      "abstract": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "reflection",
+        "robotics",
+        "aims",
+        "one-shot",
+        "electronics",
+        "manufacturing",
+        "been",
+        "season"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.218920+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -484,7 +804,135 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.243409+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.375849+00:00"
+    },
+    {
+      "id": "rss-51f03a1ca352",
+      "discipline": "cs",
+      "type": "news",
+      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "authors": "MIT News AI",
+      "abstract": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "MIT News AI",
+      "source": "MIT News AI",
+      "sourceApi": "RSS",
+      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "antidepressant",
+        "sensor",
+        "tell",
+        "thin",
+        "when",
+        "someone",
+        "taking",
+        "csail"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.376012+00:00"
+    },
+    {
+      "id": "rss-718356a403e3",
+      "discipline": "cs",
+      "type": "news",
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "authors": "MIT News AI",
+      "abstract": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "MIT News AI",
+      "source": "MIT News AI",
+      "sourceApi": "RSS",
+      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "quantum",
+        "site",
+        "google",
+        "computer",
+        "systems",
+        "laboratory",
+        "computing",
+        "system"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.376147+00:00"
+    },
+    {
+      "id": "rss-131cae97c1b1",
+      "discipline": "cs",
+      "type": "news",
+      "title": "A better way to identify unknown molecules",
+      "authors": "MIT News AI",
+      "abstract": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "MIT News AI",
+      "source": "MIT News AI",
+      "sourceApi": "RSS",
+      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "better",
+        "identify",
+        "unknown",
+        "molecules",
+        "iceberg",
+        "deep-learning",
+        "could",
+        "accelerate"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.376340+00:00"
+    },
+    {
+      "id": "rss-07f61c2908e3",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Designing deep-learning models that require less memory and power when deployed",
+      "authors": "MIT News AI",
+      "abstract": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
+      "date": "2026-12-09",
+      "year": 2026,
+      "journal": "MIT News AI",
+      "source": "MIT News AI",
+      "sourceApi": "RSS",
+      "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "designing",
+        "deep-learning",
+        "that",
+        "require",
+        "less",
+        "memory",
+        "power",
+        "when"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-09T20:46:20.376482+00:00"
     },
     {
       "id": "rss-07698f490481",
@@ -516,13 +964,13 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.211647+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.219070+00:00"
     },
     {
-      "id": "rss-eb75bda904f9",
+      "id": "rss-f7481a5a136a",
       "discipline": "cs",
       "type": "news",
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "authors": "TechCrunch AI",
       "abstract": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
       "date": "2026-12-08",
@@ -535,20 +983,20 @@
       "pdfUrl": "",
       "keywords": [
         "microsoft",
+        "that",
         "agents",
-        "humans",
-        "their",
-        "language",
-        "evade",
-        "invented",
-        "calls"
+        "control",
+        "calls",
+        "laws",
+        "warning",
+        "slipping"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.211894+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.219238+00:00"
     },
     {
       "id": "rss-42e670f95c24",
@@ -580,7 +1028,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.212101+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.219433+00:00"
     },
     {
       "id": "rss-793e0ae8a596",
@@ -612,327 +1060,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.212286+00:00"
-    },
-    {
-      "id": "rss-e28ebd773610",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "authors": "TechCrunch AI",
-      "abstract": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-      "date": "2026-12-08",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "anthropic",
-        "claude",
-        "widely",
-        "used",
-        "encryption",
-        "bans",
-        "vulnerabilities",
-        "introduced"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.212455+00:00"
-    },
-    {
-      "id": "rss-ffcfb2223a6b",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "authors": "TechCrunch AI",
-      "abstract": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-      "date": "2026-12-08",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "quiver",
-        "topic",
-        "debuts",
-        "newsreader",
-        "that",
-        "uses",
-        "organize",
-        "articles"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.212638+00:00"
-    },
-    {
-      "id": "rss-39d62bf60c4b",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "authors": "TechCrunch AI",
-      "abstract": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-      "date": "2026-12-08",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "canva",
-        "cora",
-        "assistant",
-        "after",
-        "growth",
-        "launches",
-        "layoffs",
-        "slowing"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.212792+00:00"
-    },
-    {
-      "id": "rss-81cd21685bf0",
-      "discipline": "cs",
-      "type": "news",
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "authors": "TechCrunch AI",
-      "abstract": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-      "date": "2026-12-08",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "conspiring",
-        "charges",
-        "diverting",
-        "nvidia",
-        "gpus",
-        "sell",
-        "megaspeed",
-        "charged"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.212946+00:00"
-    },
-    {
-      "id": "rss-5bc1efa387ab",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-      "authors": "TechCrunch AI",
-      "abstract": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-      "date": "2026-12-08",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "layers",
-        "google",
-        "nano",
-        "banana",
-        "adds",
-        "take",
-        "image",
-        "editing"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.213117+00:00"
-    },
-    {
-      "id": "rss-6c19efcd6526",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "authors": "TechCrunch AI",
-      "abstract": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "date": "2026-12-08",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "nori",
-        "launches",
-        "agent",
-        "help",
-        "families",
-        "manage",
-        "their",
-        "everyday"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.213266+00:00"
-    },
-    {
-      "id": "rss-8e85881f639f",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-      "authors": "TechCrunch AI",
-      "abstract": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-      "date": "2026-12-08",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "nothing",
-        "notetaking",
-        "earbuds",
-        "company",
-        "first",
-        "productivity",
-        "said",
-        "that"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.213431+00:00"
-    },
-    {
-      "id": "rss-118b37713718",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Nvidia keeps finding out about chip diversion from journalists",
-      "authors": "TechCrunch AI",
-      "abstract": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
-      "date": "2026-12-08",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "about",
-        "nvidia",
-        "keeps",
-        "finding",
-        "chip",
-        "diversion",
-        "journalists",
-        "many"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.213600+00:00"
-    },
-    {
-      "id": "rss-06a9334afc44",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Roblox brings its AI game-creation tool Build to the US",
-      "authors": "TechCrunch AI",
-      "abstract": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
-      "date": "2026-12-08",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "roblox",
-        "build",
-        "more",
-        "than",
-        "brings",
-        "game-creation",
-        "tool",
-        "says"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.213752+00:00"
-    },
-    {
-      "id": "rss-3d366748e057",
-      "discipline": "cs",
-      "type": "news",
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "authors": "TechCrunch AI",
-      "abstract": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-      "date": "2026-12-08",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "york",
-        "times",
-        "sues",
-        "spacexai",
-        "allegedly",
-        "training",
-        "grok",
-        "copyrighted"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.213900+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.219575+00:00"
     },
     {
       "id": "rss-785078406fd5",
@@ -964,7 +1092,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.243617+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.376611+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -996,7 +1124,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.650693+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.404952+00:00"
     },
     {
       "id": "rss-fda4a4e353f4",
@@ -1028,7 +1156,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.243803+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.376769+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1060,7 +1188,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.429139+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.605515+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1092,7 +1220,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.429396+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.605773+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1124,7 +1252,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.429666+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.605992+00:00"
     },
     {
       "id": "rss-0521656ebbeb",
@@ -1156,7 +1284,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.243974+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.376901+00:00"
     },
     {
       "id": "rss-abd6d7e4fb51",
@@ -1188,7 +1316,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.244145+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.377032+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1220,7 +1348,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.430217+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.606562+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1252,7 +1380,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.430527+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.606890+00:00"
     },
     {
       "id": "rss-c420932bef02",
@@ -1284,7 +1412,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.244306+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.377156+00:00"
     },
     {
       "id": "rss-09ead2eea28d",
@@ -1316,7 +1444,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.244481+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.377294+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -1348,7 +1476,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.138446+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.937692+00:00"
     },
     {
       "id": "rss-1d67d5f0e2f7",
@@ -1380,7 +1508,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.244679+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.377431+00:00"
     },
     {
       "id": "rss-688ee3547fa4",
@@ -1412,7 +1540,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.244841+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.377554+00:00"
     },
     {
       "id": "openalex-006d5aadaa68",
@@ -1444,7 +1572,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.140910+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.939875+00:00"
     },
     {
       "id": "openalex-b11d43e8145b",
@@ -1476,7 +1604,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.141047+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.940244+00:00"
     },
     {
       "id": "rss-18f6fe74a977",
@@ -1508,7 +1636,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.245025+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.377713+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1540,7 +1668,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.431066+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.607368+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1572,71 +1700,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.432073+00:00"
-    },
-    {
-      "id": "rss-b32ac07624da",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Many languages, one common neural code",
-      "authors": "MIT News AI",
-      "abstract": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
-      "date": "2026-11-23",
-      "year": 2026,
-      "journal": "MIT News AI",
-      "source": "MIT News AI",
-      "sourceApi": "RSS",
-      "url": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "languages",
-        "many",
-        "common",
-        "neural",
-        "code",
-        "analyzing",
-        "speakers",
-        "multilingual"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.245177+00:00"
-    },
-    {
-      "id": "rss-0b0fc91a6fe7",
-      "discipline": "cs",
-      "type": "news",
-      "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
-      "authors": "MIT News AI",
-      "abstract": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.",
-      "date": "2026-11-23",
-      "year": 2026,
-      "journal": "MIT News AI",
-      "source": "MIT News AI",
-      "sourceApi": "RSS",
-      "url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "design",
-        "ai-driven",
-        "technique",
-        "could",
-        "help",
-        "engineers",
-        "analog",
-        "chips"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.245347+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.608364+00:00"
     },
     {
       "id": "rss-8f43ebd24f86",
@@ -1668,7 +1732,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.432465+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.608742+00:00"
     },
     {
       "id": "rss-1be0c8be1e90",
@@ -1700,71 +1764,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.432699+00:00"
-    },
-    {
-      "id": "rss-221852fdc1d5",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Q&A: Enabling more human-like interactions and understanding in multimodal foundation models",
-      "authors": "MIT News AI",
-      "abstract": "Senior Research Scientist Jim Glass discusses how his MIT-IBM Computing Research Lab collaboration connects perception and language, and addresses the shortcoming of current models.",
-      "date": "2026-11-20",
-      "year": 2026,
-      "journal": "MIT News AI",
-      "source": "MIT News AI",
-      "sourceApi": "RSS",
-      "url": "https://news.mit.edu/2026/qa-enabling-more-human-interactions-understanding-multimodal-foundation-models-1120",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "enabling",
-        "more",
-        "human-like",
-        "interactions",
-        "understanding",
-        "multimodal",
-        "foundation",
-        "senior"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.245522+00:00"
-    },
-    {
-      "id": "rss-919b9e2571a0",
-      "discipline": "cs",
-      "type": "news",
-      "title": "New approach enables physically consistent AI models of chaotic systems",
-      "authors": "MIT News AI",
-      "abstract": "Enforcing physics-based constraints prevents AI models from generating unreliable predictions for complex nonlinear systems in weather, climate, and turbulent flows.",
-      "date": "2026-11-20",
-      "year": 2026,
-      "journal": "MIT News AI",
-      "source": "MIT News AI",
-      "sourceApi": "RSS",
-      "url": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "systems",
-        "approach",
-        "enables",
-        "physically",
-        "consistent",
-        "chaotic",
-        "enforcing",
-        "physics-based"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.245702+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.608927+00:00"
     },
     {
       "id": "rss-14aaaf5d0ed3",
@@ -1796,7 +1796,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:20.432914+00:00"
+      "_retrievedAt": "2026-12-09T20:46:20.609108+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1828,7 +1828,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.553372+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.566626+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1856,11 +1856,11 @@
         "Information and Cyber Security"
       ],
       "readTime": "2 min",
-      "citedBy": 529,
+      "citedBy": 531,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.217309+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.672081+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -1892,7 +1892,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.651672+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.405522+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -1924,7 +1924,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.650098+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.404676+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -1956,7 +1956,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.552387+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.565704+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -1984,11 +1984,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 401,
+      "citedBy": 405,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.218477+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.672987+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2016,11 +2016,11 @@
         "Sphingolipid Metabolism and Signaling"
       ],
       "readTime": "1 min",
-      "citedBy": 23,
+      "citedBy": 24,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.650382+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.404139+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -2052,7 +2052,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.553793+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.567023+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2080,11 +2080,11 @@
         "Explainable Artificial Intelligence (XAI)"
       ],
       "readTime": "1 min",
-      "citedBy": 315,
+      "citedBy": 317,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.219793+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.674116+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2100,7 +2100,7 @@
       "sourceApi": "OpenAlex",
       "url": "https://doi.org/10.1038/s41586-026-10721-2",
       "doi": "10.1038/s41586-026-10721-2",
-      "pdfUrl": "https://doi.org/10.1038/s41586-026-10721-2",
+      "pdfUrl": "https://www.nature.com/articles/s41586-026-10721-2.pdf",
       "keywords": [
         "Variation (astronomy)",
         "Genetic variation",
@@ -2116,7 +2116,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.648791+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.403147+00:00"
     },
     {
       "id": "openalex-fd83fcf4e118",
@@ -2148,7 +2148,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.652331+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.406113+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2180,7 +2180,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.139053+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.938216+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2208,11 +2208,11 @@
         "Anatomy and Medical Technology"
       ],
       "readTime": "1 min",
-      "citedBy": 17,
+      "citedBy": 18,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.141335+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.940130+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2244,7 +2244,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.553076+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.566356+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2276,7 +2276,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.138733+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.937933+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2308,7 +2308,7 @@
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.554588+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.567745+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2336,11 +2336,11 @@
         "Face and Expression Recognition"
       ],
       "readTime": "1 min",
-      "citedBy": 26,
+      "citedBy": 27,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.551258+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.564633+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2368,11 +2368,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 1171,
+      "citedBy": 1178,
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.216130+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.670998+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2404,7 +2404,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.140280+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.939307+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2436,7 +2436,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.551994+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.565323+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2464,11 +2464,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 796,
+      "citedBy": 805,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.216485+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.671338+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2496,11 +2496,11 @@
         "Software Engineering Research"
       ],
       "readTime": "1 min",
-      "citedBy": 541,
+      "citedBy": 549,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.216850+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.671661+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2528,11 +2528,11 @@
         "Topic Modeling"
       ],
       "readTime": "1 min",
-      "citedBy": 386,
+      "citedBy": 390,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.219163+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.673554+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2560,11 +2560,11 @@
         "Ethics and Social Impacts of AI"
       ],
       "readTime": "1 min",
-      "citedBy": 341,
+      "citedBy": 344,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.219475+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.673864+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2592,11 +2592,11 @@
         "Neural Networks and Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 292,
+      "citedBy": 296,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.220078+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.674367+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2624,11 +2624,11 @@
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 271,
+      "citedBy": 281,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.220393+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.674659+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2660,7 +2660,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.649464+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.403468+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2692,7 +2692,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.550335+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.563804+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2724,7 +2724,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.550985+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.564391+00:00"
     },
     {
       "id": "openalex-fd45ad4000a4",
@@ -2756,7 +2756,7 @@
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.554866+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.567996+00:00"
     },
     {
       "id": "openalex-be9ca80f43dd",
@@ -2788,7 +2788,7 @@
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.555173+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.568270+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2820,7 +2820,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.647434+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.401610+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2852,7 +2852,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.133992+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.933554+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -2884,7 +2884,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.138152+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.937416+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -2912,11 +2912,11 @@
         "Academic Writing and Publishing"
       ],
       "readTime": "1 min",
-      "citedBy": 105,
+      "citedBy": 107,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.647818+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.401971+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -2944,11 +2944,11 @@
         "Geology and Paleoclimatology Research"
       ],
       "readTime": "1 min",
-      "citedBy": 31,
+      "citedBy": 32,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.550684+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.564115+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -2980,7 +2980,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.554242+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.567426+00:00"
     },
     {
       "id": "openalex-4eeff6704837",
@@ -3012,7 +3012,7 @@
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.555495+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.568570+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3044,7 +3044,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.139991+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.939050+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3072,11 +3072,11 @@
         "Genomics and Chromatin Dynamics"
       ],
       "readTime": "1 min",
-      "citedBy": 43,
+      "citedBy": 44,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.649105+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.402820+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3104,11 +3104,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 398,
+      "citedBy": 402,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.218880+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.673311+00:00"
     },
     {
       "id": "openalex-ee7054085a86",
@@ -3136,11 +3136,11 @@
         "Multimodal Machine Learning Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 271,
+      "citedBy": 276,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.220728+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.674946+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3168,11 +3168,11 @@
         "Probability and Statistical Research"
       ],
       "readTime": "1 min",
-      "citedBy": 262,
+      "citedBy": 265,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.220972+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.675427+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3204,7 +3204,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.139714+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.938803+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3236,7 +3236,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.140659+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.939648+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3268,7 +3268,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.551544+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.564926+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3300,7 +3300,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.552762+00:00"
+      "_retrievedAt": "2026-12-09T20:46:15.566029+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3332,7 +3332,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.137880+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.937165+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3360,11 +3360,11 @@
         "T-cell and B-cell Immunology"
       ],
       "readTime": "1 min",
-      "citedBy": 70,
+      "citedBy": 71,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.648103+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.402233+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3396,7 +3396,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.133346+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.932961+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3428,7 +3428,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:15.137443+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.936775+00:00"
     },
     {
       "id": "openalex-772b7b4bc42c",
@@ -3460,7 +3460,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.652016+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.405828+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3488,11 +3488,11 @@
         "Robot Manipulation and Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 472,
+      "citedBy": 483,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.217663+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.672396+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3520,11 +3520,11 @@
         "Cancer Genomics and Diagnostics"
       ],
       "readTime": "1 min",
-      "citedBy": 22,
+      "citedBy": 24,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.650987+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.404400+00:00"
     },
     {
       "id": "openalex-26237de6c6dd",
@@ -3552,11 +3552,11 @@
         "Single-cell and spatial transcriptomics"
       ],
       "readTime": "1 min",
-      "citedBy": 51,
+      "citedBy": 52,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.648416+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.402521+00:00"
     },
     {
       "id": "openalex-506180faa30c",
@@ -3588,7 +3588,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.649814+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.403878+00:00"
     },
     {
       "id": "openalex-5d6d48b88b97",
@@ -3620,7 +3620,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.651266+00:00"
+      "_retrievedAt": "2026-12-09T20:46:14.405205+00:00"
     },
     {
       "id": "openalex-50c318e007c8",
@@ -3648,11 +3648,11 @@
         "Robotic Locomotion and Control"
       ],
       "readTime": "1 min",
-      "citedBy": 419,
+      "citedBy": 431,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.218081+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.672712+00:00"
     },
     {
       "id": "openalex-9be30b584e73",
@@ -3680,11 +3680,11 @@
         "Topic Modeling"
       ],
       "readTime": "1 min",
-      "citedBy": 258,
+      "citedBy": 266,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-09T03:42:14.221266+00:00"
+      "_retrievedAt": "2026-12-09T20:46:13.675215+00:00"
     }
   ]
 }
