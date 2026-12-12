@@ -1,458 +1,618 @@
 {
-  "generatedAt": "2026-12-11T09:10:24.668863+00:00",
-  "total": 115,
+  "generatedAt": "2026-12-12T05:48:26.150522+00:00",
+  "total": 114,
   "sources": [
     "RSS",
     "OpenAlex"
   ],
   "papers": [
     {
-      "id": "rss-543d6c850e3d",
+      "id": "rss-6b8425d39b51",
       "discipline": "clinical",
       "type": "news",
-      "title": "Study examines behavioral and neurophysiological indices of inhibitory control in amateur soccer players",
+      "title": "The next Alzheimer's breakthroughs depend on early diagnosis, broader access to clinical trials",
       "authors": "Medical Xpress",
-      "abstract": "Inhibitory control is a critical component of executive function that may contribute to athletic performance. However, neurocognitive research in soccer has largely relied on general, non-sport-specific tasks. In a study published in Frontiers in Sports and Active Living, an Osaka Metropolitan University–led research group examined behavioral and neurophysiological indices of inhibitory control, specifically the N2 and P3 components of event-related potentials (ERPs), using visual, auditory and soccer-specific Go/No-go tasks, and investigated their relationships with physical fitness and technical–tactical performance in amateur collegiate soccer players.",
-      "date": "2026-12-11",
+      "abstract": "Not long after having a ministroke, Sean Terwilliger first noticed that he was having some memory problems. It would take over four years and visits with several doctors before he was finally given a cognitive screening, which he narrowly failed.",
+      "date": "2026-12-12",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-behavioral-neurophysiological-indices-inhibitory-amateur.html",
+      "url": "https://medicalxpress.com/news/2026-12-alzheimer-breakthroughs-early-diagnosis-broader.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "inhibitory",
-        "control",
-        "soccer",
-        "behavioral",
-        "neurophysiological",
-        "indices",
-        "amateur",
-        "players"
+        "having",
+        "next",
+        "alzheimer",
+        "breakthroughs",
+        "depend",
+        "early",
+        "diagnosis",
+        "broader"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.197065+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.932237+00:00"
     },
     {
-      "id": "rss-16f0029ab63e",
+      "id": "rss-28f121c4760a",
       "discipline": "clinical",
       "type": "news",
-      "title": "Q&A: What happens when local anesthesia enters the bloodstream?",
+      "title": "Should you take creatine? Benefits, side effects and safety",
       "authors": "Medical Xpress",
-      "abstract": "Many people think of anesthesia as going to sleep. However, a large part of modern pain care relies on regional anesthesia, which involves numbing only the part of the body that needs it while the patient remains awake.",
-      "date": "2026-12-11",
+      "abstract": "Until recently, most people who took creatine were athletes looking to build muscle and improve their performance.",
+      "date": "2026-12-12",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-qa-local-anesthesia-bloodstream.html",
+      "url": "https://medicalxpress.com/news/2026-12-creatine-benefits-side-effects-safety.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "anesthesia",
-        "part",
-        "what",
-        "happens",
-        "when",
-        "local",
-        "enters",
-        "bloodstream"
+        "creatine",
+        "should",
+        "take",
+        "benefits",
+        "side",
+        "effects",
+        "safety",
+        "until"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.197262+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.932391+00:00"
     },
     {
-      "id": "rss-0c782b88128d",
+      "id": "rss-af1fb566d2fa",
       "discipline": "clinical",
       "type": "news",
-      "title": "Emergency departments rarely prescribe alcohol use disorder medications, study finds",
+      "title": "Following the 4Ms: 'Age-friendly' hospital care linked to better outcomes for older patients",
       "authors": "Medical Xpress",
-      "abstract": "A new study by investigators from Mass General Brigham found that fewer than 1% of alcohol-related emergency department visits ended with a prescription for one or more of three medications used to treat alcohol use disorder (AUD). Results are published in Annals of Emergency Medicine.",
-      "date": "2026-12-11",
+      "abstract": "When an older adult is admitted to the hospital, clinicians aim to do more than treat the illness that brought them in. Care teams also want to help patients leave the hospital as strong, sharp and independent as possible.",
+      "date": "2026-12-12",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-emergency-departments-rarely-alcohol-disorder.html",
+      "url": "https://medicalxpress.com/news/2026-12-4ms-age-friendly-hospital-linked.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "emergency",
-        "alcohol",
-        "disorder",
-        "medications",
-        "departments",
-        "rarely",
-        "prescribe",
-        "finds"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.197431+00:00"
-    },
-    {
-      "id": "rss-451af5ef32bd",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "WHO warns 'fragile' progress against malaria could be lost",
-      "authors": "Medical Xpress",
-      "abstract": "Since the turn of the century, efforts to combat malaria have resulted in significant victories, most notably the prevention of 2.5 billion cases and 15 million deaths.",
-      "date": "2026-12-11",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-fragile-malaria-lost.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "malaria",
-        "warns",
-        "fragile",
-        "progress",
-        "against",
-        "could",
-        "lost",
-        "since"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.197590+00:00"
-    },
-    {
-      "id": "rss-6b37dbb7025f",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Six changes families can make to help kids move more",
-      "authors": "Medical Xpress",
-      "abstract": "One of many challenges of parenting can be getting your kids to move more. We know this is important for their health and mental well-being. It's also linked to reduced aggressive behavior in children and teens.",
-      "date": "2026-12-11",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-families-kids.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "kids",
-        "move",
-        "more",
-        "changes",
-        "families",
-        "make",
-        "help",
-        "many"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.197742+00:00"
-    },
-    {
-      "id": "rss-e0ba1b761fa3",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "The toll of adversity in childhood is already apparent by age 8, research shows",
-      "authors": "Medical Xpress",
-      "abstract": "Researchers have long explored how troubled childhoods can leave people facing higher health risks as adults—whether for addiction, depression or heart disease.",
-      "date": "2026-12-11",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-toll-adversity-childhood-apparent-age.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "toll",
-        "adversity",
-        "childhood",
-        "already",
-        "apparent",
-        "shows",
-        "researchers",
-        "have"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.197897+00:00"
-    },
-    {
-      "id": "rss-191da5741c99",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "AI scribes are coming to your hospital bedside, raising questions about privacy, accuracy and consent",
-      "authors": "Medical Xpress",
-      "abstract": "Imagine you're recovering from surgery in the hospital. Your nurse comes in to check your incision, takes out a hospital-provided smartphone and asks if it's OK to record your conversation using an AI scribe. The nurse explains that this software listens as the two of you talk and uses artificial intelligence to draft notes for your medical record, so nurses can spend less time typing.",
-      "date": "2026-12-11",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-ai-scribes-hospital-bedside-privacy.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "your",
         "hospital",
-        "nurse",
-        "record",
-        "scribes",
-        "coming",
-        "bedside",
-        "raising"
+        "care",
+        "older",
+        "patients",
+        "following",
+        "age-friendly",
+        "linked",
+        "better"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.198078+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.932542+00:00"
     },
     {
-      "id": "rss-34e268bdf9ac",
+      "id": "rss-a8fa64dba594",
       "discipline": "clinical",
       "type": "news",
-      "title": "A new potential therapeutic target to understand and treat a rare leukodystrophy",
+      "title": "How to talk to a loved one about substance use: Lead with support",
       "authors": "Medical Xpress",
-      "abstract": "Identifying a new therapeutic target is one of the first steps in transforming basic scientific knowledge into future treatments. A recent study led by Raúl Estévez, from IDIBELL, the Faculty of Medicine and Health Sciences and the Institute of Neurosciences (UBneuro), and the CIBER for Rare Diseases (CIBERER), identified a new molecular mechanism that regulates the activity of the VRAC channel, which is essential for maintaining fluid balance and cell volume in the brain.",
-      "date": "2026-12-11",
+      "abstract": "A conversation with a family member or loved one struggling with addiction can prompt them to seek help.",
+      "date": "2026-12-12",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-potential-therapeutic-rare-leukodystrophy.html",
+      "url": "https://medicalxpress.com/news/2026-12-substance.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "therapeutic",
-        "target",
-        "rare",
-        "potential",
-        "understand",
-        "treat",
-        "leukodystrophy",
-        "identifying"
+        "loved",
+        "talk",
+        "about",
+        "substance",
+        "lead",
+        "support",
+        "conversation",
+        "family"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.198276+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.932665+00:00"
     },
     {
-      "id": "rss-9bed55b92de4",
+      "id": "rss-122c5aa8f913",
       "discipline": "clinical",
       "type": "news",
-      "title": "Our immune systems remember viruses, but we can still get infected again",
+      "title": "Coconut oil skin care does not reduce late-onset sepsis in extremely preterm babies, trial finds",
       "authors": "Medical Xpress",
-      "abstract": "If you've ever spent a week recovering from the flu only to catch it again the following winter, you might wonder why your immune system hasn't learned from the experience.",
-      "date": "2026-12-11",
+      "abstract": "A large Australia–New Zealand trial led by researchers at The Kids Research Institute Australia, published in JAMA Network Open, has found that applying coconut oil to the skin of babies born before 28 weeks of pregnancy did not reduce their risk of late-onset sepsis.",
+      "date": "2026-12-12",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-immune-viruses-infected.html",
+      "url": "https://medicalxpress.com/news/2026-12-coconut-oil-skin-late-onset.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "immune",
-        "again",
-        "systems",
-        "remember",
-        "viruses",
-        "still",
-        "infected",
-        "ever"
+        "coconut",
+        "skin",
+        "reduce",
+        "late-onset",
+        "sepsis",
+        "babies",
+        "trial",
+        "australia"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.198419+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.932844+00:00"
     },
     {
-      "id": "rss-12221a741112",
+      "id": "rss-986c36865f96",
       "discipline": "clinical",
       "type": "news",
-      "title": "Childhood obesity threatens the long‑term health of younger generations—and it's on the rise around the world",
+      "title": "Closing gaps in health between communities could cut Australia's disease burden by 14%",
       "authors": "Medical Xpress",
-      "abstract": "In the U.S., more than 21% of children and adolescents ages 2 through 19 have obesity—that is, excessive fat accumulation that presents a risk to a person's health.",
-      "date": "2026-12-11",
+      "abstract": "Australia's total disease burden could be 14% lower if everyone experienced the same rate of disease burden as people living in the least socioeconomically disadvantaged areas, according to a new national study.",
+      "date": "2026-12-12",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-childhood-obesity-threatens-longterm-health.html",
+      "url": "https://medicalxpress.com/news/2026-12-gaps-health-communities-australia-disease.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "obesity",
+        "disease",
+        "burden",
+        "could",
+        "australia",
+        "closing",
+        "gaps",
         "health",
+        "communities"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T05:48:25.932996+00:00"
+    },
+    {
+      "id": "rss-8bffa94def73",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Routine HIV care can also help patients manage high blood pressure",
+      "authors": "Medical Xpress",
+      "abstract": "In Africa, people with HIV are living much longer due to expanded access to antiretroviral therapy. However, this increase in life expectancy is accompanied by a rise in other chronic conditions, including cardiovascular disease (CVD), such as heart attack, stroke, heart failure and peripheral arterial disease.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-routine-hiv-patients-high-blood.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "disease",
+        "heart",
+        "routine",
+        "care",
+        "also",
+        "help",
+        "patients",
+        "manage"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T05:48:25.933148+00:00"
+    },
+    {
+      "id": "rss-ba27d1a77e01",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Florida set to avoid the cost of new federal health insurance rules—but only because it insures fewer people",
+      "authors": "Medical Xpress",
+      "abstract": "More than 5 million U.S. adults could lose Medicaid coverage by 2034 because of new work requirements in the 44 expansion and waiver states. That's according to an estimate from the Congressional Budget Office.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-florida-federal-health-people.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "because",
+        "florida",
+        "avoid",
+        "cost",
+        "federal",
+        "health",
+        "insurance",
+        "rules"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T05:48:25.933297+00:00"
+    },
+    {
+      "id": "rss-340a36f4d7c5",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Comorbidity profiles linked to increased major depression risk in psoriasis",
+      "authors": "Medical Xpress",
+      "abstract": "Baseline comorbidity profiles are associated with an increased risk for major depressive disorder (MDD) in patients with psoriasis, according to a study published online Dec. 7 in the Journal of Affective Disorders.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-comorbidity-profiles-linked-major-depression.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "comorbidity",
+        "profiles",
+        "increased",
+        "major",
+        "risk",
+        "psoriasis",
+        "linked",
+        "depression"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T05:48:25.933426+00:00"
+    },
+    {
+      "id": "rss-138e77fb72cf",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Cheaper diagnostic panel can reveal mosquito-borne viruses",
+      "authors": "Medical Xpress",
+      "abstract": "When widespread fever breaks out in rural parts of sub-Saharan Africa, clinics rarely test for anything but malaria and sometimes typhoid fever.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-cheaper-diagnostic-panel-reveal-mosquito.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "fever",
+        "cheaper",
+        "diagnostic",
+        "panel",
+        "reveal",
+        "mosquito-borne",
+        "viruses",
+        "when"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T05:48:25.933548+00:00"
+    },
+    {
+      "id": "rss-a8303af7ae35",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Fatigue measurements highlight driving risks for trainee doctors heading home after night shifts",
+      "authors": "Medical Xpress",
+      "abstract": "New research from Australia shows that, in a group of young anesthesiology trainees who wore actigraphy devices to accurately estimate their alertness in real time, up to a third of overnight hospital shifts end with the trainees' alertness severely impaired just as they would drive home. The impairment is similar to that caused by unsafe blood alcohol levels.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-fatigue-highlight-trainee-doctors-home.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "home",
+        "shifts",
         "that",
-        "childhood",
-        "threatens",
-        "long",
-        "term",
-        "younger"
+        "trainees",
+        "alertness",
+        "fatigue",
+        "measurements",
+        "highlight"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.198597+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.933698+00:00"
     },
     {
-      "id": "rss-49dd954f31fa",
+      "id": "rss-b05ad0b0a75a",
       "discipline": "clinical",
       "type": "news",
-      "title": "Brain stimulation combined with nutrition education reduces food cravings in women with obesity",
+      "title": "The promise—and potential perils—of peptides",
       "authors": "Medical Xpress",
-      "abstract": "Just five days of noninvasive brain stimulation, combined with nutrition education sessions, reduced intense food cravings in women with obesity. The results come from a pilot study conducted by researchers at the Ribeirão Preto Medical School of the University of São Paulo (FMRP-USP) in Brazil and published in the journal Physiology & Behavior.",
-      "date": "2026-12-11",
+      "abstract": "Peptides are the latest buzzword in health and wellness. The U.S. Department of Health and Human Services recently relaxed its enforcement rules, allowing compounding pharmacies to produce and distribute six peptides that have not been approved by the Food and Drug Administration (FDA).",
+      "date": "2026-12-12",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-brain-combined-nutrition-food-cravings.html",
+      "url": "https://medicalxpress.com/news/2026-12-potential-perils-peptides.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "brain",
-        "stimulation",
-        "combined",
-        "nutrition",
-        "education",
-        "food",
-        "cravings",
-        "women"
+        "peptides",
+        "health",
+        "promise",
+        "potential",
+        "perils",
+        "latest",
+        "buzzword",
+        "wellness"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.198779+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.933854+00:00"
     },
     {
-      "id": "rss-ad4004e1c615",
+      "id": "rss-c5917a8300db",
       "discipline": "clinical",
       "type": "news",
-      "title": "Scientists establish new vivax malaria research model to accelerate development of vaccines and treatments",
+      "title": "CDC report captures pertussis incidence from 2010 to 2025",
       "authors": "Medical Xpress",
-      "abstract": "Scientists at the Department of Paediatrics at the University of Oxford and Radboud university medical center (Radboudumc) in the Netherlands, as part of the OptiViVax Consortium, have developed a new experimental model of Plasmodium vivax malaria, overcoming a longstanding challenge in efforts to develop vaccines and treatments against the disease.",
-      "date": "2026-12-11",
+      "abstract": "Following a peak in pertussis cases in 2012, incidence declined during the COVID-19 pandemic, then increased, while disease severity remained unchanged, according to research published in the U.S. Centers for Disease Control and Prevention's Morbidity and Mortality Weekly Report.",
+      "date": "2026-12-12",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-scientists-vivax-malaria-vaccines-treatments.html",
+      "url": "https://medicalxpress.com/news/2026-12-cdc-captures-pertussis-incidence.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "scientists",
-        "vivax",
-        "malaria",
-        "vaccines",
-        "treatments",
-        "university",
-        "establish",
-        "accelerate"
+        "report",
+        "pertussis",
+        "incidence",
+        "disease",
+        "captures",
+        "following",
+        "peak",
+        "cases"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.198943+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.933988+00:00"
     },
     {
-      "id": "rss-821f6270d2b9",
+      "id": "rss-11c4d16b19ee",
       "discipline": "clinical",
       "type": "news",
-      "title": "Common drugs promote cell death pathway that could be utilized to overcome radiation resistance",
+      "title": "Patients' struggle with pain after heart failure represents a considerable additional burden in everyday life",
       "authors": "Medical Xpress",
-      "abstract": "New findings from researchers at The University of Texas MD Anderson Cancer Center reveal a strategy to overcome resistance to radiation therapy using medications already approved by the Food and Drug Administration (FDA) for other conditions.",
-      "date": "2026-12-11",
+      "abstract": "Erlend Holthe from the Department of Public Health and Nursing at the Norwegian University of Science and Technology (NTNU) has conducted a study to investigate changes in pain levels for patients before and after attending an outpatient program following an acute heart failure event. \"This kind of pain can worsen the condition and should be addressed more effectively during follow-up care,\" says Holthe.",
+      "date": "2026-12-12",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-common-drugs-cell-death-pathway.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "overcome",
-        "radiation",
-        "resistance",
-        "common",
-        "drugs",
-        "promote",
-        "cell",
-        "death"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.199092+00:00"
-    },
-    {
-      "id": "rss-d6ba8c216df4",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Who am I now? How chronic pain shapes a young person's sense of self",
-      "authors": "Medical Xpress",
-      "abstract": "A new way to measure how chronic pain affects young people's sense of who they are, capturing aspects of living with pain that conventional assessments overlook, has been developed by researchers at the University of Bath.",
-      "date": "2026-12-11",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-chronic-pain-young-person.html",
+      "url": "https://medicalxpress.com/news/2026-12-patients-struggle-pain-heart-failure.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
         "pain",
-        "chronic",
-        "young",
-        "sense",
-        "shapes",
-        "person",
-        "self",
-        "measure"
+        "patients",
+        "after",
+        "heart",
+        "failure",
+        "holthe",
+        "struggle",
+        "represents"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.199237+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.934143+00:00"
+    },
+    {
+      "id": "rss-dd012dbcfcf5",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "authors": "TechCrunch AI",
+      "abstract": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "delivery",
+        "zoox",
+        "co-founder",
+        "newest",
+        "project",
+        "shape-shifting",
+        "robot",
+        "hyprlabs"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T05:48:25.952871+00:00"
+    },
+    {
+      "id": "rss-6e5e2ccbcfa5",
+      "discipline": "cs",
+      "type": "news",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "authors": "TechCrunch AI",
+      "abstract": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "date": "2026-12-11",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "spacex",
+        "wall",
+        "will",
+        "building",
+        "foot",
+        "around",
+        "center",
+        "stop"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T05:48:25.953024+00:00"
+    },
+    {
+      "id": "rss-d02469622eaf",
+      "discipline": "cs",
+      "type": "news",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "authors": "TechCrunch AI",
+      "abstract": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "date": "2026-12-11",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "heat",
+        "spacex-inspired",
+        "pump",
+        "startup",
+        "raises",
+        "cool",
+        "centers",
+        "karman"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T05:48:25.953120+00:00"
+    },
+    {
+      "id": "rss-eb8f62a5f981",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "authors": "TechCrunch AI",
+      "abstract": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "date": "2026-12-11",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "security",
+        "clearances",
+        "drugs",
+        "trouble",
+        "nationalizing",
+        "officials",
+        "exploring",
+        "soft"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T05:48:25.953230+00:00"
+    },
+    {
+      "id": "rss-d2192d6e358d",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Jensen Huang had another bad day in Congress",
+      "authors": "TechCrunch AI",
+      "abstract": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "date": "2026-12-11",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "just",
+        "jensen",
+        "huang",
+        "another",
+        "congress",
+        "know",
+        "criminal",
+        "activity"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T05:48:25.953316+00:00"
     },
     {
       "id": "rss-0dad7f49c16e",
@@ -484,7 +644,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.241912+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.953397+00:00"
     },
     {
       "id": "rss-a69dd3f2d01b",
@@ -492,7 +652,7 @@
       "type": "news",
       "title": "Nvidia’s stock gives back its Huang bump entirely",
       "authors": "TechCrunch AI",
-      "abstract": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "abstract": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
       "date": "2026-12-11",
       "year": 2026,
       "journal": "TechCrunch AI",
@@ -516,7 +676,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.242074+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.953493+00:00"
     },
     {
       "id": "rss-7593b7d864b4",
@@ -548,7 +708,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.242184+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.953578+00:00"
     },
     {
       "id": "rss-d13f064aad28",
@@ -580,7 +740,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.242299+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.953675+00:00"
     },
     {
       "id": "rss-d2205f00a135",
@@ -612,7 +772,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.242402+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.953760+00:00"
     },
     {
       "id": "rss-6834da0ec56e",
@@ -644,7 +804,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.242504+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.953866+00:00"
     },
     {
       "id": "rss-de7f77e8e09a",
@@ -676,7 +836,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.242709+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.953960+00:00"
     },
     {
       "id": "rss-3a9291828e47",
@@ -708,7 +868,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.242849+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.954056+00:00"
     },
     {
       "id": "rss-e03586d02ed6",
@@ -740,103 +900,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.242957+00:00"
-    },
-    {
-      "id": "rss-088653aa2c4c",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "authors": "TechCrunch AI",
-      "abstract": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-      "date": "2026-12-10",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "valuation",
-        "palantir",
-        "alums",
-        "betting",
-        "what",
-        "coding",
-        "tools",
-        "miss"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.243057+00:00"
-    },
-    {
-      "id": "rss-8bfa693e8986",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "authors": "TechCrunch AI",
-      "abstract": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "date": "2026-12-10",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "nothing",
-        "plans",
-        "more",
-        "than",
-        "challenger",
-        "wearables",
-        "says",
-        "carl"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.243153+00:00"
-    },
-    {
-      "id": "rss-f5ad782f55e8",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "authors": "TechCrunch AI",
-      "abstract": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "date": "2026-12-10",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "nvidia",
-        "warnings",
-        "business",
-        "just",
-        "issued",
-        "slew",
-        "about",
-        "problems"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.243256+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.954145+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -868,71 +932,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.342349+00:00"
-    },
-    {
-      "id": "rss-08020ae3cd0e",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "authors": "TechCrunch AI",
-      "abstract": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "date": "2026-12-09",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "startup",
-        "bots",
-        "former",
-        "product",
-        "chief",
-        "launches",
-        "trust",
-        "infrastructure"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.243360+00:00"
-    },
-    {
-      "id": "rss-d7b54a2fb742",
-      "discipline": "cs",
-      "type": "news",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "authors": "TechCrunch AI",
-      "abstract": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "date": "2026-12-09",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "startup",
-        "valkai",
-        "drug",
-        "discovery",
-        "hits",
-        "valuation",
-        "after",
-        "checks"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.243463+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.988432+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -964,7 +964,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.342494+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.988562+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -996,7 +996,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.342639+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.988663+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1028,7 +1028,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.342752+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.988764+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1060,7 +1060,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.342859+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.988892+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1092,7 +1092,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.342962+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.988999+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1124,7 +1124,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.343069+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.989102+00:00"
     },
     {
       "id": "rss-785078406fd5",
@@ -1156,7 +1156,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.343172+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.989197+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1184,11 +1184,11 @@
         "Neurogenesis and neuroplasticity mechanisms"
       ],
       "readTime": "1 min",
-      "citedBy": 22,
+      "citedBy": 21,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.888586+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.269915+00:00"
     },
     {
       "id": "rss-fda4a4e353f4",
@@ -1220,7 +1220,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.343277+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.989293+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1252,7 +1252,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.505228+00:00"
+      "_retrievedAt": "2026-12-12T05:48:26.025361+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1284,7 +1284,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.505427+00:00"
+      "_retrievedAt": "2026-12-12T05:48:26.025531+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1316,7 +1316,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.505613+00:00"
+      "_retrievedAt": "2026-12-12T05:48:26.025684+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1348,7 +1348,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.012425+00:00"
+      "_retrievedAt": "2026-12-12T05:48:23.097290+00:00"
     },
     {
       "id": "rss-0521656ebbeb",
@@ -1380,7 +1380,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.343383+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.989387+00:00"
     },
     {
       "id": "rss-abd6d7e4fb51",
@@ -1412,7 +1412,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.343491+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.989482+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1444,7 +1444,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.506073+00:00"
+      "_retrievedAt": "2026-12-12T05:48:26.026084+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1476,7 +1476,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.506305+00:00"
+      "_retrievedAt": "2026-12-12T05:48:26.026288+00:00"
     },
     {
       "id": "rss-c420932bef02",
@@ -1508,7 +1508,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.343628+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.989572+00:00"
     },
     {
       "id": "rss-09ead2eea28d",
@@ -1540,7 +1540,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.343741+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.989673+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -1568,11 +1568,11 @@
         "Statistical Distribution Estimation and Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 30,
+      "citedBy": 29,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:20.348461+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.737063+00:00"
     },
     {
       "id": "rss-1d67d5f0e2f7",
@@ -1604,7 +1604,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.343852+00:00"
+      "_retrievedAt": "2026-12-12T05:48:25.989788+00:00"
     },
     {
       "id": "openalex-006d5aadaa68",
@@ -1636,39 +1636,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:20.350281+00:00"
-    },
-    {
-      "id": "openalex-b11d43e8145b",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Consenso Mexicano sobre diagnóstico y tratamiento del cáncer mamario",
-      "authors": "Jesús Cárdenas-Sánchez, Juan E. Bargalló-Rocha, Verónica Bautista‐Piña, María G. Cervantes-Sánchez, Aura Argentina Erazo-Valle-Solís, Christian H. Flores-Balcázar",
-      "abstract": "resultados, conclusiones y opiniones.",
-      "date": "2026-11-25",
-      "year": 2026,
-      "journal": "Gaceta Mexicana de Oncología",
-      "source": "Gaceta Mexicana de Oncología",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.24875/j.gamo.m18000133",
-      "doi": "10.24875/j.gamo.m18000133",
-      "pdfUrl": "https://www.gamo-smeo.com/files/es/4500ax181-pdf-completo.pdf",
-      "keywords": [
-        "Medicine",
-        "Gynecology",
-        "Breast Cancer Treatment Studies",
-        "Breast Lesions and Carcinomas",
-        "Women's cancer prevention and management",
-        "consenso",
-        "mexicano",
-        "sobre"
-      ],
-      "readTime": "1 min",
-      "citedBy": 17,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:20.350597+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.738654+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1700,7 +1668,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.506751+00:00"
+      "_retrievedAt": "2026-12-12T05:48:26.026639+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1732,7 +1700,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.507641+00:00"
+      "_retrievedAt": "2026-12-12T05:48:26.027333+00:00"
     },
     {
       "id": "rss-8f43ebd24f86",
@@ -1764,7 +1732,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.507953+00:00"
+      "_retrievedAt": "2026-12-12T05:48:26.027586+00:00"
     },
     {
       "id": "rss-1be0c8be1e90",
@@ -1796,7 +1764,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.508101+00:00"
+      "_retrievedAt": "2026-12-12T05:48:26.027715+00:00"
     },
     {
       "id": "rss-14aaaf5d0ed3",
@@ -1828,7 +1796,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:24.508249+00:00"
+      "_retrievedAt": "2026-12-12T05:48:26.027863+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1860,7 +1828,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.013439+00:00"
+      "_retrievedAt": "2026-12-12T05:48:23.098207+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1888,11 +1856,11 @@
         "Information and Cyber Security"
       ],
       "readTime": "2 min",
-      "citedBy": 534,
+      "citedBy": 606,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.266458+00:00"
+      "_retrievedAt": "2026-12-12T05:48:21.892978+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -1924,7 +1892,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.889053+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.270144+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -1956,7 +1924,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.888369+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.269157+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -1988,7 +1956,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.012992+00:00"
+      "_retrievedAt": "2026-12-12T05:48:23.097799+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2016,11 +1984,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 405,
+      "citedBy": 407,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.266965+00:00"
+      "_retrievedAt": "2026-12-12T05:48:21.893645+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2048,11 +2016,11 @@
         "Sphingolipid Metabolism and Signaling"
       ],
       "readTime": "1 min",
-      "citedBy": 24,
+      "citedBy": 23,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.887959+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.269343+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -2080,11 +2048,11 @@
         "Hydrology and Watershed Management Studies"
       ],
       "readTime": "2 min",
-      "citedBy": 10,
-      "qualityScore": 80.0,
+      "citedBy": 9,
+      "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.013756+00:00"
+      "_retrievedAt": "2026-12-12T05:48:23.099009+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2112,11 +2080,11 @@
         "Explainable Artificial Intelligence (XAI)"
       ],
       "readTime": "1 min",
-      "citedBy": 323,
+      "citedBy": 325,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.267920+00:00"
+      "_retrievedAt": "2026-12-12T05:48:21.894480+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2144,43 +2112,11 @@
         "Genomics and Chromatin Dynamics"
       ],
       "readTime": "1 min",
-      "citedBy": 44,
+      "citedBy": 43,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.887009+00:00"
-    },
-    {
-      "id": "openalex-fd83fcf4e118",
-      "discipline": "bio",
-      "type": "paper",
-      "title": "Tandem repeat variation shapes immune cell type-specific gene expression",
-      "authors": "Hope A. Tanudisastro, Anna S. E. Cuomo, Ben Weisburd, Matthew J. Welland, Eleanor Spenceley, Michael Franklin",
-      "abstract": "Tandem repeats (TRs)-highly polymorphic, repetitive sequences across the human genome-are important regulators of gene expression but remain underexplored due to challenges in accurate genotyping and analysis1. Here we generate whole-genome and single-cell RNA sequencing from more than 5.4 million blood-derived cells across 1,925 individuals in two cohorts2, and perform meta-analysis to characterize the impact of variation in more than 1.7 million TR loci on immune cell type-specific gene expression. We identify more than 69,000 single-cell expression quantitative trait loci, 30.7% of which are specific to 1 of 28 immune cell types, and reveal dynamic regulatory effects using cell-state inference. Matched single-cell assay for transposase-accessible chromatin with high-throughput sequencing profiles from more than 3.4 million nuclei in 922 individuals3 uncover chromatin accessibility...",
-      "date": "2026-10-28",
-      "year": 2026,
-      "journal": "Nature",
-      "source": "Nature",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1038/s41586-026-10438-2",
-      "doi": "10.1038/s41586-026-10438-2",
-      "pdfUrl": "https://doi.org/10.1038/s41586-026-10438-2",
-      "keywords": [
-        "Biology",
-        "Expression quantitative trait loci",
-        "Gene",
-        "Genetics",
-        "Genome-wide association study",
-        "Genetic Associations and Epidemiology",
-        "Genomics and Chromatin Dynamics",
-        "Chromosomal and Genetic Variations"
-      ],
-      "readTime": "1 min",
-      "citedBy": 17,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.889280+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.268220+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2196,7 +2132,7 @@
       "sourceApi": "OpenAlex",
       "url": "https://doi.org/10.7554/elife.100827.4",
       "doi": "10.7554/elife.100827.4",
-      "pdfUrl": "https://doi.org/10.7554/elife.100827.4",
+      "pdfUrl": "https://elifesciences.org/download/aHR0cHM6Ly9jZG4uZWxpZmVzY2llbmNlcy5vcmcvYXJ0aWNsZXMvMTAwODI3L2VsaWZlLTEwMDgyNy12MS5wZGY_Y2Fub25pY2FsVXJpPWh0dHBzOi8vZWxpZmVzY2llbmNlcy5vcmcvYXJ0aWNsZXMvMTAwODI3/elife-100827-v1.pdf?_hash=ZZ0pOrk6hN9hoOV4ZLzIshIRjEzdqjd4Y%2FsnsOYuqVs%3D",
       "keywords": [
         "Neuromodulation",
         "Brain stimulation",
@@ -2208,11 +2144,11 @@
         "Human auditory perception and evaluation"
       ],
       "readTime": "1 min",
-      "citedBy": 25,
+      "citedBy": 23,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:20.348899+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.737702+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2244,7 +2180,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:20.350494+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.738859+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2276,7 +2212,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.013226+00:00"
+      "_retrievedAt": "2026-12-12T05:48:23.098011+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2308,7 +2244,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:20.348669+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.737243+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2340,39 +2276,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.014006+00:00"
-    },
-    {
-      "id": "openalex-e93dd4d183a9",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "Beyond Efficiency: A Systematic Survey of Resource-Efficient Large Language Models",
-      "authors": "Guangji Bai, Zheng Chai, Ling Chen, Shiyu Wang, Jiaying Lu, Nan Zhang",
-      "abstract": "The burgeoning field of Large Language Models (LLMs), exemplified by sophisticated models like OpenAI’s ChatGPT, represents a significant advancement in artificial intelligence. These models, however, bring forth substantial challenges in high consumption of computational, memory, energy, and financial resources, especially in environments with limited resource capabilities. This survey aims to systematically address these challenges by reviewing a broad spectrum of techniques designed to enhance the resource efficiency of LLMs. We categorize methods based on their optimization focus—covering computational, memory, energy, financial, and network resources—and their applicability across various stages of an LLM’s lifecycle, including architecture design, pre-training, fine-tuning, and system design. Additionally, the survey introduces a nuanced categorization of resource efficiency tec...",
-      "date": "2026-10-12",
-      "year": 2026,
-      "journal": "ACM Computing Surveys",
-      "source": "ACM Computing Surveys",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1145/3845797",
-      "doi": "10.1145/3845797",
-      "pdfUrl": "https://doi.org/10.1145/3845797",
-      "keywords": [
-        "Computer science",
-        "Resource (disambiguation)",
-        "Categorization",
-        "Data science",
-        "Field (mathematics)",
-        "Topic Modeling",
-        "Advanced Neural Network Applications",
-        "Natural Language Processing Techniques"
-      ],
-      "readTime": "1 min",
-      "citedBy": 254,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.269298+00:00"
+      "_retrievedAt": "2026-12-12T05:48:23.098428+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2404,7 +2308,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.011578+00:00"
+      "_retrievedAt": "2026-12-12T05:48:23.096274+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2432,11 +2336,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 1196,
+      "citedBy": 1190,
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.265604+00:00"
+      "_retrievedAt": "2026-12-12T05:48:21.892060+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2468,7 +2372,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:20.349815+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.738494+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2500,7 +2404,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.012125+00:00"
+      "_retrievedAt": "2026-12-12T05:48:23.096998+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2528,11 +2432,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 809,
+      "citedBy": 813,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.265871+00:00"
+      "_retrievedAt": "2026-12-12T05:48:21.892331+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2560,11 +2464,11 @@
         "Software Engineering Research"
       ],
       "readTime": "1 min",
-      "citedBy": 552,
+      "citedBy": 554,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.266128+00:00"
+      "_retrievedAt": "2026-12-12T05:48:21.893221+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2596,7 +2500,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.267445+00:00"
+      "_retrievedAt": "2026-12-12T05:48:21.894074+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2624,11 +2528,11 @@
         "Ethics and Social Impacts of AI"
       ],
       "readTime": "1 min",
-      "citedBy": 348,
+      "citedBy": 346,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.267705+00:00"
+      "_retrievedAt": "2026-12-12T05:48:21.894290+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2660,7 +2564,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.268128+00:00"
+      "_retrievedAt": "2026-12-12T05:48:21.894665+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2688,11 +2592,11 @@
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 285,
+      "citedBy": 290,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.268368+00:00"
+      "_retrievedAt": "2026-12-12T05:48:21.894886+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2720,11 +2624,11 @@
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 269,
+      "citedBy": 270,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.268842+00:00"
+      "_retrievedAt": "2026-12-12T05:48:21.895297+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2752,11 +2656,11 @@
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 40,
+      "citedBy": 41,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.887497+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.268455+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2784,11 +2688,11 @@
         "AI and Big Data Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 53,
+      "citedBy": 61,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.010883+00:00"
+      "_retrievedAt": "2026-12-12T05:48:23.095636+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2820,7 +2724,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.011362+00:00"
+      "_retrievedAt": "2026-12-12T05:48:23.096093+00:00"
     },
     {
       "id": "openalex-fd45ad4000a4",
@@ -2848,43 +2752,11 @@
         "Speech Recognition and Synthesis"
       ],
       "readTime": "1 min",
-      "citedBy": 10,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.014204+00:00"
-    },
-    {
-      "id": "openalex-be9ca80f43dd",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "Unlocking Zero-Shot Geospatial Reasoning via Indirect Rewards",
-      "authors": "Chenhui Xu, Fuxun Yu, Michael J. Bianco, Jacob A. Kovarskiy, Raphael Tang, Qi Zhang",
-      "abstract": "Training robust reasoning vision-language models (VLMs) in rare domains (such as geospatial) is fundamentally constrained by supervision scarcity. While raw geospatial imagery is abundant, the amount of task-direct supervision falls far behind that of common domains. In this work, we validate an important conclusion: indirect verifiable rewards, derived from seemingly unrelated metadata, are sufficient to induce sophisticated and generalizable geospatial reasoning across a wide range of downstream tasks (25+). We present Geo-R1 as one empirical instantiation of this paradigm. Rather than relying on limited task-specific annotations (i.e., direct rewards), Geo-R1 utilizes scalable, verifiable indirect proxy rewards based on cross-view alignment with metadata (geolocation information) to drive reinforcement learning at scale. Such indirect rewards successfully motivate the model to disc...",
-      "date": "2026-09-29",
-      "year": 2026,
-      "journal": "International Conference on Machine Learning",
-      "source": "International Conference on Machine Learning",
-      "sourceApi": "OpenAlex",
-      "url": "https://proceedings.mlr.press/v306/xu26ca.html",
-      "doi": "10.48550/arxiv.2510.00072",
-      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xu26ca/xu26ca.pdf",
-      "keywords": [
-        "Geospatial analysis",
-        "Computer science",
-        "Artificial intelligence",
-        "Reinforcement learning",
-        "Domain (mathematical analysis)",
-        "Multimodal Machine Learning Applications",
-        "Domain Adaptation and Few-Shot Learning",
-        "Advanced Neural Network Applications"
-      ],
-      "readTime": "1 min",
       "citedBy": 9,
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.014763+00:00"
+      "_retrievedAt": "2026-12-12T05:48:23.099190+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2912,11 +2784,11 @@
         "Research, Science, and Academia"
       ],
       "readTime": "1 min",
-      "citedBy": 126,
+      "citedBy": 123,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.886016+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.267148+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2948,7 +2820,39 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:20.344991+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.734066+00:00"
+    },
+    {
+      "id": "openalex-690473c763d8",
+      "discipline": "bio",
+      "type": "paper",
+      "title": "AI Scientists for Building Virtual-Cell Models",
+      "authors": "Mark Gerstein, Xiangru Tang, Jiapeng Chen, Yanjun Shao, Zhuoyun Yu, Yan Cui",
+      "abstract": "Autonomous agents, from virtual laboratories to biological data-analysis agents and co-scientists, have begun to turn scientific goals into hypotheses. Whether they can go further and convert real, noisy and complex biological data into executable model hypotheses and architectures that encode testable assumptions remains unclear. Predicting how cells respond to genetic and chemical perturbations (i.e., modeling virtual cells) is a natural test of this ability: it is central to decoding disease mechanisms and therapeutic discovery, yet it demands cross-disciplinary expertise rarely concentrated in a single research group. Here, we introduce CellForge, an organized team of autonomous agents for single-cell perturbation modeling. Given a dataset and a task, it surveys the literature, parses the data, identifies relevant baselines, and formulates a model hypothesis through critic-mediate...",
+      "date": "2026-09-17",
+      "year": 2026,
+      "journal": "Research Square",
+      "source": "Research Square",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.21203/rs.3.rs-10954762/v1",
+      "doi": "10.21203/rs.3.rs-10954762/v1",
+      "pdfUrl": "https://www.researchsquare.com/article/rs-10954762/latest.pdf",
+      "keywords": [
+        "Executable",
+        "Computer science",
+        "Interoperability",
+        "Human–computer interaction",
+        "Modalities",
+        "Single-cell and spatial transcriptomics",
+        "Gene Regulatory Network Analysis",
+        "Scientific Computing and Data Management"
+      ],
+      "readTime": "1 min",
+      "citedBy": 39,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T05:48:22.268714+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -2980,7 +2884,39 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:20.348236+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.736851+00:00"
+    },
+    {
+      "id": "openalex-e5cdcbb9f282",
+      "discipline": "geo",
+      "type": "paper",
+      "title": "HydroSuite-AI: a web-based LLM environment for hydrological code generation and execution for the hydrosuite open-source ecosystem",
+      "authors": "Vinay Pursnani, Carlos Erazo Ramirez, Yusuf Sermet, İbrahim Demir",
+      "abstract": "Researchers in hydrology face technical barriers from complex models, evolving libraries, and fragmented documentation. We present HydroSuite-AI, an LLM-based assistant that integrates the open-source web hydrologic libraries HydroLang, HydroCompute, and HydroRTC for code generation, factual guidance, and in-browser execution of hydrological workflows. The system uses a Planner-Worker-Synthesizer architecture with retrieval-augmented generation (RAG) over library documentation and validates outputs in a client-side virtualized execution environment. We evaluate HydroSuite-AI through (i) a cross-library case study, (ii) a controlled benchmark measuring the assistant’s ability to retrieve and execute library functions across 60 domain-specific tasks under different LLM backends, and (iii) deployment as a code assistant in the WaterSoftHack 2024 workshop. Across the benchmark tasks, Hydr...",
+      "date": "2026-09-17",
+      "year": 2026,
+      "journal": "Earth Science Informatics",
+      "source": "Earth Science Informatics",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1007/s12145-026-02222-7",
+      "doi": "10.1007/s12145-026-02222-7",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s12145-026-02222-7.pdf",
+      "keywords": [
+        "Computer science",
+        "Benchmark (surveying)",
+        "Software deployment",
+        "Interoperability",
+        "Documentation",
+        "Environmental Monitoring and Data Management",
+        "Hydrological Forecasting Using AI",
+        "Software Engineering Research"
+      ],
+      "readTime": "1 min",
+      "citedBy": 24,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T05:48:23.096504+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -3008,11 +2944,11 @@
         "Academic Writing and Publishing"
       ],
       "readTime": "1 min",
-      "citedBy": 113,
+      "citedBy": 114,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.886299+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.267390+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3044,7 +2980,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.011127+00:00"
+      "_retrievedAt": "2026-12-12T05:48:23.095884+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3076,7 +3012,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.014541+00:00"
+      "_retrievedAt": "2026-12-12T05:48:23.098718+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3108,7 +3044,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:20.349600+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.738311+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3140,7 +3076,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.887232+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.267999+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3168,11 +3104,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 405,
+      "citedBy": 403,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.267236+00:00"
+      "_retrievedAt": "2026-12-12T05:48:21.893892+00:00"
     },
     {
       "id": "openalex-ee7054085a86",
@@ -3200,11 +3136,11 @@
         "Multimodal Machine Learning Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 279,
+      "citedBy": 275,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.268605+00:00"
+      "_retrievedAt": "2026-12-12T05:48:21.895089+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3232,11 +3168,75 @@
         "Probability and Statistical Research"
       ],
       "readTime": "1 min",
-      "citedBy": 267,
+      "citedBy": 266,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.269016+00:00"
+      "_retrievedAt": "2026-12-12T05:48:21.895457+00:00"
+    },
+    {
+      "id": "openalex-d371db060c93",
+      "discipline": "bio",
+      "type": "paper",
+      "title": "Tahoe-100M: Mapping drug-induced molecular phenotypes at single-cell resolution",
+      "authors": "Jesse M. Zhang, Airol A. Ubas, Valentine Svensson, Nicole Thomas, Vishvak Subramanyam, Christopher Carpenter",
+      "abstract": "We present Tahoe-100M, a giga-scale single-cell perturbation atlas comprising 100 million transcriptomes from 50 diverse cancer cell lines treated with 1,100 drug-dose conditions. This parallel profiling of thousands of perturbations at single-cell resolution with minimal batch effects is enabled by the Mosaic platform, which multiplexes genetically distinct cell models into balanced \"cell villages.\" Beyond cataloging transcriptomic shifts, Tahoe-100M systematically quantifies cellular phenotypes, including proliferation, cytotoxicity, lineage-specific vulnerabilities, and cell-cycle changes. It captures population-level transcriptomic heterogeneity, characterizing whether drug responses drive cells toward divergent fates or convergent states. Pathway-based signatures define drug-induced expression programs, classify mechanisms of action, reveal off-target activities, and expose adapt...",
+      "date": "2026-09-01",
+      "year": 2026,
+      "journal": "Cell",
+      "source": "Cell",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1016/j.cell.2026.08.035",
+      "doi": "10.1016/j.cell.2026.08.035",
+      "pdfUrl": "https://doi.org/10.1016/j.cell.2026.08.035",
+      "keywords": [
+        "Biology",
+        "Resolution (logic)",
+        "Phenotype",
+        "Computational biology",
+        "Genetics",
+        "Single-cell and spatial transcriptomics",
+        "Gene Regulatory Network Analysis",
+        "Computational Drug Discovery Methods"
+      ],
+      "readTime": "1 min",
+      "citedBy": 227,
+      "qualityScore": 84.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T05:48:22.266908+00:00"
+    },
+    {
+      "id": "openalex-beb74fbd6dd4",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Concerted changes in the pediatric single-cell intestinal ecosystem before and after anti-TNF blockade",
+      "authors": "Hengqi Betty Zheng, Benjamin A. Doran, Kyle Kimler, Alison Yu, Victor Tkachev, Veronika Niederlová",
+      "abstract": "Crohn's disease is an inflammatory bowel disease (IBD) commonly treated through anti-TNF blockade. However, most patients still relapse and inevitably progress. Comprehensive single-cell RNA-sequencing (scRNA-seq) atlases have largely sampled patients with established treatment-refractory IBD, limiting our understanding of which cell types, subsets, and states at diagnosis anticipate disease severity and response to treatment. Here, through combining clinical, flow cytometry, histology, and scRNA-seq methods, we profile diagnostic human biopsies from the terminal ileum of treatment-naive pediatric patients with Crohn's disease (pediCD; n = 14), matched repeat biopsies (pediCD-treated; n = 8) and from non-inflamed pediatric controls with functional gastrointestinal disorders (FGIDs; n = 13). To resolve and annotate epithelial, stromal, and immune cell states among the 201,883 baseline...",
+      "date": "2026-09-01",
+      "year": 2026,
+      "journal": "eLife",
+      "source": "eLife",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.7554/elife.91792.3",
+      "doi": "10.7554/elife.91792.3",
+      "pdfUrl": "https://elifesciences.org/download/aHR0cHM6Ly9jZG4uZWxpZmVzY2llbmNlcy5vcmcvYXJ0aWNsZXMvOTE3OTIvZWxpZmUtOTE3OTItdjEucGRmP2Nhbm9uaWNhbFVyaT1odHRwczovL2VsaWZlc2NpZW5jZXMub3JnL2FydGljbGVzLzkxNzky/elife-91792-v1.pdf?_hash=II34hMBTDNRTFE0vknwR88YH1aYn1wWZHHOBSIa37N0%3D",
+      "keywords": [
+        "Irritable bowel syndrome",
+        "Flow cytometry",
+        "Disease",
+        "Paneth cell",
+        "Cell",
+        "Inflammatory Bowel Disease",
+        "Single-cell and spatial transcriptomics",
+        "Gut microbiota and health"
+      ],
+      "readTime": "1 min",
+      "citedBy": 25,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T05:48:22.737490+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3268,39 +3268,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:20.349384+00:00"
-    },
-    {
-      "id": "openalex-beb74fbd6dd4",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Concerted changes in the pediatric single-cell intestinal ecosystem before and after anti-TNF blockade",
-      "authors": "Hengqi Betty Zheng, Benjamin A. Doran, Kyle Kimler, Alison Yu, Victor Tkachev, Veronika Niederlová",
-      "abstract": "Crohn's disease is an inflammatory bowel disease (IBD) commonly treated through anti-TNF blockade. However, most patients still relapse and inevitably progress. Comprehensive single-cell RNA-sequencing (scRNA-seq) atlases have largely sampled patients with established treatment-refractory IBD, limiting our understanding of which cell types, subsets, and states at diagnosis anticipate disease severity and response to treatment. Here, through combining clinical, flow cytometry, histology, and scRNA-seq methods, we profile diagnostic human biopsies from the terminal ileum of treatment-naive pediatric patients with Crohn's disease (pediCD; n = 14), matched repeat biopsies (pediCD-treated; n = 8) and from non-inflamed pediatric controls with functional gastrointestinal disorders (FGIDs; n = 13). To resolve and annotate epithelial, stromal, and immune cell states among the 201,883 baseline...",
-      "date": "2026-09-01",
-      "year": 2026,
-      "journal": "eLife",
-      "source": "eLife",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.7554/elife.91792.3",
-      "doi": "10.7554/elife.91792.3",
-      "pdfUrl": "https://elifesciences.org/download/aHR0cHM6Ly9jZG4uZWxpZmVzY2llbmNlcy5vcmcvYXJ0aWNsZXMvOTE3OTIvZWxpZmUtOTE3OTItdjEucGRmP2Nhbm9uaWNhbFVyaT1odHRwczovL2VsaWZlc2NpZW5jZXMub3JnL2FydGljbGVzLzkxNzky/elife-91792-v1.pdf?_hash=II34hMBTDNRTFE0vknwR88YH1aYn1wWZHHOBSIa37N0%3D",
-      "keywords": [
-        "Irritable bowel syndrome",
-        "Flow cytometry",
-        "Disease",
-        "Paneth cell",
-        "Cell",
-        "Inflammatory Bowel Disease",
-        "Single-cell and spatial transcriptomics",
-        "Gut microbiota and health"
-      ],
-      "readTime": "1 min",
-      "citedBy": 19,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:20.350094+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.738134+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3328,11 +3296,11 @@
         "Advanced Graph Neural Networks"
       ],
       "readTime": "1 min",
-      "citedBy": 24,
+      "citedBy": 23,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.011790+00:00"
+      "_retrievedAt": "2026-12-12T05:48:23.096692+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3364,7 +3332,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:21.012705+00:00"
+      "_retrievedAt": "2026-12-12T05:48:23.097527+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3396,7 +3364,39 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:20.348029+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.736655+00:00"
+    },
+    {
+      "id": "openalex-4e0ac9f277d3",
+      "discipline": "cs",
+      "type": "paper",
+      "title": "Bayesian Workflow",
+      "authors": "Andrew Gelman, Aki Vehtari, Richard McElreath, Daniel Simpson, Charles C. Margossian, Yuling Yao",
+      "abstract": "Bayesian statistics and statistical practice have evolved over the years, driven by advancements in theory, methods, and computational tools. Bayesian Workflow explores the intricate workflows of applied Bayesian statistics, aiming to uncover the tacit knowledge often overlooked in published papers and textbooks. By systematizing the process of Bayesian model development, the book seeks to improve applied analyses and inspire future innovations in theory, methods, and software. It emphasizes the importance of iterative model building, model checking, computational troubleshooting, and simulated-data experimentation, offering a comprehensive perspective on statistical analysis. Through detailed examples and practical guidance, the book bridges the gap between theory and application, empowering practitioners and researchers to navigate the complexities of Bayesian inference. It is not a...",
+      "date": "2026-08-28",
+      "year": 2026,
+      "journal": "Chapman & Hall/CRC eBooks",
+      "source": "Chapman & Hall/CRC eBooks",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1201/9781003044024",
+      "doi": "10.1201/9781003044024",
+      "pdfUrl": "https://arxiv.org/pdf/2011.01808",
+      "keywords": [
+        "Computer science",
+        "Machine learning",
+        "Bayesian probability",
+        "Workflow",
+        "Python (programming language)",
+        "Statistical Methods and Bayesian Inference",
+        "Markov Chains and Monte Carlo Methods",
+        "Bayesian Modeling and Causal Inference"
+      ],
+      "readTime": "2 min",
+      "citedBy": 761,
+      "qualityScore": 84.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T05:48:21.892649+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3424,11 +3424,11 @@
         "T-cell and B-cell Immunology"
       ],
       "readTime": "1 min",
-      "citedBy": 71,
+      "citedBy": 73,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.886509+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.267570+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3456,11 +3456,11 @@
         "Cardiac Ischemia and Reperfusion"
       ],
       "readTime": "21 min",
-      "citedBy": 82,
+      "citedBy": 83,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:20.344467+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.733607+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3492,39 +3492,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:20.347698+00:00"
-    },
-    {
-      "id": "openalex-772b7b4bc42c",
-      "discipline": "bio",
-      "type": "paper",
-      "title": "Dynamic neuro-immune regulation of psychiatric risk loci in human neurons",
-      "authors": "Kayla G. Townsley, S. H. Lee, Sarah Williams, Sam Cartwright, Sophie Cohen, Annabel Sen",
-      "abstract": "The immune environment influences neurodevelopment and subsequent clinical trajectories for psychiatric outcomes in childhood and adolescence. Yet it remains unclear if the impact of maternal and fetal immune activation varies with distinct polygenic risk profiles. Therefore, here we catalog genotype and environment (GxE) interactions, contrasting allele-specific regulatory activity between inflammatory cues. We report a cue-specific neuronal massively parallel reporter assay (MPRA) of 152 loci from genome-wide association studies (GWAS) of ten brain traits/disorders, empirically dissecting the impact of interleukin-6 (IL-6) and interferon-alpha (IFNα) on transcriptional activity. In human induced pluripotent stem cell (hiPSC)-derived glutamatergic neurons, 1,156 active candidate regulatory risk sequences (MPRA-active CRSs) are resolved, including 267 with variant-specific effects (MP...",
-      "date": "2026-08-27",
-      "year": 2026,
-      "journal": "Nature Communications",
-      "source": "Nature Communications",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1038/s41467-026-77114-x",
-      "doi": "10.1038/s41467-026-77114-x",
-      "pdfUrl": "https://www.nature.com/articles/s41467-026-77114-x_reference.pdf",
-      "keywords": [
-        "Biology",
-        "Pleiotropy",
-        "Chromatin",
-        "Immune system",
-        "Neuroscience",
-        "Genetic Associations and Epidemiology",
-        "Genomics and Chromatin Dynamics",
-        "Tryptophan and brain disorders"
-      ],
-      "readTime": "1 min",
-      "citedBy": 17,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.889526+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.736371+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3552,11 +3520,11 @@
         "Robot Manipulation and Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 488,
+      "citedBy": 491,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.266736+00:00"
+      "_retrievedAt": "2026-12-12T05:48:21.893451+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3584,11 +3552,11 @@
         "Cancer Genomics and Diagnostics"
       ],
       "readTime": "1 min",
-      "citedBy": 24,
+      "citedBy": 22,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.888167+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.269535+00:00"
     },
     {
       "id": "openalex-26237de6c6dd",
@@ -3616,11 +3584,11 @@
         "Single-cell and spatial transcriptomics"
       ],
       "readTime": "1 min",
-      "citedBy": 52,
+      "citedBy": 51,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.886753+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.267788+00:00"
     },
     {
       "id": "openalex-506180faa30c",
@@ -3652,7 +3620,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.887753+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.268953+00:00"
     },
     {
       "id": "openalex-5d6d48b88b97",
@@ -3684,7 +3652,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-11T09:10:19.888791+00:00"
+      "_retrievedAt": "2026-12-12T05:48:22.269716+00:00"
     }
   ]
 }
