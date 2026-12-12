@@ -1,11 +1,427 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-12-12T05:48:26.150522+00:00",
+  "generatedAt": "2026-12-12T22:00:55.253246+00:00",
   "total": 114,
   "sources": [
     "RSS",
     "OpenAlex"
   ],
   "papers": [
+    {
+      "id": "rss-98be93a1cf78",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial",
+      "authors": "Medical Xpress",
+      "abstract": "A short course of immunotherapy eliminated detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial led by researchers at Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine. All 10 patients who reached the one-year follow-up milestone remained negative for minimal residual disease (MRD), offering early evidence that the targeted treatment could produce lasting responses while reducing the need for prolonged therapy.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "patients",
+        "immunotherapy",
+        "detectable",
+        "multiple",
+        "myeloma",
+        "clinical",
+        "trial",
+        "residual"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T22:00:54.715142+00:00"
+    },
+    {
+      "id": "rss-f4ed24d707aa",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Agent Orange exposure linked to 30% higher odds of blood cancer in Vietnam veterans",
+      "authors": "Medical Xpress",
+      "abstract": "Vietnam War veterans who reported exposure to Agent Orange had approximately 30% higher odds of developing myelodysplastic syndromes (MDSs), according to new research from Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine and collaborating institutions.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-agent-orange-exposure-linked-higher.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "agent",
+        "orange",
+        "exposure",
+        "higher",
+        "odds",
+        "cancer",
+        "vietnam",
+        "veterans"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T22:00:54.715410+00:00"
+    },
+    {
+      "id": "rss-fb4b55e9ccca",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Study finds genetic deletion linked to gallstone disease",
+      "authors": "Medical Xpress",
+      "abstract": "Researchers from UCLA Health have uncovered new genetic clues that may explain how gallstone disease develops. In a new study published in the Journal of Clinical Investigation, they have identified a DNA deletion in the SULT2A1 gene, which encodes an enzyme involved in bile acid detoxification and steroid hormone metabolism. This deletion is more common among people with European and South Asian ancestry but is nearly absent in East Asian populations, providing important genetic clues about who may be predisposed to the disease.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-genetic-deletion-linked-gallstone-disease.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "genetic",
+        "deletion",
+        "disease",
+        "gallstone",
+        "have",
+        "clues",
+        "asian",
+        "finds"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T22:00:54.715701+00:00"
+    },
+    {
+      "id": "rss-b7f5c91e9e79",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Chemotherapy-free regimen outperforms standard first-line chemotherapy for mantle cell lymphoma",
+      "authors": "Medical Xpress",
+      "abstract": "Patients with mantle cell lymphoma (MCL) who received a chemotherapy-free combination of zanubrutinib and rituximab were significantly more likely to be alive without disease progression than those who received standard bendamustine-based chemotherapy, meeting the primary endpoint of a phase 3 trial. The results are scheduled to be presented on Dec. 13, 2026, at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition and published simultaneously in the New England Journal of Medicine.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-chemotherapy-free-regimen-outperforms-standard.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "chemotherapy-free",
+        "standard",
+        "chemotherapy",
+        "mantle",
+        "cell",
+        "lymphoma",
+        "received",
+        "meeting"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T22:00:54.716084+00:00"
+    },
+    {
+      "id": "rss-73defd298371",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Epcoritamab plus lenalidomide outperforms standard chemoimmunotherapy in phase 3 trial for hard-to-treat lymphoma",
+      "authors": "Medical Xpress",
+      "abstract": "An experimental chemotherapy-free regimen combining epcoritamab with lenalidomide (E-Len) outperformed a standard chemoimmunotherapy by reducing the risk of disease progression or death for patients with relapsed or refractory (R/R) diffuse large B-cell lymphoma (DLBCL) who were ineligible for a stem cell transplant or chimeric antigen receptor T-cell (CAR-T) therapy, according to results of a study scheduled for presentation at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition on Dec. 14 in New Orleans.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-epcoritamab-lenalidomide-outperforms-standard-chemoimmunotherapy.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "epcoritamab",
+        "lenalidomide",
+        "standard",
+        "chemoimmunotherapy",
+        "lymphoma",
+        "plus",
+        "outperforms",
+        "phase"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T22:00:54.716634+00:00"
+    },
+    {
+      "id": "rss-2a3b6e5ab6fd",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Still coughing and sniffling after a cold? Here's what's going on",
+      "authors": "Medical Xpress",
+      "abstract": "Even after the worst of your cold is over, a cough, runny nose or congestion can sometimes linger for weeks. These symptoms can be frustrating—especially when it seems like they'll never go away.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-sniffling-cold.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "after",
+        "cold",
+        "still",
+        "coughing",
+        "sniffling",
+        "here",
+        "what",
+        "going"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T22:00:54.717132+00:00"
+    },
+    {
+      "id": "rss-164724af374f",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "How making stem cells from scratch can help patients heal from muscle injury and disease",
+      "authors": "Medical Xpress",
+      "abstract": "When you pull a muscle while exercising, your body launches a remarkable repair operation. Hidden alongside the injured muscle fibers, specialized stem cells wake up, multiply and help rebuild the damaged tissue.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-stem-cells-patients-muscle-injury.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "muscle",
+        "stem",
+        "cells",
+        "help",
+        "making",
+        "scratch",
+        "patients",
+        "heal"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T22:00:54.717570+00:00"
+    },
+    {
+      "id": "rss-6f3618c5aa45",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Drug combination offers longer disease control for patients with hard-to-treat lymphoma",
+      "authors": "Medical Xpress",
+      "abstract": "A combination of loncastuximab tesirine-lpyl and rituximab (Lonca-R) outperformed a standard chemoimmunotherapy regimen for patients with diffuse large B-cell lymphoma (DLBCL) who did not respond to their initial therapy or relapsed after it, according to results from the phase 3 LOTIS-5 trial to be presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-drug-combination-longer-disease-patients.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "combination",
+        "patients",
+        "lymphoma",
+        "drug",
+        "offers",
+        "longer",
+        "disease",
+        "control"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T22:00:54.718072+00:00"
+    },
+    {
+      "id": "rss-40e818954007",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Tiny vesicles may help Alzheimer's-linked tau clumps form, not just carry them",
+      "authors": "Medical Xpress",
+      "abstract": "Alzheimer's disease (AD) is a neurodegenerative condition that causes progressive memory loss and a decline in mental functions. This condition has been linked with the gradual and abnormal accumulation of tau aggregates. Tau is a protein that typically helps to stabilize microtubules, hollow tubes that help to maintain the shape of cells. In AD, however, this protein can aggregate, forming unusual clumps and tangles that contribute to nerve cell damage.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-tiny-vesicles-alzheimer-linked-tau.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "that",
+        "help",
+        "alzheimer",
+        "clumps",
+        "condition",
+        "this",
+        "protein",
+        "tiny"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T22:00:54.718579+00:00"
+    },
+    {
+      "id": "rss-b89683724bd8",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Head-to-head leukemia trial highlights trade-offs between pills alone and pills plus infusions",
+      "authors": "Medical Xpress",
+      "abstract": "Acalabrutinib plus venetoclax (AV) and venetoclax plus obinutuzumab (VO), two drug regimens approved as first-line treatments for chronic lymphocytic leukemia (CLL) or small lymphocytic lymphoma (SLL), showed similar two-year response rates and favorable safety profiles, according to early findings from a preplanned interim analysis of MAJIC, a phase 3 trial. The findings are scheduled for presentation at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition on Dec. 13, 2026, in New Orleans. Results for the trial's primary endpoint, progression-free survival, will be reported at a later date.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-leukemia-trial-highlights-offs-pills.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "trial",
+        "plus",
+        "leukemia",
+        "pills",
+        "venetoclax",
+        "lymphocytic",
+        "findings",
+        "head-to-head"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T22:00:54.719163+00:00"
+    },
+    {
+      "id": "rss-07c70bf49213",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "CDC measles death tally now matches what's been reported by states",
+      "authors": "Medical Xpress",
+      "abstract": "The Centers for Disease Control and Prevention on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. The CDC posted that the current measles epidemic involves more than 7,800 confirmed cases, including 17 deaths. Earlier Friday, the agency was reporting 13 deaths.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-cdc-measles-death-tally-states.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "deaths",
+        "measles",
+        "reported",
+        "friday",
+        "that",
+        "death",
+        "tally",
+        "matches"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T22:00:54.719636+00:00"
+    },
+    {
+      "id": "rss-b5d7a0ef0ee8",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Florida's dengue outbreak is waning, but experts worry the disease could be taking root",
+      "authors": "Medical Xpress",
+      "abstract": "Florida's record-setting dengue outbreak seems to be winding down, but disease investigators see worrying signs that the virus may be turning from an occasional imported threat into a recurring local one.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-florida-dengue-outbreak-waning-experts.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "florida",
+        "dengue",
+        "outbreak",
+        "disease",
+        "waning",
+        "experts",
+        "worry",
+        "could"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T22:00:54.720089+00:00"
+    },
+    {
+      "id": "rss-7451b78878b8",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Peru dengue deaths surge amid El Niño–fueled heat and rain",
+      "authors": "Medical Xpress",
+      "abstract": "Dengue has killed 193 people in Peru so far this year, more than triple last year's death toll, health officials said Friday, linking the increase to unusually high temperatures and rains brought on by the El Niño weather phenomenon.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-peru-dengue-deaths-surge-el.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "peru",
+        "dengue",
+        "year",
+        "deaths",
+        "surge",
+        "amid",
+        "fueled",
+        "heat"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T22:00:54.720540+00:00"
+    },
     {
       "id": "rss-6b8425d39b51",
       "discipline": "clinical",
@@ -36,423 +452,103 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.932237+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.720998+00:00"
     },
     {
-      "id": "rss-28f121c4760a",
-      "discipline": "clinical",
+      "id": "rss-62f61ad3e0e5",
+      "discipline": "cs",
       "type": "news",
-      "title": "Should you take creatine? Benefits, side effects and safety",
-      "authors": "Medical Xpress",
-      "abstract": "Until recently, most people who took creatine were athletes looking to build muscle and improve their performance.",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "authors": "TechCrunch AI",
+      "abstract": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
       "date": "2026-12-12",
       "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-creatine-benefits-side-effects-safety.html",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "creatine",
-        "should",
-        "take",
-        "benefits",
-        "side",
-        "effects",
+        "mercor",
+        "google",
+        "have",
+        "paused",
+        "work",
+        "labeling",
+        "startup",
+        "news"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T22:00:54.793319+00:00"
+    },
+    {
+      "id": "rss-a88e1acfd160",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "authors": "TechCrunch AI",
+      "abstract": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "date": "2026-12-12",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
         "safety",
-        "until"
+        "anthropic",
+        "former",
+        "ex-openai",
+        "insiders",
+        "turn",
+        "lawmakers",
+        "rein"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.932391+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.793553+00:00"
     },
     {
-      "id": "rss-af1fb566d2fa",
-      "discipline": "clinical",
+      "id": "rss-4735a0b53049",
+      "discipline": "cs",
       "type": "news",
-      "title": "Following the 4Ms: 'Age-friendly' hospital care linked to better outcomes for older patients",
-      "authors": "Medical Xpress",
-      "abstract": "When an older adult is admitted to the hospital, clinicians aim to do more than treat the illness that brought them in. Care teams also want to help patients leave the hospital as strong, sharp and independent as possible.",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "authors": "TechCrunch AI",
+      "abstract": "OpenAI reportedly missed most of its revenue targets in November.",
       "date": "2026-12-12",
       "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-4ms-age-friendly-hospital-linked.html",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "hospital",
-        "care",
-        "older",
-        "patients",
-        "following",
-        "age-friendly",
-        "linked",
-        "better"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.932542+00:00"
-    },
-    {
-      "id": "rss-a8fa64dba594",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "How to talk to a loved one about substance use: Lead with support",
-      "authors": "Medical Xpress",
-      "abstract": "A conversation with a family member or loved one struggling with addiction can prompt them to seek help.",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-substance.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "loved",
-        "talk",
-        "about",
-        "substance",
-        "lead",
-        "support",
-        "conversation",
-        "family"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.932665+00:00"
-    },
-    {
-      "id": "rss-122c5aa8f913",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Coconut oil skin care does not reduce late-onset sepsis in extremely preterm babies, trial finds",
-      "authors": "Medical Xpress",
-      "abstract": "A large Australia–New Zealand trial led by researchers at The Kids Research Institute Australia, published in JAMA Network Open, has found that applying coconut oil to the skin of babies born before 28 weeks of pregnancy did not reduce their risk of late-onset sepsis.",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-coconut-oil-skin-late-onset.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "coconut",
-        "skin",
-        "reduce",
-        "late-onset",
-        "sepsis",
-        "babies",
-        "trial",
-        "australia"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.932844+00:00"
-    },
-    {
-      "id": "rss-986c36865f96",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Closing gaps in health between communities could cut Australia's disease burden by 14%",
-      "authors": "Medical Xpress",
-      "abstract": "Australia's total disease burden could be 14% lower if everyone experienced the same rate of disease burden as people living in the least socioeconomically disadvantaged areas, according to a new national study.",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-gaps-health-communities-australia-disease.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "disease",
-        "burden",
-        "could",
-        "australia",
-        "closing",
-        "gaps",
-        "health",
-        "communities"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.932996+00:00"
-    },
-    {
-      "id": "rss-8bffa94def73",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Routine HIV care can also help patients manage high blood pressure",
-      "authors": "Medical Xpress",
-      "abstract": "In Africa, people with HIV are living much longer due to expanded access to antiretroviral therapy. However, this increase in life expectancy is accompanied by a rise in other chronic conditions, including cardiovascular disease (CVD), such as heart attack, stroke, heart failure and peripheral arterial disease.",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-routine-hiv-patients-high-blood.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "disease",
-        "heart",
-        "routine",
-        "care",
-        "also",
-        "help",
-        "patients",
-        "manage"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.933148+00:00"
-    },
-    {
-      "id": "rss-ba27d1a77e01",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Florida set to avoid the cost of new federal health insurance rules—but only because it insures fewer people",
-      "authors": "Medical Xpress",
-      "abstract": "More than 5 million U.S. adults could lose Medicaid coverage by 2034 because of new work requirements in the 44 expansion and waiver states. That's according to an estimate from the Congressional Budget Office.",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-florida-federal-health-people.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "because",
-        "florida",
-        "avoid",
-        "cost",
-        "federal",
-        "health",
-        "insurance",
-        "rules"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.933297+00:00"
-    },
-    {
-      "id": "rss-340a36f4d7c5",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Comorbidity profiles linked to increased major depression risk in psoriasis",
-      "authors": "Medical Xpress",
-      "abstract": "Baseline comorbidity profiles are associated with an increased risk for major depressive disorder (MDD) in patients with psoriasis, according to a study published online Dec. 7 in the Journal of Affective Disorders.",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-comorbidity-profiles-linked-major-depression.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "comorbidity",
-        "profiles",
-        "increased",
+        "openai",
+        "reportedly",
+        "revenue",
+        "sees",
         "major",
-        "risk",
-        "psoriasis",
-        "linked",
-        "depression"
+        "slowdown",
+        "missed",
+        "most"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.933426+00:00"
-    },
-    {
-      "id": "rss-138e77fb72cf",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Cheaper diagnostic panel can reveal mosquito-borne viruses",
-      "authors": "Medical Xpress",
-      "abstract": "When widespread fever breaks out in rural parts of sub-Saharan Africa, clinics rarely test for anything but malaria and sometimes typhoid fever.",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-cheaper-diagnostic-panel-reveal-mosquito.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "fever",
-        "cheaper",
-        "diagnostic",
-        "panel",
-        "reveal",
-        "mosquito-borne",
-        "viruses",
-        "when"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.933548+00:00"
-    },
-    {
-      "id": "rss-a8303af7ae35",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Fatigue measurements highlight driving risks for trainee doctors heading home after night shifts",
-      "authors": "Medical Xpress",
-      "abstract": "New research from Australia shows that, in a group of young anesthesiology trainees who wore actigraphy devices to accurately estimate their alertness in real time, up to a third of overnight hospital shifts end with the trainees' alertness severely impaired just as they would drive home. The impairment is similar to that caused by unsafe blood alcohol levels.",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-fatigue-highlight-trainee-doctors-home.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "home",
-        "shifts",
-        "that",
-        "trainees",
-        "alertness",
-        "fatigue",
-        "measurements",
-        "highlight"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.933698+00:00"
-    },
-    {
-      "id": "rss-b05ad0b0a75a",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "The promise—and potential perils—of peptides",
-      "authors": "Medical Xpress",
-      "abstract": "Peptides are the latest buzzword in health and wellness. The U.S. Department of Health and Human Services recently relaxed its enforcement rules, allowing compounding pharmacies to produce and distribute six peptides that have not been approved by the Food and Drug Administration (FDA).",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-potential-perils-peptides.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "peptides",
-        "health",
-        "promise",
-        "potential",
-        "perils",
-        "latest",
-        "buzzword",
-        "wellness"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.933854+00:00"
-    },
-    {
-      "id": "rss-c5917a8300db",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "CDC report captures pertussis incidence from 2010 to 2025",
-      "authors": "Medical Xpress",
-      "abstract": "Following a peak in pertussis cases in 2012, incidence declined during the COVID-19 pandemic, then increased, while disease severity remained unchanged, according to research published in the U.S. Centers for Disease Control and Prevention's Morbidity and Mortality Weekly Report.",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-cdc-captures-pertussis-incidence.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "report",
-        "pertussis",
-        "incidence",
-        "disease",
-        "captures",
-        "following",
-        "peak",
-        "cases"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.933988+00:00"
-    },
-    {
-      "id": "rss-11c4d16b19ee",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Patients' struggle with pain after heart failure represents a considerable additional burden in everyday life",
-      "authors": "Medical Xpress",
-      "abstract": "Erlend Holthe from the Department of Public Health and Nursing at the Norwegian University of Science and Technology (NTNU) has conducted a study to investigate changes in pain levels for patients before and after attending an outpatient program following an acute heart failure event. \"This kind of pain can worsen the condition and should be addressed more effectively during follow-up care,\" says Holthe.",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-patients-struggle-pain-heart-failure.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "pain",
-        "patients",
-        "after",
-        "heart",
-        "failure",
-        "holthe",
-        "struggle",
-        "represents"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.934143+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.793701+00:00"
     },
     {
       "id": "rss-dd012dbcfcf5",
@@ -484,7 +580,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.952871+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.793894+00:00"
     },
     {
       "id": "rss-6e5e2ccbcfa5",
@@ -516,7 +612,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.953024+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.794061+00:00"
     },
     {
       "id": "rss-d02469622eaf",
@@ -548,7 +644,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.953120+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.794215+00:00"
     },
     {
       "id": "rss-eb8f62a5f981",
@@ -580,7 +676,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.953230+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.794397+00:00"
     },
     {
       "id": "rss-d2192d6e358d",
@@ -612,7 +708,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.953316+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.794546+00:00"
     },
     {
       "id": "rss-0dad7f49c16e",
@@ -644,7 +740,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.953397+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.794689+00:00"
     },
     {
       "id": "rss-a69dd3f2d01b",
@@ -676,7 +772,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.953493+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.794858+00:00"
     },
     {
       "id": "rss-7593b7d864b4",
@@ -708,7 +804,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.953578+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.795031+00:00"
     },
     {
       "id": "rss-d13f064aad28",
@@ -740,7 +836,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.953675+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.795201+00:00"
     },
     {
       "id": "rss-d2205f00a135",
@@ -772,7 +868,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.953760+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.795354+00:00"
     },
     {
       "id": "rss-6834da0ec56e",
@@ -804,103 +900,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.953866+00:00"
-    },
-    {
-      "id": "rss-de7f77e8e09a",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "authors": "TechCrunch AI",
-      "abstract": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-      "date": "2026-12-10",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "muse",
-        "adobe",
-        "hubspot",
-        "business",
-        "integrates",
-        "more",
-        "platforms",
-        "already"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.953960+00:00"
-    },
-    {
-      "id": "rss-3a9291828e47",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "authors": "TechCrunch AI",
-      "abstract": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-      "date": "2026-12-10",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "your",
-        "sunflower",
-        "inbox",
-        "email",
-        "designed",
-        "make",
-        "calmer",
-        "place"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.954056+00:00"
-    },
-    {
-      "id": "rss-e03586d02ed6",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "authors": "TechCrunch AI",
-      "abstract": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-      "date": "2026-12-10",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "nscale",
-        "anthropic",
-        "center",
-        "nvidia",
-        "austerity",
-        "hold",
-        "bites",
-        "appears"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.954145+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.795505+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -932,7 +932,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.988432+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.860912+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -964,7 +964,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.988562+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.861124+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -996,7 +996,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.988663+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.861291+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1028,7 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.988764+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.861458+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1060,7 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.988892+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.861620+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1092,7 +1092,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.988999+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.861777+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1124,7 +1124,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.989102+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.861984+00:00"
     },
     {
       "id": "rss-785078406fd5",
@@ -1156,7 +1156,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.989197+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.862151+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1188,7 +1188,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.269915+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.843917+00:00"
     },
     {
       "id": "rss-fda4a4e353f4",
@@ -1220,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.989293+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.862315+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1252,7 +1252,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:26.025361+00:00"
+      "_retrievedAt": "2026-12-12T22:00:55.116088+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1284,7 +1284,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:26.025531+00:00"
+      "_retrievedAt": "2026-12-12T22:00:55.116379+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1316,7 +1316,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:26.025684+00:00"
+      "_retrievedAt": "2026-12-12T22:00:55.116665+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1348,7 +1348,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.097290+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.623686+00:00"
     },
     {
       "id": "rss-0521656ebbeb",
@@ -1380,7 +1380,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.989387+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.862474+00:00"
     },
     {
       "id": "rss-abd6d7e4fb51",
@@ -1412,7 +1412,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.989482+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.862634+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1444,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:26.026084+00:00"
+      "_retrievedAt": "2026-12-12T22:00:55.117254+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1476,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:26.026288+00:00"
+      "_retrievedAt": "2026-12-12T22:00:55.117572+00:00"
     },
     {
       "id": "rss-c420932bef02",
@@ -1508,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.989572+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.862787+00:00"
     },
     {
       "id": "rss-09ead2eea28d",
@@ -1540,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.989673+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.862979+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -1572,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.737063+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.304662+00:00"
     },
     {
       "id": "rss-1d67d5f0e2f7",
@@ -1604,7 +1604,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:25.989788+00:00"
+      "_retrievedAt": "2026-12-12T22:00:54.863150+00:00"
+    },
+    {
+      "id": "openalex-b11d43e8145b",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Consenso Mexicano sobre diagnóstico y tratamiento del cáncer mamario",
+      "authors": "Jesús Cárdenas-Sánchez, Juan E. Bargalló-Rocha, Verónica Bautista‐Piña, María G. Cervantes-Sánchez, Aura Argentina Erazo-Valle-Solís, Christian H. Flores-Balcázar",
+      "abstract": "resultados, conclusiones y opiniones.",
+      "date": "2026-11-25",
+      "year": 2026,
+      "journal": "Gaceta Mexicana de Oncología",
+      "source": "Gaceta Mexicana de Oncología",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.24875/j.gamo.m18000133",
+      "doi": "10.24875/j.gamo.m18000133",
+      "pdfUrl": "https://www.gamo-smeo.com/files/es/4500ax181-pdf-completo.pdf",
+      "keywords": [
+        "Medicine",
+        "Gynecology",
+        "Breast Cancer Treatment Studies",
+        "Breast Lesions and Carcinomas",
+        "Women's cancer prevention and management",
+        "consenso",
+        "mexicano",
+        "sobre"
+      ],
+      "readTime": "1 min",
+      "citedBy": 18,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-12T22:00:51.306991+00:00"
     },
     {
       "id": "openalex-006d5aadaa68",
@@ -1636,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.738654+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.307236+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1668,7 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:26.026639+00:00"
+      "_retrievedAt": "2026-12-12T22:00:55.118139+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1700,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:26.027333+00:00"
+      "_retrievedAt": "2026-12-12T22:00:55.119202+00:00"
     },
     {
       "id": "rss-8f43ebd24f86",
@@ -1732,7 +1764,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:26.027586+00:00"
+      "_retrievedAt": "2026-12-12T22:00:55.119598+00:00"
     },
     {
       "id": "rss-1be0c8be1e90",
@@ -1764,7 +1796,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:26.027715+00:00"
+      "_retrievedAt": "2026-12-12T22:00:55.119809+00:00"
     },
     {
       "id": "rss-14aaaf5d0ed3",
@@ -1796,7 +1828,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:26.027863+00:00"
+      "_retrievedAt": "2026-12-12T22:00:55.120070+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1828,7 +1860,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.098207+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.625062+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1856,11 +1888,11 @@ window.LIVE_FEED_DATA = {
         "Information and Cyber Security"
       ],
       "readTime": "2 min",
-      "citedBy": 606,
+      "citedBy": 608,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.892978+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.353372+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -1888,11 +1920,11 @@ window.LIVE_FEED_DATA = {
         "Single-cell and spatial transcriptomics"
       ],
       "readTime": "1 min",
-      "citedBy": 19,
+      "citedBy": 20,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.270144+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.844272+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -1920,11 +1952,11 @@ window.LIVE_FEED_DATA = {
         "cortical"
       ],
       "readTime": "1 min",
-      "citedBy": 23,
+      "citedBy": 25,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.269157+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.842755+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -1956,7 +1988,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.097799+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.624449+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -1988,7 +2020,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.893645+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.354351+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2020,7 +2052,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.269343+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.843055+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -2052,7 +2084,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.099009+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.626554+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2080,11 +2112,11 @@ window.LIVE_FEED_DATA = {
         "Explainable Artificial Intelligence (XAI)"
       ],
       "readTime": "1 min",
-      "citedBy": 325,
+      "citedBy": 327,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.894480+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.355624+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2116,7 +2148,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.268220+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.841375+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2148,39 +2180,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.737702+00:00"
-    },
-    {
-      "id": "openalex-a364e3e2386e",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "CADS: a comprehensive anatomical dataset and segmentation for whole-body anatomy in computed tomography",
-      "authors": "Murong Xu, Fernando A. Navarro, Maksym Fritsak, İbrahim Ethem Hamamcı, Suprosanna Shit, Bastian Wittmann",
-      "abstract": "Volumetric computed tomography (CT) segmentation supports quantitative image analysis, but most AI-based methods remain organ-specific, with fragmented models, inconsistent label definitions, and heterogeneous training and evaluation protocols. Here we present CADS, a unified data-model framework for scalable and generalizable whole-body CT segmentation. We construct a SNOMED-CT-referenced anatomical label space harmonizing heterogeneous cohorts from over 100 imaging centers, yielding complete annotations of 167 structures across 22,022 CT volumes and markedly expanding anatomical coverage and scale beyond existing resources. To complete labels on sparsely annotated CTs, we combine self-training with shape-informed quality control based on neural implicit functions, curating high-quality pseudo-labels. Trained on this resource, CADS shows robust whole-body segmentation across distribu...",
-      "date": "2026-10-28",
-      "year": 2026,
-      "journal": "Nature Communications",
-      "source": "Nature Communications",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1038/s41467-026-78732-1",
-      "doi": "10.1038/s41467-026-78732-1",
-      "pdfUrl": "https://www.nature.com/articles/s41467-026-78732-1.pdf",
-      "keywords": [
-        "Segmentation",
-        "Computer science",
-        "Artificial intelligence",
-        "Computed tomography",
-        "Software",
-        "Medical Image Segmentation Techniques",
-        "Medical Imaging and Analysis",
-        "Anatomy and Medical Technology"
-      ],
-      "readTime": "1 min",
-      "citedBy": 18,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.738859+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.305631+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2212,7 +2212,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.098011+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.624757+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2244,7 +2244,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.737243+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.304943+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2276,7 +2276,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.098428+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.625391+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2308,7 +2308,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.096274+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.622222+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2336,11 +2336,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 1190,
+      "citedBy": 1194,
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.892060+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.352118+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2372,7 +2372,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.738494+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.306836+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2404,7 +2404,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.096998+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.623285+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2432,11 +2432,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 813,
+      "citedBy": 814,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.892331+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.352463+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2464,11 +2464,11 @@ window.LIVE_FEED_DATA = {
         "Software Engineering Research"
       ],
       "readTime": "1 min",
-      "citedBy": 554,
+      "citedBy": 555,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.893221+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.353703+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2496,11 +2496,11 @@ window.LIVE_FEED_DATA = {
         "Topic Modeling"
       ],
       "readTime": "1 min",
-      "citedBy": 392,
+      "citedBy": 393,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.894074+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.355006+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2528,11 +2528,11 @@ window.LIVE_FEED_DATA = {
         "Ethics and Social Impacts of AI"
       ],
       "readTime": "1 min",
-      "citedBy": 346,
+      "citedBy": 348,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.894290+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.355339+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2560,11 +2560,11 @@ window.LIVE_FEED_DATA = {
         "Neural Networks and Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 302,
+      "citedBy": 304,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.894665+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.355941+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2592,11 +2592,11 @@ window.LIVE_FEED_DATA = {
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 290,
+      "citedBy": 292,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.894886+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.356266+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2624,11 +2624,11 @@ window.LIVE_FEED_DATA = {
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 270,
+      "citedBy": 272,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.895297+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.356914+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2660,7 +2660,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.268455+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.841734+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2688,11 +2688,11 @@ window.LIVE_FEED_DATA = {
         "AI and Big Data Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 61,
+      "citedBy": 62,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.095636+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.621301+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2720,43 +2720,43 @@ window.LIVE_FEED_DATA = {
         "Traffic Prediction and Management Techniques"
       ],
       "readTime": "1 min",
-      "citedBy": 30,
+      "citedBy": 31,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.096093+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.621941+00:00"
     },
     {
-      "id": "openalex-fd45ad4000a4",
+      "id": "openalex-be9ca80f43dd",
       "discipline": "geo",
       "type": "paper",
-      "title": "Bioacoustic Geolocation: Species Sounds as Geographic Signals",
-      "authors": "Mustafa Chasmai, W.-Y. Liu, Subhransu Maji, Grant Van Horn",
-      "abstract": "Can we determine someone's geographic location solely from the sounds they hear? Are acoustic signals enough to localize within a country, state, or even city? In this work, we tackle the challenge of global-scale audio geolocation, with a particular focus on wildlife and natural sounds. We posit that bioacoustic signals contain informative geolocation cues because of well-defined geographic ranges of species. To test this hypothesis, we benchmark image geolocation and soundscape mapping methods, design oracles and species-centric baselines, and propose a hybrid approach that combines species range prediction with retrieval-based geolocation. We further ask whether geolocation improves with species-diverse recordings and spatiotemporal aggregation across neighboring samples. Finally, we extend our study to multimodal geolocation with case studies from movies that combine both audio an...",
+      "title": "Unlocking Zero-Shot Geospatial Reasoning via Indirect Rewards",
+      "authors": "Chenhui Xu, Fuxun Yu, Michael J. Bianco, Jacob A. Kovarskiy, Raphael Tang, Qi Zhang",
+      "abstract": "Training robust reasoning vision-language models (VLMs) in rare domains (such as geospatial) is fundamentally constrained by supervision scarcity. While raw geospatial imagery is abundant, the amount of task-direct supervision falls far behind that of common domains. In this work, we validate an important conclusion: indirect verifiable rewards, derived from seemingly unrelated metadata, are sufficient to induce sophisticated and generalizable geospatial reasoning across a wide range of downstream tasks (25+). We present Geo-R1 as one empirical instantiation of this paradigm. Rather than relying on limited task-specific annotations (i.e., direct rewards), Geo-R1 utilizes scalable, verifiable indirect proxy rewards based on cross-view alignment with metadata (geolocation information) to drive reinforcement learning at scale. Such indirect rewards successfully motivate the model to disc...",
       "date": "2026-09-29",
       "year": 2026,
       "journal": "International Conference on Machine Learning",
       "source": "International Conference on Machine Learning",
       "sourceApi": "OpenAlex",
-      "url": "https://proceedings.mlr.press/v306/chasmai26b.html",
-      "doi": "10.48550/arxiv.2505.18726",
-      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chasmai26b/chasmai26b.pdf",
+      "url": "https://proceedings.mlr.press/v306/xu26ca.html",
+      "doi": "10.48550/arxiv.2510.00072",
+      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xu26ca/xu26ca.pdf",
       "keywords": [
-        "Geolocation",
+        "Geospatial analysis",
         "Computer science",
-        "Spectrogram",
-        "Benchmark (surveying)",
         "Artificial intelligence",
-        "Music and Audio Processing",
-        "Animal Vocal Communication and Behavior",
-        "Speech Recognition and Synthesis"
+        "Reinforcement learning",
+        "Domain (mathematical analysis)",
+        "Multimodal Machine Learning Applications",
+        "Domain Adaptation and Few-Shot Learning",
+        "Advanced Neural Network Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 9,
-      "qualityScore": 76.0,
+      "citedBy": 10,
+      "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.099190+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.625690+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2788,7 +2788,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.267148+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.839750+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2820,7 +2820,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.734066+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.303628+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -2852,7 +2852,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.268714+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.842139+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -2884,7 +2884,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.736851+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.304365+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -2916,7 +2916,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.096504+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.622556+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -2948,7 +2948,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.267390+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.840120+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -2980,7 +2980,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.095884+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.621626+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3012,7 +3012,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.098718+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.626151+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3044,7 +3044,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.738311+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.306552+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3076,7 +3076,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.267999+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.841033+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3104,11 +3104,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 403,
+      "citedBy": 405,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.893892+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.354695+00:00"
     },
     {
       "id": "openalex-ee7054085a86",
@@ -3140,7 +3140,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.895089+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.356581+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3168,11 +3168,11 @@ window.LIVE_FEED_DATA = {
         "Probability and Statistical Research"
       ],
       "readTime": "1 min",
-      "citedBy": 266,
+      "citedBy": 269,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.895457+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.357157+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3200,11 +3200,11 @@ window.LIVE_FEED_DATA = {
         "Computational Drug Discovery Methods"
       ],
       "readTime": "1 min",
-      "citedBy": 227,
+      "citedBy": 229,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.266908+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.839410+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3236,7 +3236,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.737490+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.305318+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3268,7 +3268,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.738134+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.306280+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3300,7 +3300,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.096692+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.622839+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3332,7 +3332,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:23.097527+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.624062+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3364,7 +3364,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.736655+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.304090+00:00"
     },
     {
       "id": "openalex-4e0ac9f277d3",
@@ -3392,11 +3392,11 @@ window.LIVE_FEED_DATA = {
         "Bayesian Modeling and Causal Inference"
       ],
       "readTime": "2 min",
-      "citedBy": 761,
+      "citedBy": 763,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.892649+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.352928+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3424,11 +3424,11 @@ window.LIVE_FEED_DATA = {
         "T-cell and B-cell Immunology"
       ],
       "readTime": "1 min",
-      "citedBy": 73,
+      "citedBy": 75,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.267570+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.840392+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3456,11 +3456,11 @@ window.LIVE_FEED_DATA = {
         "Cardiac Ischemia and Reperfusion"
       ],
       "readTime": "21 min",
-      "citedBy": 83,
+      "citedBy": 85,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.733607+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.299544+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3488,11 +3488,11 @@ window.LIVE_FEED_DATA = {
         "Cardiovascular and exercise physiology"
       ],
       "readTime": "19 min",
-      "citedBy": 74,
+      "citedBy": 76,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.736371+00:00"
+      "_retrievedAt": "2026-12-12T22:00:51.302993+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3520,11 +3520,11 @@ window.LIVE_FEED_DATA = {
         "Robot Manipulation and Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 491,
+      "citedBy": 492,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:21.893451+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.354054+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3556,7 +3556,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.269535+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.843346+00:00"
     },
     {
       "id": "openalex-26237de6c6dd",
@@ -3584,11 +3584,11 @@ window.LIVE_FEED_DATA = {
         "Single-cell and spatial transcriptomics"
       ],
       "readTime": "1 min",
-      "citedBy": 51,
+      "citedBy": 52,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.267788+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.840701+00:00"
     },
     {
       "id": "openalex-506180faa30c",
@@ -3620,7 +3620,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.268953+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.842473+00:00"
     },
     {
       "id": "openalex-5d6d48b88b97",
@@ -3652,7 +3652,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T05:48:22.269716+00:00"
+      "_retrievedAt": "2026-12-12T22:00:50.843621+00:00"
     }
   ]
 };
