@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T22:00:55.253246+00:00",
+  "generatedAt": "2026-12-13T13:18:59.800930+00:00",
   "total": 114,
   "sources": [
     "RSS",
@@ -7,13 +7,45 @@
   ],
   "papers": [
     {
+      "id": "rss-cd34f22d534b",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Doctors now urge early measles shots for more babies",
+      "authors": "Medical Xpress",
+      "abstract": "With measles spreading widely, more babies and young children could get their shots earlier under new guidance from the American Academy of Pediatrics (AAP). Normally, kids get their first measles-mumps-rubella (MMR) shot when they are 12 to 15 months old, followed by a second between ages 4 and 6.",
+      "date": "2026-12-13",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-doctors-urge-early-measles-shots.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "measles",
+        "shots",
+        "more",
+        "babies",
+        "their",
+        "doctors",
+        "urge",
+        "early"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-13T13:18:59.074033+00:00"
+    },
+    {
       "id": "rss-98be93a1cf78",
       "discipline": "clinical",
       "type": "news",
       "title": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial",
       "authors": "Medical Xpress",
       "abstract": "A short course of immunotherapy eliminated detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial led by researchers at Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine. All 10 patients who reached the one-year follow-up milestone remained negative for minimal residual disease (MRD), offering early evidence that the targeted treatment could produce lasting responses while reducing the need for prolonged therapy.",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -36,7 +68,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.715142+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.074276+00:00"
     },
     {
       "id": "rss-f4ed24d707aa",
@@ -45,7 +77,7 @@
       "title": "Agent Orange exposure linked to 30% higher odds of blood cancer in Vietnam veterans",
       "authors": "Medical Xpress",
       "abstract": "Vietnam War veterans who reported exposure to Agent Orange had approximately 30% higher odds of developing myelodysplastic syndromes (MDSs), according to new research from Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine and collaborating institutions.",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -68,7 +100,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.715410+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.074450+00:00"
     },
     {
       "id": "rss-fb4b55e9ccca",
@@ -77,7 +109,7 @@
       "title": "Study finds genetic deletion linked to gallstone disease",
       "authors": "Medical Xpress",
       "abstract": "Researchers from UCLA Health have uncovered new genetic clues that may explain how gallstone disease develops. In a new study published in the Journal of Clinical Investigation, they have identified a DNA deletion in the SULT2A1 gene, which encodes an enzyme involved in bile acid detoxification and steroid hormone metabolism. This deletion is more common among people with European and South Asian ancestry but is nearly absent in East Asian populations, providing important genetic clues about who may be predisposed to the disease.",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -100,7 +132,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.715701+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.074650+00:00"
     },
     {
       "id": "rss-b7f5c91e9e79",
@@ -109,7 +141,7 @@
       "title": "Chemotherapy-free regimen outperforms standard first-line chemotherapy for mantle cell lymphoma",
       "authors": "Medical Xpress",
       "abstract": "Patients with mantle cell lymphoma (MCL) who received a chemotherapy-free combination of zanubrutinib and rituximab were significantly more likely to be alive without disease progression than those who received standard bendamustine-based chemotherapy, meeting the primary endpoint of a phase 3 trial. The results are scheduled to be presented on Dec. 13, 2026, at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition and published simultaneously in the New England Journal of Medicine.",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -132,7 +164,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.716084+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.074843+00:00"
     },
     {
       "id": "rss-73defd298371",
@@ -141,7 +173,7 @@
       "title": "Epcoritamab plus lenalidomide outperforms standard chemoimmunotherapy in phase 3 trial for hard-to-treat lymphoma",
       "authors": "Medical Xpress",
       "abstract": "An experimental chemotherapy-free regimen combining epcoritamab with lenalidomide (E-Len) outperformed a standard chemoimmunotherapy by reducing the risk of disease progression or death for patients with relapsed or refractory (R/R) diffuse large B-cell lymphoma (DLBCL) who were ineligible for a stem cell transplant or chimeric antigen receptor T-cell (CAR-T) therapy, according to results of a study scheduled for presentation at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition on Dec. 14 in New Orleans.",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -164,7 +196,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.716634+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.075038+00:00"
     },
     {
       "id": "rss-2a3b6e5ab6fd",
@@ -173,7 +205,7 @@
       "title": "Still coughing and sniffling after a cold? Here's what's going on",
       "authors": "Medical Xpress",
       "abstract": "Even after the worst of your cold is over, a cough, runny nose or congestion can sometimes linger for weeks. These symptoms can be frustrating—especially when it seems like they'll never go away.",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -196,7 +228,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.717132+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.075227+00:00"
     },
     {
       "id": "rss-164724af374f",
@@ -205,7 +237,7 @@
       "title": "How making stem cells from scratch can help patients heal from muscle injury and disease",
       "authors": "Medical Xpress",
       "abstract": "When you pull a muscle while exercising, your body launches a remarkable repair operation. Hidden alongside the injured muscle fibers, specialized stem cells wake up, multiply and help rebuild the damaged tissue.",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -228,7 +260,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.717570+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.075380+00:00"
     },
     {
       "id": "rss-6f3618c5aa45",
@@ -237,7 +269,7 @@
       "title": "Drug combination offers longer disease control for patients with hard-to-treat lymphoma",
       "authors": "Medical Xpress",
       "abstract": "A combination of loncastuximab tesirine-lpyl and rituximab (Lonca-R) outperformed a standard chemoimmunotherapy regimen for patients with diffuse large B-cell lymphoma (DLBCL) who did not respond to their initial therapy or relapsed after it, according to results from the phase 3 LOTIS-5 trial to be presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -260,7 +292,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.718072+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.075550+00:00"
     },
     {
       "id": "rss-40e818954007",
@@ -269,7 +301,7 @@
       "title": "Tiny vesicles may help Alzheimer's-linked tau clumps form, not just carry them",
       "authors": "Medical Xpress",
       "abstract": "Alzheimer's disease (AD) is a neurodegenerative condition that causes progressive memory loss and a decline in mental functions. This condition has been linked with the gradual and abnormal accumulation of tau aggregates. Tau is a protein that typically helps to stabilize microtubules, hollow tubes that help to maintain the shape of cells. In AD, however, this protein can aggregate, forming unusual clumps and tangles that contribute to nerve cell damage.",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -292,7 +324,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.718579+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.075737+00:00"
     },
     {
       "id": "rss-b89683724bd8",
@@ -301,7 +333,7 @@
       "title": "Head-to-head leukemia trial highlights trade-offs between pills alone and pills plus infusions",
       "authors": "Medical Xpress",
       "abstract": "Acalabrutinib plus venetoclax (AV) and venetoclax plus obinutuzumab (VO), two drug regimens approved as first-line treatments for chronic lymphocytic leukemia (CLL) or small lymphocytic lymphoma (SLL), showed similar two-year response rates and favorable safety profiles, according to early findings from a preplanned interim analysis of MAJIC, a phase 3 trial. The findings are scheduled for presentation at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition on Dec. 13, 2026, in New Orleans. Results for the trial's primary endpoint, progression-free survival, will be reported at a later date.",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -324,7 +356,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.719163+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.075944+00:00"
     },
     {
       "id": "rss-07c70bf49213",
@@ -333,7 +365,7 @@
       "title": "CDC measles death tally now matches what's been reported by states",
       "authors": "Medical Xpress",
       "abstract": "The Centers for Disease Control and Prevention on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll. The CDC posted that the current measles epidemic involves more than 7,800 confirmed cases, including 17 deaths. Earlier Friday, the agency was reporting 13 deaths.",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -356,7 +388,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.719636+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.076118+00:00"
     },
     {
       "id": "rss-b5d7a0ef0ee8",
@@ -365,7 +397,7 @@
       "title": "Florida's dengue outbreak is waning, but experts worry the disease could be taking root",
       "authors": "Medical Xpress",
       "abstract": "Florida's record-setting dengue outbreak seems to be winding down, but disease investigators see worrying signs that the virus may be turning from an occasional imported threat into a recurring local one.",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -388,7 +420,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.720089+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.076289+00:00"
     },
     {
       "id": "rss-7451b78878b8",
@@ -397,7 +429,7 @@
       "title": "Peru dengue deaths surge amid El Niño–fueled heat and rain",
       "authors": "Medical Xpress",
       "abstract": "Dengue has killed 193 people in Peru so far this year, more than triple last year's death toll, health officials said Friday, linking the increase to unusually high temperatures and rains brought on by the El Niño weather phenomenon.",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -420,39 +452,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.720540+00:00"
-    },
-    {
-      "id": "rss-6b8425d39b51",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "The next Alzheimer's breakthroughs depend on early diagnosis, broader access to clinical trials",
-      "authors": "Medical Xpress",
-      "abstract": "Not long after having a ministroke, Sean Terwilliger first noticed that he was having some memory problems. It would take over four years and visits with several doctors before he was finally given a cognitive screening, which he narrowly failed.",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-alzheimer-breakthroughs-early-diagnosis-broader.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "having",
-        "next",
-        "alzheimer",
-        "breakthroughs",
-        "depend",
-        "early",
-        "diagnosis",
-        "broader"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.720998+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.076459+00:00"
     },
     {
       "id": "rss-62f61ad3e0e5",
@@ -484,7 +484,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.793319+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.177064+00:00"
     },
     {
       "id": "rss-a88e1acfd160",
@@ -516,7 +516,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.793553+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.177251+00:00"
     },
     {
       "id": "rss-4735a0b53049",
@@ -548,7 +548,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.793701+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.177350+00:00"
     },
     {
       "id": "rss-dd012dbcfcf5",
@@ -580,7 +580,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.793894+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.177471+00:00"
     },
     {
       "id": "rss-6e5e2ccbcfa5",
@@ -612,7 +612,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.794061+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.177580+00:00"
     },
     {
       "id": "rss-d02469622eaf",
@@ -644,7 +644,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.794215+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.177682+00:00"
     },
     {
       "id": "rss-eb8f62a5f981",
@@ -676,7 +676,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.794397+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.177809+00:00"
     },
     {
       "id": "rss-d2192d6e358d",
@@ -708,7 +708,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.794546+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.177911+00:00"
     },
     {
       "id": "rss-0dad7f49c16e",
@@ -740,7 +740,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.794689+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.178007+00:00"
     },
     {
       "id": "rss-a69dd3f2d01b",
@@ -772,7 +772,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.794858+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.178121+00:00"
     },
     {
       "id": "rss-7593b7d864b4",
@@ -804,7 +804,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.795031+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.178237+00:00"
     },
     {
       "id": "rss-d13f064aad28",
@@ -836,7 +836,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.795201+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.178355+00:00"
     },
     {
       "id": "rss-d2205f00a135",
@@ -868,7 +868,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.795354+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.178457+00:00"
     },
     {
       "id": "rss-6834da0ec56e",
@@ -900,7 +900,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.795505+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.178557+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -932,7 +932,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.860912+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.321706+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -964,7 +964,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.861124+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.321873+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -996,7 +996,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.861291+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.322000+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1028,7 +1028,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.861458+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.322132+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1060,7 +1060,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.861620+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.322275+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1092,7 +1092,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.861777+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.322383+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1124,7 +1124,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.861984+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.322495+00:00"
     },
     {
       "id": "rss-785078406fd5",
@@ -1156,7 +1156,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.862151+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.322600+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1188,7 +1188,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.843917+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.332529+00:00"
     },
     {
       "id": "rss-fda4a4e353f4",
@@ -1220,7 +1220,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.862315+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.322710+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1252,7 +1252,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:55.116088+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.551425+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1284,7 +1284,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:55.116379+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.551617+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1316,7 +1316,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:55.116665+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.551792+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1348,7 +1348,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.623686+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.965030+00:00"
     },
     {
       "id": "rss-0521656ebbeb",
@@ -1380,7 +1380,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.862474+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.322817+00:00"
     },
     {
       "id": "rss-abd6d7e4fb51",
@@ -1412,7 +1412,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.862634+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.322923+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1444,7 +1444,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:55.117254+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.552234+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1476,7 +1476,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:55.117572+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.552474+00:00"
     },
     {
       "id": "rss-c420932bef02",
@@ -1508,7 +1508,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.862787+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.323024+00:00"
     },
     {
       "id": "rss-09ead2eea28d",
@@ -1540,7 +1540,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.862979+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.323137+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -1572,7 +1572,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.304662+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.153675+00:00"
     },
     {
       "id": "rss-1d67d5f0e2f7",
@@ -1604,7 +1604,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:54.863150+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.323296+00:00"
     },
     {
       "id": "openalex-b11d43e8145b",
@@ -1636,7 +1636,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.306991+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.155415+00:00"
     },
     {
       "id": "openalex-006d5aadaa68",
@@ -1668,7 +1668,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.307236+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.155601+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1700,7 +1700,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:55.118139+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.552887+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1732,7 +1732,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:55.119202+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.553706+00:00"
     },
     {
       "id": "rss-8f43ebd24f86",
@@ -1764,7 +1764,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:55.119598+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.554005+00:00"
     },
     {
       "id": "rss-1be0c8be1e90",
@@ -1796,7 +1796,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:55.119809+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.554166+00:00"
     },
     {
       "id": "rss-14aaaf5d0ed3",
@@ -1828,7 +1828,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:55.120070+00:00"
+      "_retrievedAt": "2026-12-13T13:18:59.554324+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1860,7 +1860,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.625062+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.966069+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1888,11 +1888,11 @@
         "Information and Cyber Security"
       ],
       "readTime": "2 min",
-      "citedBy": 608,
+      "citedBy": 609,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.353372+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.732772+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -1924,7 +1924,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.844272+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.332782+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -1956,7 +1956,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.842755+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.331690+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -1984,11 +1984,11 @@
         "Hydraulic flow and structures"
       ],
       "readTime": "1 min",
-      "citedBy": 13,
+      "citedBy": 14,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.624449+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.965337+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2020,7 +2020,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.354351+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.733512+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2052,7 +2052,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.843055+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.331898+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -2084,7 +2084,7 @@
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.626554+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.967220+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2116,7 +2116,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.355624+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.734447+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2148,7 +2148,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.841375+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.330635+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2180,7 +2180,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.305631+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.154394+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2212,7 +2212,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.624757+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.965849+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2244,7 +2244,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.304943+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.153869+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2276,7 +2276,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.625391+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.966333+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2308,7 +2308,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.622222+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.963879+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2336,11 +2336,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 1194,
+      "citedBy": 1199,
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.352118+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.731767+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2372,7 +2372,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.306836+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.155317+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2404,7 +2404,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.623285+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.964715+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2436,7 +2436,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.352463+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.732050+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2468,7 +2468,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.353703+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.733025+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2500,7 +2500,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.355006+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.733977+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2532,7 +2532,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.355339+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.734230+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2564,7 +2564,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.355941+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.734662+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2596,7 +2596,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.356266+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.734899+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2628,7 +2628,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.356914+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.735391+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2660,7 +2660,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.841734+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.330902+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2692,7 +2692,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.621301+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.963176+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2720,11 +2720,11 @@
         "Traffic Prediction and Management Techniques"
       ],
       "readTime": "1 min",
-      "citedBy": 31,
+      "citedBy": 32,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.621941+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.963427+00:00"
     },
     {
       "id": "openalex-be9ca80f43dd",
@@ -2756,7 +2756,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.625690+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.966564+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2788,7 +2788,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.839750+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.329030+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2820,7 +2820,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.303628+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.152904+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -2852,7 +2852,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.842139+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.331214+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -2884,7 +2884,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.304365+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.153456+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -2916,7 +2916,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.622556+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.964131+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -2944,11 +2944,11 @@
         "Academic Writing and Publishing"
       ],
       "readTime": "1 min",
-      "citedBy": 114,
+      "citedBy": 115,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.840120+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.329663+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -2980,7 +2980,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.621626+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.963672+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3012,7 +3012,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.626151+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.966894+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3044,7 +3044,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.306552+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.155081+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3072,11 +3072,11 @@
         "Genomics and Chromatin Dynamics"
       ],
       "readTime": "1 min",
-      "citedBy": 44,
+      "citedBy": 45,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.841033+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.330382+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3104,11 +3104,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 405,
+      "citedBy": 406,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.354695+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.733777+00:00"
     },
     {
       "id": "openalex-ee7054085a86",
@@ -3140,7 +3140,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.356581+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.735127+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3172,7 +3172,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.357157+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.735573+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3204,7 +3204,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.839410+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.328727+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3236,7 +3236,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.305318+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.154154+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3268,7 +3268,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.306280+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.154875+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3300,7 +3300,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.622839+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.964380+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3332,7 +3332,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.624062+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.965607+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3364,7 +3364,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.304090+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.153241+00:00"
     },
     {
       "id": "openalex-4e0ac9f277d3",
@@ -3392,11 +3392,11 @@
         "Bayesian Modeling and Causal Inference"
       ],
       "readTime": "2 min",
-      "citedBy": 763,
+      "citedBy": 765,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.352928+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.732426+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3424,11 +3424,11 @@
         "T-cell and B-cell Immunology"
       ],
       "readTime": "1 min",
-      "citedBy": 75,
+      "citedBy": 78,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.840392+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.329885+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3456,11 +3456,11 @@
         "Cardiac Ischemia and Reperfusion"
       ],
       "readTime": "21 min",
-      "citedBy": 85,
+      "citedBy": 86,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.299544+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.149646+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3492,7 +3492,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:51.302993+00:00"
+      "_retrievedAt": "2026-12-13T13:18:54.152391+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3520,11 +3520,11 @@
         "Robot Manipulation and Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 492,
+      "citedBy": 494,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.354054+00:00"
+      "_retrievedAt": "2026-12-13T13:18:52.733289+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3556,7 +3556,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.843346+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.332322+00:00"
     },
     {
       "id": "openalex-26237de6c6dd",
@@ -3584,11 +3584,11 @@
         "Single-cell and spatial transcriptomics"
       ],
       "readTime": "1 min",
-      "citedBy": 52,
+      "citedBy": 53,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.840701+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.330117+00:00"
     },
     {
       "id": "openalex-506180faa30c",
@@ -3620,7 +3620,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.842473+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.331474+00:00"
     },
     {
       "id": "openalex-5d6d48b88b97",
@@ -3648,11 +3648,11 @@
         "Olfactory and Sensory Function Studies"
       ],
       "readTime": "1 min",
-      "citedBy": 22,
+      "citedBy": 23,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-12T22:00:50.843621+00:00"
+      "_retrievedAt": "2026-12-13T13:18:53.332098+00:00"
     }
   ]
 }
