@@ -1,458 +1,714 @@
 {
-  "generatedAt": "2026-12-14T07:47:39.046575+00:00",
-  "total": 100,
+  "generatedAt": "2026-12-15T10:00:44.016462+00:00",
+  "total": 114,
   "sources": [
     "RSS",
     "OpenAlex"
   ],
   "papers": [
     {
-      "id": "rss-e69747904fd7",
+      "id": "rss-cf193cbbc26c",
       "discipline": "clinical",
       "type": "news",
-      "title": "New study identifies distinct factors underlying suicide among construction and extraction workers",
+      "title": "New data continue to show excessive smartphone use among teens and a link to poorer sleep",
       "authors": "Medical Xpress",
-      "abstract": "Construction and extraction are consistently identified as occupations with the highest suicide rates. A new study has now found that factors underlying death by suicide among construction and extraction workers (CEWs) differ from those in other professions. The findings from the study in the American Journal of Preventive Medicine highlight the importance of tailoring suicide prevention strategies to the specific patterns of risk observed in the CEW workforce.",
-      "date": "2026-12-14",
+      "abstract": "Two studies published this fall by a national team of digital media and sleep experts illustrate with objective data that U.S. teenagers are on their smartphones for extended periods, including during sleeping hours.",
+      "date": "2026-12-15",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-distinct-factors-underlying-suicide-workers.html",
+      "url": "https://medicalxpress.com/news/2026-12-excessive-smartphone-teens-link-poorer.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "suicide",
-        "construction",
-        "extraction",
-        "factors",
-        "underlying",
+        "sleep",
+        "continue",
+        "show",
+        "excessive",
+        "smartphone",
         "among",
-        "workers",
-        "identifies"
+        "teens",
+        "link"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.382593+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.500762+00:00"
     },
     {
-      "id": "rss-e2013231f408",
+      "id": "rss-96c8697bbd54",
       "discipline": "clinical",
       "type": "news",
-      "title": "Increased risk of atrial fibrillation with cumulative use of some common drugs",
+      "title": "Rabies outbreak in French Guiana highlights barriers to care in remote mining camps",
       "authors": "Medical Xpress",
-      "abstract": "The risk of atrial fibrillation—an irregular heartbeat—is associated with high cumulative use of anticholinergic medications for common conditions, such as allergies, motion sickness, overactive bladder, chronic obstructive pulmonary disease, Parkinson's disease and more, according to a large study from Taiwan published in CMAJ (Canadian Medical Association Journal).",
-      "date": "2026-12-14",
+      "abstract": "Professor Maylis Douine is a public health researcher at the Centre Hospitalier Universitaire de Guyane in French Guiana's capital, Cayenne. Her work focuses on interventional research on malaria and other infectious diseases among vulnerable populations in the Amazon.",
+      "date": "2026-12-15",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-atrial-fibrillation-cumulative-common-drugs.html",
+      "url": "https://medicalxpress.com/news/2026-12-rabies-outbreak-french-guiana-highlights.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "risk",
-        "atrial",
-        "fibrillation",
-        "cumulative",
-        "common",
-        "disease",
-        "increased",
-        "some"
+        "french",
+        "guiana",
+        "rabies",
+        "outbreak",
+        "highlights",
+        "barriers",
+        "care",
+        "remote"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.382809+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.500958+00:00"
     },
     {
-      "id": "rss-c74224c506aa",
+      "id": "rss-ba92259fcce6",
       "discipline": "clinical",
       "type": "news",
-      "title": "Mom's gut health and biology during pregnancy help predict child's eczema risk",
+      "title": "Measles cases in Kosovo hit record high as officials blame misinformation for vaccine hesitancy",
       "authors": "Medical Xpress",
-      "abstract": "Researchers from the National University of Singapore (NUS) have uncovered a maternal-prenatal biological profile that disrupts early-life gut microbial establishment in infants, increasing the risk of eczema development. These findings are published in the journal Genome Medicine.",
-      "date": "2026-12-14",
+      "abstract": "Measles cases in Kosovo surpassed 500 on Monday, a record high, as health officials blame misinformation and low vaccination rates for an epidemic in the small Balkan nation.",
+      "date": "2026-12-15",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-mom-gut-health-biology-pregnancy.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "eczema",
-        "risk",
-        "health",
-        "biology",
-        "during",
-        "pregnancy",
-        "help",
-        "predict"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.382971+00:00"
-    },
-    {
-      "id": "rss-2687c7d9dfe5",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Healthy diet, even with certain ultra-processed foods, linked to lower risk of heart disease",
-      "authors": "Medical Xpress",
-      "abstract": "People who eat a healthy plant-based diet have a lower risk of heart disease, type 2 diabetes and death, regardless of whether the diet contains higher amounts of ultra-processed foods (UPFs), such as whole grains, cold breakfast cereals and other \"high-quality\" UPFs, according to a new study published in the European Heart Journal.",
-      "date": "2026-12-14",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-healthy-diet-ultra-foods-linked.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "diet",
-        "heart",
-        "healthy",
-        "ultra-processed",
-        "foods",
-        "lower",
-        "risk",
-        "disease"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.383145+00:00"
-    },
-    {
-      "id": "rss-272ebc04a29f",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Superagers: The remarkable brains of people who stay mentally sharp into old age",
-      "authors": "Medical Xpress",
-      "abstract": "When Hendrikje van Andel-Schipper was born in the Netherlands in 1890, Queen Victoria was still on the British throne. By the time she died in 2005 at age 115, she had lived through two world wars and witnessed extraordinary changes in medicine and technology.",
-      "date": "2026-12-14",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-superagers-remarkable-brains-people-stay.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "superagers",
-        "remarkable",
-        "brains",
-        "people",
-        "stay",
-        "mentally",
-        "sharp",
-        "when"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.383298+00:00"
-    },
-    {
-      "id": "rss-be8f95a16c51",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Disrupt, then rewire: How electroconvulsive therapy may support the brain's reorganization",
-      "authors": "Medical Xpress",
-      "abstract": "Electroconvulsive therapy (ECT) is among the most effective treatments for severe depression that does not respond to antidepressant medications or other treatment options. During ECT, the brains of patients under anesthesia are electrically stimulated to induce a brief seizure.",
-      "date": "2026-12-14",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-disrupt-rewire-electroconvulsive-therapy-brain.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "electroconvulsive",
-        "therapy",
-        "disrupt",
-        "then",
-        "rewire",
-        "support",
-        "brain",
-        "reorganization"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.383465+00:00"
-    },
-    {
-      "id": "rss-cd34f22d534b",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Doctors now urge early measles shots for more babies",
-      "authors": "Medical Xpress",
-      "abstract": "With measles spreading widely, more babies and young children could get their shots earlier under new guidance from the American Academy of Pediatrics (AAP). Normally, kids get their first measles-mumps-rubella (MMR) shot when they are 12 to 15 months old, followed by a second between ages 4 and 6.",
-      "date": "2026-12-14",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-doctors-urge-early-measles-shots.html",
+      "url": "https://medicalxpress.com/news/2026-12-measles-cases-kosovo-high-blame.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
         "measles",
-        "shots",
-        "more",
-        "babies",
-        "their",
-        "doctors",
-        "urge",
-        "early"
+        "cases",
+        "kosovo",
+        "record",
+        "high",
+        "officials",
+        "blame",
+        "misinformation"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.383623+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.501112+00:00"
     },
     {
-      "id": "rss-98be93a1cf78",
+      "id": "rss-c296a4cd1a13",
       "discipline": "clinical",
       "type": "news",
-      "title": "Short-course immunotherapy eliminates detectable multiple myeloma in 92% of patients in clinical trial",
+      "title": "Child care settings offer potential new pathway for earlier autism detection and support",
       "authors": "Medical Xpress",
-      "abstract": "A short course of immunotherapy eliminated detectable residual cancer in 92% of patients with multiple myeloma in a phase 2 clinical trial led by researchers at Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine. All 10 patients who reached the one-year follow-up milestone remained negative for minimal residual disease (MRD), offering early evidence that the targeted treatment could produce lasting responses while reducing the need for prolonged therapy.",
-      "date": "2026-12-14",
+      "abstract": "Early detection, followed by intervention, can improve developmental outcomes for autistic children. Outside primary care, child care centers may offer an opportunity to identify developmental concerns in children because teachers and child care staff regularly observe children's activities and interactions.",
+      "date": "2026-12-15",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-short-immunotherapy-multiple-myeloma-patients.html",
+      "url": "https://medicalxpress.com/news/2026-12-child-potential-pathway-earlier-autism.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "patients",
-        "immunotherapy",
-        "detectable",
-        "multiple",
-        "myeloma",
-        "clinical",
-        "trial",
-        "residual"
+        "care",
+        "child",
+        "children",
+        "offer",
+        "detection",
+        "developmental",
+        "settings",
+        "potential"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.383806+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.501276+00:00"
     },
     {
-      "id": "rss-f4ed24d707aa",
+      "id": "rss-f91b9bc16b18",
       "discipline": "clinical",
       "type": "news",
-      "title": "Agent Orange exposure linked to 30% higher odds of blood cancer in Vietnam veterans",
+      "title": "Anorexia nervosa appears to result in long-term bone deficits",
       "authors": "Medical Xpress",
-      "abstract": "Vietnam War veterans who reported exposure to Agent Orange had approximately 30% higher odds of developing myelodysplastic syndromes (MDSs), according to new research from Sylvester Comprehensive Cancer Center at the University of Miami Miller School of Medicine and collaborating institutions.",
-      "date": "2026-12-14",
+      "abstract": "Anorexia nervosa is a psychiatric condition characterized by a fear of weight gain and reduced calorie consumption. Those who suffer from it, or have suffered from it, are estimated to be three times more likely to die prematurely than those who have never had it.",
+      "date": "2026-12-15",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-agent-orange-exposure-linked-higher.html",
+      "url": "https://medicalxpress.com/news/2026-12-anorexia-nervosa-result-term-bone.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "agent",
-        "orange",
-        "exposure",
-        "higher",
-        "odds",
-        "cancer",
-        "vietnam",
-        "veterans"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.383955+00:00"
-    },
-    {
-      "id": "rss-fb4b55e9ccca",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Study finds genetic deletion linked to gallstone disease",
-      "authors": "Medical Xpress",
-      "abstract": "Researchers from UCLA Health have uncovered new genetic clues that may explain how gallstone disease develops. In a new study published in the Journal of Clinical Investigation, they have identified a DNA deletion in the SULT2A1 gene, which encodes an enzyme involved in bile acid detoxification and steroid hormone metabolism. This deletion is more common among people with European and South Asian ancestry but is nearly absent in East Asian populations, providing important genetic clues about who may be predisposed to the disease.",
-      "date": "2026-12-14",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-genetic-deletion-linked-gallstone-disease.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "genetic",
-        "deletion",
-        "disease",
-        "gallstone",
+        "anorexia",
+        "nervosa",
+        "those",
         "have",
-        "clues",
-        "asian",
-        "finds"
+        "appears",
+        "result",
+        "long-term",
+        "bone"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.384138+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.501453+00:00"
     },
     {
-      "id": "rss-b7f5c91e9e79",
+      "id": "rss-508c8a79f4f1",
       "discipline": "clinical",
       "type": "news",
-      "title": "Chemotherapy-free regimen outperforms standard first-line chemotherapy for mantle cell lymphoma",
+      "title": "Q&A: What mRNA cancer vaccines mean for the future of cancer treatment",
       "authors": "Medical Xpress",
-      "abstract": "Patients with mantle cell lymphoma (MCL) who received a chemotherapy-free combination of zanubrutinib and rituximab were significantly more likely to be alive without disease progression than those who received standard bendamustine-based chemotherapy, meeting the primary endpoint of a phase 3 trial. The results are scheduled to be presented on Dec. 13, 2026, at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition and published simultaneously in the New England Journal of Medicine.",
-      "date": "2026-12-14",
+      "abstract": "Flu vaccines make headlines every fall, but this year, cancer vaccines are also in the spotlight as researchers make progress on treatments that can teach your immune system to better recognize and attack tumor cells.",
+      "date": "2026-12-15",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-chemotherapy-free-regimen-outperforms-standard.html",
+      "url": "https://medicalxpress.com/news/2026-12-qa-mrna-cancer-vaccines-future.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "chemotherapy-free",
-        "standard",
-        "chemotherapy",
-        "mantle",
-        "cell",
-        "lymphoma",
-        "received",
-        "meeting"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.384313+00:00"
-    },
-    {
-      "id": "rss-73defd298371",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Epcoritamab plus lenalidomide outperforms standard chemoimmunotherapy in phase 3 trial for hard-to-treat lymphoma",
-      "authors": "Medical Xpress",
-      "abstract": "An experimental chemotherapy-free regimen combining epcoritamab with lenalidomide (E-Len) outperformed a standard chemoimmunotherapy by reducing the risk of disease progression or death for patients with relapsed or refractory (R/R) diffuse large B-cell lymphoma (DLBCL) who were ineligible for a stem cell transplant or chimeric antigen receptor T-cell (CAR-T) therapy, according to results of a study scheduled for presentation at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition on Dec. 14 in New Orleans.",
-      "date": "2026-12-14",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-epcoritamab-lenalidomide-outperforms-standard-chemoimmunotherapy.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "epcoritamab",
-        "lenalidomide",
-        "standard",
-        "chemoimmunotherapy",
-        "lymphoma",
-        "plus",
-        "outperforms",
-        "phase"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.384532+00:00"
-    },
-    {
-      "id": "rss-2a3b6e5ab6fd",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Still coughing and sniffling after a cold? Here's what's going on",
-      "authors": "Medical Xpress",
-      "abstract": "Even after the worst of your cold is over, a cough, runny nose or congestion can sometimes linger for weeks. These symptoms can be frustrating—especially when it seems like they'll never go away.",
-      "date": "2026-12-14",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-sniffling-cold.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "after",
-        "cold",
-        "still",
-        "coughing",
-        "sniffling",
-        "here",
+        "cancer",
+        "vaccines",
+        "make",
         "what",
-        "going"
+        "mrna",
+        "mean",
+        "future",
+        "treatment"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.384692+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.501617+00:00"
     },
     {
-      "id": "rss-164724af374f",
+      "id": "rss-35f705c89462",
       "discipline": "clinical",
       "type": "news",
-      "title": "How making stem cells from scratch can help patients heal from muscle injury and disease",
+      "title": "Five ways to navigate grief at Christmas, according to a memory scientist",
       "authors": "Medical Xpress",
-      "abstract": "When you pull a muscle while exercising, your body launches a remarkable repair operation. Hidden alongside the injured muscle fibers, specialized stem cells wake up, multiply and help rebuild the damaged tissue.",
-      "date": "2026-12-14",
+      "abstract": "There is a moment every December that is guaranteed to make me cry. It happens when I least expect it. For me, the trigger is Johnny Mathis' \"When a Child Is Born,\" my stepdad's favorite Christmas song.",
+      "date": "2026-12-15",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-stem-cells-patients-muscle-injury.html",
+      "url": "https://medicalxpress.com/news/2026-12-ways-grief-christmas-memory-scientist.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "muscle",
-        "stem",
-        "cells",
-        "help",
-        "making",
-        "scratch",
-        "patients",
-        "heal"
+        "christmas",
+        "when",
+        "five",
+        "ways",
+        "navigate",
+        "grief",
+        "according",
+        "memory"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.384839+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.501764+00:00"
+    },
+    {
+      "id": "rss-8dc77f022418",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "New vaccine boosts CAR T cells in lymphoma patients, study finds",
+      "authors": "Medical Xpress",
+      "abstract": "City of Hope found that an investigational vaccine it developed stimulated renewed expansion of chimeric antigen receptor (CAR) T cells in patients with aggressive large B-cell lymphoma. The early findings suggest a potential strategy for enhancing CAR T cell activity after infusion. The two pilot studies were presented Sunday, Dec. 13, 2026, at the American Society of Hematology (ASH) Annual Meeting & Exposition in New Orleans (presentation ID 563).",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-vaccine-boosts-car-cells-lymphoma.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "vaccine",
+        "cells",
+        "lymphoma",
+        "patients",
+        "boosts",
+        "finds",
+        "city",
+        "hope"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:43.501941+00:00"
+    },
+    {
+      "id": "rss-7d199278fa80",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Informal care providers central to health systems but neglected in health policy, study finds",
+      "authors": "Medical Xpress",
+      "abstract": "Family caregivers provide more than 75% of at-home care in Canada but go largely unseen in health policies, say Simon Fraser University researchers.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-central-health-neglected-policy.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "health",
+        "care",
+        "informal",
+        "providers",
+        "central",
+        "systems",
+        "neglected",
+        "policy"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:43.502080+00:00"
+    },
+    {
+      "id": "rss-24841f9a9c1b",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Targeted therapy leads to long-term remission in child with rare kidney cancer",
+      "authors": "Medical Xpress",
+      "abstract": "A child whose kidney cancer repeatedly returned despite chemotherapy and radiation therapy remains cancer-free seven years after beginning cancer gene–targeted treatment and two years after stopping it, according to a case report from researchers at the Johns Hopkins Sidney Kimmel Comprehensive Cancer Center and Johns Hopkins Children's Center. The findings highlight the potential of precision medicine, which uses genetic changes in a patient's cancer to guide treatment, particularly for rare cancers with limited treatment options.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-therapy-term-remission-child-rare.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "cancer",
+        "treatment",
+        "targeted",
+        "therapy",
+        "child",
+        "rare",
+        "kidney",
+        "years"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:43.502300+00:00"
+    },
+    {
+      "id": "rss-2a8d32351fb4",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Getting a new smartwatch for Christmas? Researchers warn against letting fitness targets take over",
+      "authors": "Medical Xpress",
+      "abstract": "People receiving smartwatches or fitness trackers for Christmas, or planning to use them to get healthier in the new year, should think carefully about how they respond to the technology, according to new research.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-smartwatch-christmas.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "christmas",
+        "fitness",
+        "getting",
+        "smartwatch",
+        "researchers",
+        "warn",
+        "against",
+        "letting"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:43.502463+00:00"
+    },
+    {
+      "id": "rss-ff7d0c3d7821",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "An existing drug may help researchers develop a treatment for a rare genetic disease of the nervous system",
+      "authors": "Medical Xpress",
+      "abstract": "Researchers from Tel Aviv University and the University of Vienna have uncovered how a genetic change disrupts the electrical activity of nerve cells. In a screening of approximately 1,500 existing drugs, they identified some that reduced the abnormal activity in cell experiments. The next step: testing whether the effect also occurs in a living organism.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-drug-treatment-rare-genetic-disease.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "existing",
+        "researchers",
+        "genetic",
+        "university",
+        "activity",
+        "drug",
+        "help",
+        "develop"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:43.502650+00:00"
+    },
+    {
+      "id": "rss-b25fae6c5584",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Ibrutinib treatment slows disease progression over the long term in older patients with chronic lymphocytic leukemia",
+      "authors": "Medical Xpress",
+      "abstract": "In older patients with chronic lymphocytic leukemia (CLL), ibrutinib outperformed chemoimmunotherapy, improving progression-free survival over the long term across CLL subgroups. The findings, presented today at the 68th American Society of Hematology Annual Meeting, were the results of a 10-year follow-up of the Alliance A041702 phase 3 clinical trial led by a research team including UPMC Hillman Cancer Center director John Byrd, M.D.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-ibrutinib-treatment-disease-term-older.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "ibrutinib",
+        "over",
+        "long",
+        "term",
+        "older",
+        "patients",
+        "chronic",
+        "lymphocytic"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:43.502829+00:00"
+    },
+    {
+      "id": "rss-61828432e496",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Drug use not linked to increased mortality in patients with rheumatoid arthritis and lung cancer",
+      "authors": "Medical Xpress",
+      "abstract": "Disease-modifying antirheumatic drug (DMARD) use during the first year after lung cancer diagnosis is not associated with increased mortality among U.S. veterans with rheumatoid arthritis (RA) and lung cancer, according to a study published online Nov. 20 in Arthritis Care & Research.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-drug-linked-mortality-patients-rheumatoid.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "arthritis",
+        "lung",
+        "cancer",
+        "drug",
+        "increased",
+        "mortality",
+        "rheumatoid",
+        "linked"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:43.502986+00:00"
+    },
+    {
+      "id": "rss-530cf853404c",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "authors": "TechCrunch AI",
+      "abstract": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "oracle",
+        "thumbs",
+        "nose",
+        "bears",
+        "says",
+        "fully",
+        "funded",
+        "build-out"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:43.553883+00:00"
+    },
+    {
+      "id": "openalex-3716b34a6272",
+      "discipline": "bio",
+      "type": "paper",
+      "title": "RNAGenesis: a generative foundation model for functional RNA therapeutics",
+      "authors": "Zaixi Zhang, Ruofan Jin, Linlin Chao, Guangxue Xu, Youjuan Wang, Yikun Zhang",
+      "abstract": "RNA molecules are central to gene regulation, catalysis, and molecular recognition, and offer broad opportunities for therapeutic applications. However, uncovering their complex sequence, structure, and function relationships, particularly for non-coding RNAs, remains a formidable challenge. Here, we introduce RNAGenesis, a Generalist RNA foundation model that integrates sequence representation, structural prediction, and de novo functional design within a single generative framework. Trained on diverse clustered non-coding RNAs, RNAGenesis leverages a BERT-style encoder, query-based latent compression, and a diffusion-guided decoder enhanced by inference-time alignment with gradient guidance and beam search strategies. Through comprehensive evaluations, RNAGenesis achieves state-of-the-art performance on 11 of 13 tasks in the BEACON benchmark and surpasses structure-aware models in i...",
+      "date": "2026-12-14",
+      "year": 2026,
+      "journal": "Nature Communications",
+      "source": "Nature Communications",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1038/s41467-026-80093-8",
+      "doi": "10.1038/s41467-026-80093-8",
+      "pdfUrl": "https://doi.org/10.1038/s41467-026-80093-8",
+      "keywords": [
+        "Foundation (evidence)",
+        "Sequence (biology)",
+        "Computational biology",
+        "Computer science",
+        "Biology",
+        "RNA and protein synthesis mechanisms",
+        "RNA regulation and disease",
+        "RNA Interference and Gene Delivery"
+      ],
+      "readTime": "1 min",
+      "citedBy": 29,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:33.918632+00:00"
+    },
+    {
+      "id": "rss-e1167a6518d8",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "authors": "TechCrunch AI",
+      "abstract": "Perplexity's pivot to enterprise AI is working.",
+      "date": "2026-12-14",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "perplexity",
+        "raises",
+        "valuation",
+        "participation",
+        "nvidia",
+        "pivot",
+        "enterprise",
+        "working"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:43.554020+00:00"
+    },
+    {
+      "id": "rss-d3004e169e4c",
+      "discipline": "cs",
+      "type": "news",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "authors": "TechCrunch AI",
+      "abstract": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "date": "2026-12-14",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "openai",
+        "skydive",
+        "computer",
+        "offers",
+        "high-speed",
+        "voice-controlled",
+        "allows",
+        "control"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:43.554135+00:00"
+    },
+    {
+      "id": "rss-d16713fb9f92",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "authors": "TechCrunch AI",
+      "abstract": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "date": "2026-12-14",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "apple",
+        "says",
+        "siri",
+        "recap",
+        "live",
+        "rewind",
+        "ship",
+        "latest"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:43.554259+00:00"
+    },
+    {
+      "id": "rss-030adc72d4a8",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "authors": "TechCrunch AI",
+      "abstract": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "date": "2026-12-14",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "chips",
+        "kara",
+        "raises",
+        "cool",
+        "lab-grown",
+        "diamonds",
+        "cooling",
+        "become"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:43.554377+00:00"
+    },
+    {
+      "id": "rss-586f308a7ea4",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "authors": "TechCrunch AI",
+      "abstract": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "date": "2026-12-14",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "google",
+        "gemini",
+        "agent",
+        "takes",
+        "muse",
+        "instinct",
+        "making",
+        "available"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:43.554482+00:00"
+    },
+    {
+      "id": "rss-50300103dc9f",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "authors": "MIT News AI",
+      "abstract": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
+      "date": "2026-12-14",
+      "year": 2026,
+      "journal": "MIT News AI",
+      "source": "MIT News AI",
+      "sourceApi": "RSS",
+      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "huttenlocher",
+        "dean",
+        "college",
+        "computing",
+        "step",
+        "down",
+        "schwarzman",
+        "inaugural"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:43.695161+00:00"
     },
     {
       "id": "rss-a3baf7d18e99",
@@ -484,7 +740,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.454225+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.554576+00:00"
     },
     {
       "id": "rss-d0237f648095",
@@ -516,13 +772,13 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.454399+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.554674+00:00"
     },
     {
-      "id": "rss-94dcea23f962",
+      "id": "rss-b5cfd9801473",
       "discipline": "cs",
       "type": "news",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
       "authors": "TechCrunch AI",
       "abstract": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
       "date": "2026-12-13",
@@ -530,7 +786,7 @@
       "journal": "TechCrunch AI",
       "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
@@ -548,7 +804,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.454517+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.554774+00:00"
     },
     {
       "id": "rss-0b2c0453dace",
@@ -580,13 +836,13 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.454619+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.554869+00:00"
     },
     {
-      "id": "rss-62f61ad3e0e5",
+      "id": "rss-1b7fbcd11328",
       "discipline": "cs",
       "type": "news",
-      "title": "Google may have paused its work with data labeling startup Mercor",
+      "title": "Google may have paused its work with data-labeling startup Mercor",
       "authors": "TechCrunch AI",
       "abstract": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
       "date": "2026-12-12",
@@ -603,7 +859,7 @@
         "have",
         "paused",
         "work",
-        "labeling",
+        "data-labeling",
         "startup",
         "news"
       ],
@@ -612,7 +868,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.454713+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.554958+00:00"
     },
     {
       "id": "rss-a88e1acfd160",
@@ -644,7 +900,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.454825+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.555065+00:00"
     },
     {
       "id": "rss-4735a0b53049",
@@ -676,7 +932,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.454907+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.555147+00:00"
     },
     {
       "id": "rss-dd012dbcfcf5",
@@ -708,199 +964,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.455013+00:00"
-    },
-    {
-      "id": "rss-6e5e2ccbcfa5",
-      "discipline": "cs",
-      "type": "news",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "authors": "TechCrunch AI",
-      "abstract": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "date": "2026-12-11",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "spacex",
-        "wall",
-        "will",
-        "building",
-        "foot",
-        "around",
-        "center",
-        "stop"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.455112+00:00"
-    },
-    {
-      "id": "rss-d02469622eaf",
-      "discipline": "cs",
-      "type": "news",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "authors": "TechCrunch AI",
-      "abstract": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "date": "2026-12-11",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "heat",
-        "spacex-inspired",
-        "pump",
-        "startup",
-        "raises",
-        "cool",
-        "centers",
-        "karman"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.455208+00:00"
-    },
-    {
-      "id": "rss-eb8f62a5f981",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "authors": "TechCrunch AI",
-      "abstract": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "date": "2026-12-11",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "security",
-        "clearances",
-        "drugs",
-        "trouble",
-        "nationalizing",
-        "officials",
-        "exploring",
-        "soft"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.455338+00:00"
-    },
-    {
-      "id": "rss-d2192d6e358d",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Jensen Huang had another bad day in Congress",
-      "authors": "TechCrunch AI",
-      "abstract": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "date": "2026-12-11",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "just",
-        "jensen",
-        "huang",
-        "another",
-        "congress",
-        "know",
-        "criminal",
-        "activity"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.455452+00:00"
-    },
-    {
-      "id": "rss-0dad7f49c16e",
-      "discipline": "cs",
-      "type": "news",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "authors": "TechCrunch AI",
-      "abstract": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "date": "2026-12-11",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "agent",
-        "instinct",
-        "whatsapp",
-        "rolls",
-        "ahead",
-        "removal",
-        "only",
-        "being"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.455544+00:00"
-    },
-    {
-      "id": "rss-a69dd3f2d01b",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "authors": "TechCrunch AI",
-      "abstract": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-      "date": "2026-12-11",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "nvidia",
-        "stock",
-        "back",
-        "huang",
-        "gives",
-        "bump",
-        "entirely",
-        "jensen"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.455653+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.555248+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -932,7 +996,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.589081+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.695289+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -964,7 +1028,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.589221+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.695434+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -996,7 +1060,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.589327+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.695544+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1028,7 +1092,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.589463+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.695652+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1060,7 +1124,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.589570+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.695756+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1092,7 +1156,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.589670+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.695861+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1124,7 +1188,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.589776+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.695973+00:00"
     },
     {
       "id": "rss-785078406fd5",
@@ -1156,7 +1220,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.589882+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.696080+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1188,7 +1252,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.835810+00:00"
+      "_retrievedAt": "2026-12-15T10:00:33.919481+00:00"
     },
     {
       "id": "rss-fda4a4e353f4",
@@ -1220,7 +1284,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.589988+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.696188+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1252,7 +1316,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.790554+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.844354+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1284,7 +1348,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.790750+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.844561+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1316,7 +1380,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.790918+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.844731+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1348,7 +1412,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.734419+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.068455+00:00"
     },
     {
       "id": "rss-0521656ebbeb",
@@ -1380,7 +1444,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.590089+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.696293+00:00"
     },
     {
       "id": "rss-abd6d7e4fb51",
@@ -1412,7 +1476,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.590192+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.696419+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1444,7 +1508,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.791331+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.845162+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1476,7 +1540,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.791571+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.845404+00:00"
     },
     {
       "id": "rss-c420932bef02",
@@ -1508,7 +1572,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.590289+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.696526+00:00"
     },
     {
       "id": "rss-09ead2eea28d",
@@ -1540,39 +1604,71 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.590424+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.696636+00:00"
     },
     {
-      "id": "rss-1d67d5f0e2f7",
-      "discipline": "cs",
-      "type": "news",
-      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-      "authors": "MIT News AI",
-      "abstract": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
+      "id": "openalex-88c8bbfa038c",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Objective Bayes Factor Based Model Selection for Zero-Inflated Microbiome Count Data Under Jeffreys Prior",
+      "authors": "Paramahansa Pramanik, Arnab K. Maity",
+      "abstract": "Microbiome omics data including 16S rRNA reveal intriguing dynamic associations between the human microbiome and various disease states. Drastic changes in microbiota can be associated with factors like diet, hormonal cycles, diseases, and medical interventions. Along with the identification of specific bacteria taxa associated with diseases, recent advancements give evidence that metabolism, genetics, and environmental factors can model these microbial effects. As a result, often the interest is to select an appropriate model to carry out the further analysis. Toward this end, we propose the Bayes factor approach for model selection based on negative binomial, Poisson, zero-inflated negative binomial, and zero-inflated Poisson models with non-informative Jeffreys prior. We find that both in simulation studies and real data analysis, our Bayes factor remarkably outperform traditional...",
       "date": "2026-11-30",
       "year": 2026,
-      "journal": "MIT News AI",
-      "source": "MIT News AI",
-      "sourceApi": "RSS",
-      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-      "doi": "",
-      "pdfUrl": "",
+      "journal": "Statistics in Biopharmaceutical Research",
+      "source": "Statistics in Biopharmaceutical Research",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1080/19466315.2026.2739408",
+      "doi": "10.1080/19466315.2026.2739408",
+      "pdfUrl": "https://arxiv.org/pdf/2401.03649",
       "keywords": [
-        "says",
-        "middle",
-        "computing",
-        "revolution",
-        "under",
-        "secretary",
-        "spoke",
-        "nano"
+        "Bayes factor",
+        "Microbiome",
+        "Akaike information criterion",
+        "Model selection",
+        "Bayes' theorem",
+        "Statistical Methods and Bayesian Inference",
+        "Statistical Methods and Inference",
+        "Statistical Distribution Estimation and Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
+      "citedBy": 29,
+      "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.590539+00:00"
+      "_retrievedAt": "2026-12-15T10:00:35.730821+00:00"
+    },
+    {
+      "id": "openalex-b11d43e8145b",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Consenso Mexicano sobre diagnóstico y tratamiento del cáncer mamario",
+      "authors": "Jesús Cárdenas-Sánchez, Juan E. Bargalló-Rocha, Verónica Bautista‐Piña, María G. Cervantes-Sánchez, Aura Argentina Erazo-Valle-Solís, Christian H. Flores-Balcázar",
+      "abstract": "resultados, conclusiones y opiniones.",
+      "date": "2026-11-25",
+      "year": 2026,
+      "journal": "Gaceta Mexicana de Oncología",
+      "source": "Gaceta Mexicana de Oncología",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.24875/j.gamo.m18000133",
+      "doi": "10.24875/j.gamo.m18000133",
+      "pdfUrl": "https://www.gamo-smeo.com/files/es/4500ax181-pdf-completo.pdf",
+      "keywords": [
+        "Medicine",
+        "Gynecology",
+        "Breast Cancer Treatment Studies",
+        "Breast Lesions and Carcinomas",
+        "Women's cancer prevention and management",
+        "consenso",
+        "mexicano",
+        "sobre"
+      ],
+      "readTime": "1 min",
+      "citedBy": 18,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:35.732746+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1604,7 +1700,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.791955+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.845808+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1636,7 +1732,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.792745+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.846620+00:00"
     },
     {
       "id": "rss-8f43ebd24f86",
@@ -1668,7 +1764,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.793020+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.846917+00:00"
     },
     {
       "id": "rss-1be0c8be1e90",
@@ -1700,7 +1796,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.793160+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.847064+00:00"
     },
     {
       "id": "rss-14aaaf5d0ed3",
@@ -1732,7 +1828,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:38.793303+00:00"
+      "_retrievedAt": "2026-12-15T10:00:43.847210+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1764,7 +1860,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.735499+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.069488+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1792,11 +1888,11 @@
         "Information and Cyber Security"
       ],
       "readTime": "2 min",
-      "citedBy": 609,
+      "citedBy": 613,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.942072+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.115649+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -1828,7 +1924,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.836024+00:00"
+      "_retrievedAt": "2026-12-15T10:00:33.919741+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -1860,7 +1956,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.835273+00:00"
+      "_retrievedAt": "2026-12-15T10:00:33.918840+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -1892,7 +1988,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.734682+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.068748+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -1920,11 +2016,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 407,
+      "citedBy": 409,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.942696+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.116394+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -1956,7 +2052,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.835455+00:00"
+      "_retrievedAt": "2026-12-15T10:00:33.919047+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -1988,7 +2084,7 @@
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.736479+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.070612+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2020,7 +2116,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.943454+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.117308+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2052,7 +2148,71 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.834437+00:00"
+      "_retrievedAt": "2026-12-15T10:00:33.917572+00:00"
+    },
+    {
+      "id": "openalex-b6a1a7e57956",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Ultrasound neuromodulation hypotheses on the directionality of effects and community resource",
+      "authors": "Hugo Caffaratti, Ben Slater, Nour Shaheen, Ariane E. Rhone, Ryan Michael Calmus, Michael E. Kritikos",
+      "abstract": "Low-intensity transcranial ultrasound stimulation (TUS) is a promising non-invasive technique for brain stimulation and focal neuromodulation. Research with humans and animal models has raised the possibility that TUS can be biased towards enhancing or suppressing neural function. Here, we first collate a set of hypotheses on the directionality of TUS effects and conduct an initial meta-analysis on available healthy human participant TUS studies reporting stimulation parameters and outcomes (n=47 studies, 52 experiments). In initial exploratory analyses with univariate tests, we find that parameters, such as the intensity and continuity of stimulation (duty cycle, DC) show statistical trends towards likely TUS neural enhancement or suppression of function. Machine-learning analyses were limited by the currently small sample size. Given that human TUS sample sizes are expected to incre...",
+      "date": "2026-10-28",
+      "year": 2026,
+      "journal": "eLife",
+      "source": "eLife",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.7554/elife.100827.4",
+      "doi": "10.7554/elife.100827.4",
+      "pdfUrl": "https://elifesciences.org/download/aHR0cHM6Ly9jZG4uZWxpZmVzY2llbmNlcy5vcmcvYXJ0aWNsZXMvMTAwODI3L2VsaWZlLTEwMDgyNy12MS5wZGY_Y2Fub25pY2FsVXJpPWh0dHBzOi8vZWxpZmVzY2llbmNlcy5vcmcvYXJ0aWNsZXMvMTAwODI3/elife-100827-v1.pdf?_hash=ZZ0pOrk6hN9hoOV4ZLzIshIRjEzdqjd4Y%2FsnsOYuqVs%3D",
+      "keywords": [
+        "Neuromodulation",
+        "Brain stimulation",
+        "Sample (material)",
+        "Psychology",
+        "Resource (disambiguation)",
+        "Ultrasound and Hyperthermia Applications",
+        "Transcranial Magnetic Stimulation Studies",
+        "Human auditory perception and evaluation"
+      ],
+      "readTime": "1 min",
+      "citedBy": 23,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:35.731545+00:00"
+    },
+    {
+      "id": "openalex-a364e3e2386e",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "CADS: a comprehensive anatomical dataset and segmentation for whole-body anatomy in computed tomography",
+      "authors": "Murong Xu, Fernando A. Navarro, Maksym Fritsak, İbrahim Ethem Hamamcı, Suprosanna Shit, Bastian Wittmann",
+      "abstract": "Volumetric computed tomography (CT) segmentation supports quantitative image analysis, but most AI-based methods remain organ-specific, with fragmented models, inconsistent label definitions, and heterogeneous training and evaluation protocols. Here we present CADS, a unified data-model framework for scalable and generalizable whole-body CT segmentation. We construct a SNOMED-CT-referenced anatomical label space harmonizing heterogeneous cohorts from over 100 imaging centers, yielding complete annotations of 167 structures across 22,022 CT volumes and markedly expanding anatomical coverage and scale beyond existing resources. To complete labels on sparsely annotated CTs, we combine self-training with shape-informed quality control based on neural implicit functions, curating high-quality pseudo-labels. Trained on this resource, CADS shows robust whole-body segmentation across distribu...",
+      "date": "2026-10-28",
+      "year": 2026,
+      "journal": "Nature Communications",
+      "source": "Nature Communications",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1038/s41467-026-78732-1",
+      "doi": "10.1038/s41467-026-78732-1",
+      "pdfUrl": "https://www.nature.com/articles/s41467-026-78732-1.pdf",
+      "keywords": [
+        "Segmentation",
+        "Computer science",
+        "Artificial intelligence",
+        "Computed tomography",
+        "Software",
+        "Medical Image Segmentation Techniques",
+        "Medical Imaging and Analysis",
+        "Anatomy and Medical Technology"
+      ],
+      "readTime": "1 min",
+      "citedBy": 19,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:35.732439+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2084,7 +2244,39 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.735227+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.069257+00:00"
+    },
+    {
+      "id": "openalex-8824f3740ac6",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Comparative analysis of end-to-end learning and foundation models for clinical-grade prostate pathology",
+      "authors": "Nita Mulliqi, Anders Blilie, Xiaoyi Ji, Kelvin Szolnoky, Henrik Olsson, Sol Erika Boman",
+      "abstract": "Foundation models (FMs) using self-supervised pre-training are widely advocated as a universal solution for pathology, yet their advantages over task-specific (TS) models remain unclear. Here we show, using over 100,000 prostate biopsies from 6268 patients across 15 sites, that while FMs demonstrate utility in data-scarce scenarios, their performance converges with-and is in some cases surpassed by-TS models with sufficient labeled training data. Concordance with pathologists' grading reaches quadratic Cohen's kappas of 0.91 (95% CI 0.90-0.92; all models) on internal and 0.87 (0.86-0.88; TS), 0.86 (0.84-0.87; UNI FM) and 0.85 (0.84-0.86; Virchow2 FM) on external cohorts at full training. Task-specific training markedly reduces misgrading, misdiagnosis of challenging morphologies, and technical variability. Notably, FMs consume up to 35 times more energy. We advocate for considering bo...",
+      "date": "2026-10-26",
+      "year": 2026,
+      "journal": "Nature Communications",
+      "source": "Nature Communications",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1038/s41467-026-78996-7",
+      "doi": "10.1038/s41467-026-78996-7",
+      "pdfUrl": "https://www.nature.com/articles/s41467-026-78996-7_reference.pdf",
+      "keywords": [
+        "Concordance",
+        "Foundation (evidence)",
+        "Medicine",
+        "Medical physics",
+        "Grading (engineering)",
+        "AI in cancer detection",
+        "Artificial Intelligence in Healthcare and Education",
+        "Radiomics and Machine Learning in Medical Imaging"
+      ],
+      "readTime": "1 min",
+      "citedBy": 27,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:35.731019+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2116,7 +2308,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.735731+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.070076+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2144,11 +2336,11 @@
         "Face and Expression Recognition"
       ],
       "readTime": "1 min",
-      "citedBy": 27,
+      "citedBy": 28,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.733479+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.067355+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2176,43 +2368,43 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 1199,
+      "citedBy": 1211,
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.941225+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.114664+00:00"
     },
     {
-      "id": "openalex-74802ffaa54f",
-      "discipline": "bio",
+      "id": "openalex-7a98c2b5c551",
+      "discipline": "clinical",
       "type": "paper",
-      "title": "SPARCS enables scalable recovery of complex image-based phenotypes for genetic screening",
-      "authors": "Niklas Arndt Schmacke, Sophia Clara Mädler, Georg Wallmann, Andreas Metousis, Varvara Varlamova, Sophia Steigerwald",
-      "abstract": "Forward genetic screening links genotype to phenotype by introducing random genetic perturbations and identifying phenotype-altering mutations. Although genome-scale screens are routine for simple phenotypes in cultured cells, extending them to complex image-based phenotypes remains challenging. Here, we present spatially resolved CRISPR screening (SPARCS), a microscopy-based platform for forward genetic screening on single-cell images. SPARCS physically isolates mutants in situ by automated laser microdissection, enabling image-based screening at unprecedented scale with multimodal hit phenotyping. We demonstrate SPARCS in genome-wide CRISPR knockout screens of autophagosome formation and activation of the immune sensor STING across 70 million cells. Via machine learning-based image analysis, SPARCS recovered most macroautophagy genes and identified GPHR as a pH-dependent regulator o...",
+      "title": "Distant lymph nodes compensate for resected tumor-draining lymph nodes during cancer immunotherapy",
+      "authors": "Lutz Menzel, Hengbo Zhou, James W. Baish, Meghan J. O’Melia, Laurel B. Darragh, Derek N Effiom",
+      "abstract": "Surgical removal of tumor-draining lymph nodes (tdLNs) is commonly performed in cancer patients. Here, we investigated whether immune checkpoint blockade (ICB) responses persist after resection of tdLNs, important sites for the initiation and maintenance of anti-cancer immunity. Melanoma patients remained responsive to programmed death 1 (PD-1) blockade after regional LN dissection. Similarly, ICB efficacy persisted after tdLN resection in orthotopic murine melanoma and mammary carcinoma models. Following tdLN removal, interstitial fluid containing soluble antigen was diverted through interstitial spaces across lymphosome boundaries to distant LNs, wherein cancer-derived antigen was acquired and presented to T cells by LN-resident type I conventional dendritic cells. These responses persisted after primary tumor resection and supported ICB-induced systemic immunity. Locoregional deliv...",
       "date": "2026-10-01",
       "year": 2026,
-      "journal": "Cell",
-      "source": "Cell",
+      "journal": "Immunity",
+      "source": "Immunity",
       "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1016/j.cell.2026.09.021",
-      "doi": "10.1016/j.cell.2026.09.021",
-      "pdfUrl": "https://doi.org/10.1016/j.cell.2026.09.021",
+      "url": "https://doi.org/10.1016/j.immuni.2026.09.009",
+      "doi": "10.1016/j.immuni.2026.09.009",
+      "pdfUrl": "https://doi.org/10.1016/j.immuni.2026.09.009",
       "keywords": [
-        "Biology",
-        "Phenotype",
-        "Genetic screen",
-        "CRISPR",
-        "Computational biology",
-        "CRISPR and Genetic Engineering",
-        "Cell Image Analysis Techniques",
-        "interferon and immune responses"
+        "Lymph",
+        "Cancer immunotherapy",
+        "Immunotherapy",
+        "Cancer",
+        "Medicine",
+        "Cancer Immunotherapy and Biomarkers",
+        "Immunotherapy and Immune Responses",
+        "T-cell and B-cell Immunology"
       ],
       "readTime": "1 min",
-      "citedBy": 18,
+      "citedBy": 19,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.836193+00:00"
+      "_retrievedAt": "2026-12-15T10:00:35.732651+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2244,7 +2436,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.734138+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.068145+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2272,11 +2464,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 814,
+      "citedBy": 820,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.941479+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.114934+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2304,11 +2496,11 @@
         "Software Engineering Research"
       ],
       "readTime": "1 min",
-      "citedBy": 555,
+      "citedBy": 557,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.942280+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.115895+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2336,11 +2528,11 @@
         "Topic Modeling"
       ],
       "readTime": "1 min",
-      "citedBy": 393,
+      "citedBy": 394,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.943079+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.116863+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2368,11 +2560,11 @@
         "Ethics and Social Impacts of AI"
       ],
       "readTime": "1 min",
-      "citedBy": 348,
+      "citedBy": 349,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.943270+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.117100+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2404,7 +2596,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.943634+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.117525+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2432,11 +2624,11 @@
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 292,
+      "citedBy": 295,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.943825+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.117757+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2464,11 +2656,11 @@
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 272,
+      "citedBy": 277,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.944203+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.118214+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2500,7 +2692,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.834659+00:00"
+      "_retrievedAt": "2026-12-15T10:00:33.917842+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2532,7 +2724,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.732898+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.066691+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2564,7 +2756,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.733097+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.066923+00:00"
     },
     {
       "id": "openalex-be9ca80f43dd",
@@ -2596,7 +2788,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.735920+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.070296+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2628,7 +2820,39 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.833421+00:00"
+      "_retrievedAt": "2026-12-15T10:00:33.916338+00:00"
+    },
+    {
+      "id": "openalex-181683777d7b",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Inherent Bias in Electronic Health Records: A Scoping Review of Sources of Bias",
+      "authors": "Oriel Perets, Emanuela Stagno, Eyal Ben Yehuda, Megan C. McNichol, Leo Anthony Celi, Nadav Rappoport",
+      "abstract": "Objectives Biases inherent in Electronic Health Records (EHRs), which are often used as a data source to train medical AI models, may significantly exacerbate health inequities and challenge the adoption of ethical and responsible AI in healthcare. Biases arise from multiple sources, some of which are not as documented in the literature (e.g., bias in medical devices measurement). Biases are encoded in how the data has been collected and labeled, by implicit and unconscious biases of clinicians, or by the tools used for data processing. These biases and their encoding in healthcare records can potentially undermine the reliability of such data and bias clinical judgments and medical outcomes. Moreover, when healthcare records are used to build data-driven solutions, the biases can be further exacerbated, resulting in systems that can perpetuate biases and induce healthcare disparities...",
+      "date": "2026-09-28",
+      "year": 2026,
+      "journal": "ACM Transactions on Intelligent Systems and Technology",
+      "source": "ACM Transactions on Intelligent Systems and Technology",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1145/3757924",
+      "doi": "10.1145/3757924",
+      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3757924",
+      "keywords": [
+        "Computer science",
+        "Health records",
+        "Data science",
+        "Electronic health record",
+        "Information retrieval",
+        "Ethics and Social Impacts of AI",
+        "Artificial Intelligence in Healthcare and Education",
+        "Electronic Health Records Systems"
+      ],
+      "readTime": "3 min",
+      "citedBy": 75,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:35.730062+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -2660,7 +2884,39 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.834896+00:00"
+      "_retrievedAt": "2026-12-15T10:00:33.918129+00:00"
+    },
+    {
+      "id": "openalex-4b0e33566f22",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development",
+      "authors": "Harrison G. Zhang, Peter Eckmann, Jiacheng Miao, Andrew B. Mahon, James Zou",
+      "abstract": "Drug development requires evidence integration across biological scales and modalities, but relevant tools are fragmented. We introduce the Virtual Biotech, an organization of artificial intelligence (AI) agents modeled on a drug-development company, with agentic divisions spanning target discovery, safety assessment, modality selection, and clinical development. We demonstrate its utility at three drug-development decision points. First, more than 37,000 agents annotated outcomes from 55,984 trials and found that drugs targeting cell type-specific genes were 48% more likely to reach market with 32% fewer adverse events. Second, it integrated multimodal evidence to propose a therapeutic strategy in lung cancer. Third, it analyzed a terminated ulcerative colitis trial and inferred potential mechanisms of failure. These results demonstrate that human-guided multi-agent systems can condu...",
+      "date": "2026-09-17",
+      "year": 2026,
+      "journal": "Science",
+      "source": "Science",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1126/science.aeg6779",
+      "doi": "10.1126/science.aeg6779",
+      "pdfUrl": "https://doi.org/10.64898/2026.02.23.707551",
+      "keywords": [
+        "Computer science",
+        "Artificial intelligence",
+        "Clinical trial",
+        "Drug development",
+        "Modality (human–computer interaction)",
+        "Computational Drug Discovery Methods",
+        "Artificial Intelligence in Healthcare and Education",
+        "Biomedical Text Mining and Ontologies"
+      ],
+      "readTime": "1 min",
+      "citedBy": 38,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:35.730603+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -2692,7 +2948,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.733694+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.067619+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -2720,11 +2976,11 @@
         "Academic Writing and Publishing"
       ],
       "readTime": "1 min",
-      "citedBy": 115,
+      "citedBy": 116,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.833654+00:00"
+      "_retrievedAt": "2026-12-15T10:00:33.916626+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -2756,7 +3012,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.733292+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.067157+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -2784,11 +3040,43 @@
         "Urban Heat Island Mitigation"
       ],
       "readTime": "1 min",
-      "citedBy": 10,
+      "citedBy": 11,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.736197+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.069832+00:00"
+    },
+    {
+      "id": "openalex-8391e68a705c",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Ensemble learning of pathology foundation models for precision oncology",
+      "authors": "Xiangde Luo, Xiyue Wang, Feyisope R. Eweje, Xiaoming Zhang, Juan Luis Gomez Marti, Sarah Cascarino",
+      "abstract": "Histopathology is essential for cancer diagnosis and treatment selection, and pathology foundation models learn visual representations from whole-slide images (WSIs). However, existing foundation models are trained on disparate datasets with varying strategies, leading to inconsistent performance and limited generalizability. Here, we introduce ELF (Ensemble Learning of Foundation models), which integrates five pretrained pathology foundation models into unified slide-level representations. Trained on 53,699 WSIs spanning 20 anatomical sites, ELF leverages ensemble learning to capture complementary information across models. ELF's slide-level architecture is designed for data-efficient downstream evaluation, including settings with limited data such as therapeutic response prediction. We evaluate ELF for disease classification and biomarker detection, as well as anticancer and immunot...",
+      "date": "2026-09-10",
+      "year": 2026,
+      "journal": "Cancer Cell",
+      "source": "Cancer Cell",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1016/j.ccell.2026.08.008",
+      "doi": "10.1016/j.ccell.2026.08.008",
+      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S1535610826003855/pdf",
+      "keywords": [
+        "Foundation (evidence)",
+        "Ensemble learning",
+        "Computer science",
+        "Artificial intelligence",
+        "Digital pathology",
+        "AI in cancer detection",
+        "Radiomics and Machine Learning in Medical Imaging",
+        "Artificial Intelligence in Healthcare and Education"
+      ],
+      "readTime": "1 min",
+      "citedBy": 20,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:35.732218+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -2820,7 +3108,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.834216+00:00"
+      "_retrievedAt": "2026-12-15T10:00:33.917304+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -2848,11 +3136,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 406,
+      "citedBy": 409,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.942915+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.116664+00:00"
     },
     {
       "id": "openalex-ee7054085a86",
@@ -2880,11 +3168,11 @@
         "Multimodal Machine Learning Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 275,
+      "citedBy": 278,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.944013+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.117986+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -2912,11 +3200,11 @@
         "Probability and Statistical Research"
       ],
       "readTime": "1 min",
-      "citedBy": 269,
+      "citedBy": 270,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.944349+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.118421+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -2944,11 +3232,75 @@
         "Computational Drug Discovery Methods"
       ],
       "readTime": "1 min",
-      "citedBy": 229,
+      "citedBy": 232,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.833158+00:00"
+      "_retrievedAt": "2026-12-15T10:00:33.916072+00:00"
+    },
+    {
+      "id": "openalex-beb74fbd6dd4",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Concerted changes in the pediatric single-cell intestinal ecosystem before and after anti-TNF blockade",
+      "authors": "Hengqi Betty Zheng, Benjamin A. Doran, Kyle Kimler, Alison Yu, Victor Tkachev, Veronika Niederlová",
+      "abstract": "Crohn's disease is an inflammatory bowel disease (IBD) commonly treated through anti-TNF blockade. However, most patients still relapse and inevitably progress. Comprehensive single-cell RNA-sequencing (scRNA-seq) atlases have largely sampled patients with established treatment-refractory IBD, limiting our understanding of which cell types, subsets, and states at diagnosis anticipate disease severity and response to treatment. Here, through combining clinical, flow cytometry, histology, and scRNA-seq methods, we profile diagnostic human biopsies from the terminal ileum of treatment-naive pediatric patients with Crohn's disease (pediCD; n = 14), matched repeat biopsies (pediCD-treated; n = 8) and from non-inflamed pediatric controls with functional gastrointestinal disorders (FGIDs; n = 13). To resolve and annotate epithelial, stromal, and immune cell states among the 201,883 baseline...",
+      "date": "2026-09-01",
+      "year": 2026,
+      "journal": "eLife",
+      "source": "eLife",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.7554/elife.91792.3",
+      "doi": "10.7554/elife.91792.3",
+      "pdfUrl": "https://elifesciences.org/download/aHR0cHM6Ly9jZG4uZWxpZmVzY2llbmNlcy5vcmcvYXJ0aWNsZXMvOTE3OTIvZWxpZmUtOTE3OTItdjEucGRmP2Nhbm9uaWNhbFVyaT1odHRwczovL2VsaWZlc2NpZW5jZXMub3JnL2FydGljbGVzLzkxNzky/elife-91792-v1.pdf?_hash=II34hMBTDNRTFE0vknwR88YH1aYn1wWZHHOBSIa37N0%3D",
+      "keywords": [
+        "Irritable bowel syndrome",
+        "Flow cytometry",
+        "Disease",
+        "Paneth cell",
+        "Cell",
+        "Inflammatory Bowel Disease",
+        "Single-cell and spatial transcriptomics",
+        "Gut microbiota and health"
+      ],
+      "readTime": "1 min",
+      "citedBy": 25,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:35.731295+00:00"
+    },
+    {
+      "id": "openalex-ca255fd3798b",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Real-world treatment patterns and clinical outcomes in patients with emerging estrogen receptor 1 (ESR1)-mutated ER+ metastatic breast cancer in the U.S., 2018-2024",
+      "authors": "Jane Lowe Meisel, Clara Chen, Ayush Kris, Meng Ru, Timothy Pham, James Roose",
+      "abstract": "PURPOSE: Clinical studies have highlighted the potential utility of monitoring for Estrogen receptor alpha 1 (ESR1) mutation (m) (ESR1m) emergence during first-line therapy (1L) for metastatic breast cancer (mBC). However, less is known about the real-world practice for patients with emergent ESR1m before progression and their outcomes. This study aimed to characterize real-world treatment patterns among patients with mBC who underwent ESR1m mutation testing during first-line (1L) therapy, and to evaluate the association between ESR1m detection during 1L and clinical outcomes. METHODS: This retrospective, observational cohort study used the US-based, deidentified Flatiron Health Research Database and included patients diagnosed with ER+/human epidermal growth factor receptor 2-negative (HER2-) metastatic BC between 2018 and June 2024. rwOS and rwPFS were estimated using the Kaplan-Mei...",
+      "date": "2026-09-01",
+      "year": 2026,
+      "journal": "Breast Cancer Research and Treatment",
+      "source": "Breast Cancer Research and Treatment",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1007/s10549-026-08061-w",
+      "doi": "10.1007/s10549-026-08061-w",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10549-026-08061-w.pdf",
+      "keywords": [
+        "Metastatic breast cancer",
+        "Medicine",
+        "Oncology",
+        "Estrogen receptor alpha",
+        "Internal medicine",
+        "Advanced Breast Cancer Therapies",
+        "Breast Cancer Treatment Studies",
+        "Prostate Cancer Treatment and Research"
+      ],
+      "readTime": "1 min",
+      "citedBy": 21,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:35.732019+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -2980,7 +3332,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.733868+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.067826+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3012,7 +3364,39 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:29.734966+00:00"
+      "_retrievedAt": "2026-12-15T10:00:38.069024+00:00"
+    },
+    {
+      "id": "openalex-be864332263f",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Quantum–Photonic Topological Intelligence for Multiscale Biomedicine: Brain Networks, Biosignals, Spatial Multi-Omics and Autonomous Therapeutics",
+      "authors": "Murali Krishna Pasupuleti",
+      "abstract": "Biomedical intelligence increasingly depends on integrating data that are heterogeneous not only in format but also in biological scale: dynamic brain networks, high-frequency physiological signals, spatially resolved molecular measurements and treatment-response trajectories. This paper develops a unified conceptual and mathematical architecture—Quantum–Photonic Topological Intelligence for Multiscale Biomedicine (QPTI-MB)—for representing, fusing and governing these data without reducing clinically important structure to a single flat feature space. The proposed framework combines graph and simplicial representations, persistent topological descriptors, multimodal learning, hybrid quantum–photonic feature maps and constrained therapeutic optimization. The methodology is model-based. No patient-level dataset is supplied; therefore, the study uses an explicitly illustrative 0–10 numer...",
+      "date": "2026-08-29",
+      "year": 2026,
+      "journal": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
+      "source": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.62311/nesx/rp3ag-30082026",
+      "doi": "10.62311/nesx/rp3ag-30082026",
+      "pdfUrl": "https://www.nationaleducationservices.org/file-download/1758288/Download Full-Text Research Paper PDF Pp 58-77-3.pdf",
+      "keywords": [
+        "Computer science",
+        "Artificial intelligence",
+        "Feature (linguistics)",
+        "Benchmark (surveying)",
+        "Biomedicine",
+        "Topological and Geometric Data Analysis",
+        "Artificial Intelligence in Healthcare and Education",
+        "Machine Learning in Healthcare"
+      ],
+      "readTime": "1 min",
+      "citedBy": 55,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:35.730396+00:00"
     },
     {
       "id": "openalex-4e0ac9f277d3",
@@ -3040,11 +3424,11 @@
         "Bayesian Modeling and Causal Inference"
       ],
       "readTime": "2 min",
-      "citedBy": 765,
+      "citedBy": 767,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.941777+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.115281+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3072,11 +3456,75 @@
         "T-cell and B-cell Immunology"
       ],
       "readTime": "1 min",
+      "citedBy": 80,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:33.916837+00:00"
+    },
+    {
+      "id": "openalex-a3a6db878676",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Fifth Universal Definition of Myocardial Infarction (2026)",
+      "authors": "Nicholas L. Mills, Laura Kristin Newby, Sarah J. Zaman, Wael A. Almahmeed, Chiara Bucciarelli‐Ducci, Monica M Colvin",
+      "abstract": "1. Executive summary 4 2. Context 4 3. Objective 5 4. What is new 5 5. Definition of myocardial infarction 5 6. Acute and chronic myocardial injury 7 6.1. Acute myocardial injury 8 6.2. Chronic myocardial injury 8 7. Classification of myocardial infarction 9 7.1. Approaches to the classification of myocardial infarction 9 7.1.1. Classification based on aetiology 9 7.1.2. Classification based on the electrocardiogram 10 7.2. Clinical classification of myocardial infarction 10 7.2.1. Primary myocardial infarction 10 7.2.2. Secondary myocardial infarction 13 7.2.3. Procedure-related myocardial infarction 16 8. Diagnosis of myocardial infarction following sudden death 19 9. Silent or unrecognized myocardial infarction 20 10. Unstable angina 20 11. Myocardial injury with non-obstructive coronary arteries 21 12. Symptoms of myocardial infarction 21 13. The electrocardiogram 21 14. Cardiac b...",
+      "date": "2026-08-28",
+      "year": 2026,
+      "journal": "Journal of the American College of Cardiology",
+      "source": "Journal of the American College of Cardiology",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1016/j.jacc.2026.07.025",
+      "doi": "10.1016/j.jacc.2026.07.025",
+      "pdfUrl": "https://academic.oup.com/eurheartj/advance-article-pdf/doi/10.1093/eurheartj/ehag101/70792021/ehag101.pdf",
+      "keywords": [
+        "Medicine",
+        "Myocardial infarction",
+        "Cardiology",
+        "Internal medicine",
+        "Task force",
+        "Acute Myocardial Infarction Research",
+        "Cardiac Imaging and Diagnostics",
+        "Cardiac Ischemia and Reperfusion"
+      ],
+      "readTime": "21 min",
+      "citedBy": 88,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-15T10:00:35.726895+00:00"
+    },
+    {
+      "id": "openalex-693e4ce4acb8",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "2026 ESC Guidelines on cardiac rehabilitation",
+      "authors": "Maria Bäck, Matthias Wilhelm, Thimo Marcin, Felipe Vilaça Cavallari Machado, Anna Sandberg, Sergio Buccheri",
+      "abstract": "1. Preamble 6 2. Introduction 9 2.1. Seeking solutions for the challenges of demographic transition 9 2.2. Scope and purpose 10 2.3. Stakeholder involvement 10 3. Patients’ perspectives on cardiac rehabilitation 11 3.1. Patient satisfaction and expectations of cardiac rehabilitation programme components 11 3.2. Patient-reported outcome measures 11 4. The rationale for cardiac rehabilitation: who benefits, what it achieves, and why it matters 14 4.1. From exercise-based to comprehensive cardiac rehabilitation 14 4.2. Effectiveness of cardiac rehabilitation and the emerging role of functioning and health-related quality of life as primary outcomes 14 4.2.1. Challenges of outcome assessments in cardiac rehabilitation 14 4.2.2. Relevant health outcomes for cardiac rehabilitation 15 4.2.3. The International Classification of Functioning, Disability and Health 15 4.3. Cost-effectiveness of...",
+      "date": "2026-08-28",
+      "year": 2026,
+      "journal": "European Heart Journal",
+      "source": "European Heart Journal",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1093/eurheartj/ehag099",
+      "doi": "10.1093/eurheartj/ehag099",
+      "pdfUrl": "https://academic.oup.com/eurheartj/advance-article-pdf/doi/10.1093/eurheartj/ehag099/70807454/ehag099.pdf",
+      "keywords": [
+        "Medicine",
+        "Rehabilitation",
+        "Quality of life (healthcare)",
+        "Physical therapy",
+        "Heart failure",
+        "Cardiac Health and Mental Health",
+        "Medical Practices and Rehabilitation",
+        "Cardiovascular and exercise physiology"
+      ],
+      "readTime": "19 min",
       "citedBy": 78,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.833831+00:00"
+      "_retrievedAt": "2026-12-15T10:00:35.729575+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3104,11 +3552,11 @@
         "Robot Manipulation and Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 494,
+      "citedBy": 501,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:25.942510+00:00"
+      "_retrievedAt": "2026-12-15T10:00:31.116152+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3140,7 +3588,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.835635+00:00"
+      "_retrievedAt": "2026-12-15T10:00:33.919259+00:00"
     },
     {
       "id": "openalex-26237de6c6dd",
@@ -3172,7 +3620,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.834022+00:00"
+      "_retrievedAt": "2026-12-15T10:00:33.917070+00:00"
     },
     {
       "id": "openalex-506180faa30c",
@@ -3204,7 +3652,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-14T07:47:26.835101+00:00"
+      "_retrievedAt": "2026-12-15T10:00:33.918384+00:00"
     }
   ]
 }
