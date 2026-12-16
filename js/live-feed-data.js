@@ -1,5 +1,5 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-12-15T10:00:44.016462+00:00",
+  "generatedAt": "2026-12-16T05:53:54.917191+00:00",
   "total": 114,
   "sources": [
     "RSS",
@@ -7,452 +7,836 @@ window.LIVE_FEED_DATA = {
   ],
   "papers": [
     {
-      "id": "rss-cf193cbbc26c",
+      "id": "rss-129033460b3d",
       "discipline": "clinical",
       "type": "news",
-      "title": "New data continue to show excessive smartphone use among teens and a link to poorer sleep",
+      "title": "Vibrotactile feedback is making its way into medical technology",
       "authors": "Medical Xpress",
-      "abstract": "Two studies published this fall by a national team of digital media and sleep experts illustrate with objective data that U.S. teenagers are on their smartphones for extended periods, including during sleeping hours.",
-      "date": "2026-12-15",
+      "abstract": "Vibrotactile feedback is a key technology that uses touch to convey information directly through the skin. Stimuli or signals as vibrations allow users to sense forces, movements, or conditions more intuitively and often more quickly. For aspiring surgeons, the technology can provide a more precise feel for handling surgical tools and instruments during training, long before they perform their first actual operation. In rehabilitation and therapy, patients receive sensory feedback indicating, for example, how much weight or strain they can safely place on a brace-stabilized joint. Fraunhofer IWU Dresden is involved in several research projects exploring these applications.",
+      "date": "2026-12-16",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-excessive-smartphone-teens-link-poorer.html",
+      "url": "https://medicalxpress.com/news/2026-12-vibrotactile-feedback-medical-technology.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "sleep",
-        "continue",
-        "show",
-        "excessive",
-        "smartphone",
-        "among",
-        "teens",
-        "link"
+        "feedback",
+        "technology",
+        "more",
+        "vibrotactile",
+        "they",
+        "making",
+        "medical",
+        "that"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.500762+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.243155+00:00"
     },
     {
-      "id": "rss-96c8697bbd54",
+      "id": "rss-e7afebc1f446",
       "discipline": "clinical",
       "type": "news",
-      "title": "Rabies outbreak in French Guiana highlights barriers to care in remote mining camps",
+      "title": "Tracking kidney function could help predict heart disease death",
       "authors": "Medical Xpress",
-      "abstract": "Professor Maylis Douine is a public health researcher at the Centre Hospitalier Universitaire de Guyane in French Guiana's capital, Cayenne. Her work focuses on interventional research on malaria and other infectious diseases among vulnerable populations in the Amazon.",
-      "date": "2026-12-15",
+      "abstract": "Patients whose kidney function worsens following a heart attack or episode of heart failure are more likely to die from heart disease, suggests a study published in the journal Cardiovascular Research.",
+      "date": "2026-12-16",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-rabies-outbreak-french-guiana-highlights.html",
+      "url": "https://medicalxpress.com/news/2026-12-tracking-kidney-function-heart-disease.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "french",
-        "guiana",
-        "rabies",
-        "outbreak",
-        "highlights",
-        "barriers",
-        "care",
-        "remote"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.500958+00:00"
-    },
-    {
-      "id": "rss-ba92259fcce6",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Measles cases in Kosovo hit record high as officials blame misinformation for vaccine hesitancy",
-      "authors": "Medical Xpress",
-      "abstract": "Measles cases in Kosovo surpassed 500 on Monday, a record high, as health officials blame misinformation and low vaccination rates for an epidemic in the small Balkan nation.",
-      "date": "2026-12-15",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-measles-cases-kosovo-high-blame.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "measles",
-        "cases",
-        "kosovo",
-        "record",
-        "high",
-        "officials",
-        "blame",
-        "misinformation"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.501112+00:00"
-    },
-    {
-      "id": "rss-c296a4cd1a13",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Child care settings offer potential new pathway for earlier autism detection and support",
-      "authors": "Medical Xpress",
-      "abstract": "Early detection, followed by intervention, can improve developmental outcomes for autistic children. Outside primary care, child care centers may offer an opportunity to identify developmental concerns in children because teachers and child care staff regularly observe children's activities and interactions.",
-      "date": "2026-12-15",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-child-potential-pathway-earlier-autism.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "care",
-        "child",
-        "children",
-        "offer",
-        "detection",
-        "developmental",
-        "settings",
-        "potential"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.501276+00:00"
-    },
-    {
-      "id": "rss-f91b9bc16b18",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Anorexia nervosa appears to result in long-term bone deficits",
-      "authors": "Medical Xpress",
-      "abstract": "Anorexia nervosa is a psychiatric condition characterized by a fear of weight gain and reduced calorie consumption. Those who suffer from it, or have suffered from it, are estimated to be three times more likely to die prematurely than those who have never had it.",
-      "date": "2026-12-15",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-anorexia-nervosa-result-term-bone.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "anorexia",
-        "nervosa",
-        "those",
-        "have",
-        "appears",
-        "result",
-        "long-term",
-        "bone"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.501453+00:00"
-    },
-    {
-      "id": "rss-508c8a79f4f1",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Q&A: What mRNA cancer vaccines mean for the future of cancer treatment",
-      "authors": "Medical Xpress",
-      "abstract": "Flu vaccines make headlines every fall, but this year, cancer vaccines are also in the spotlight as researchers make progress on treatments that can teach your immune system to better recognize and attack tumor cells.",
-      "date": "2026-12-15",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-qa-mrna-cancer-vaccines-future.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "cancer",
-        "vaccines",
-        "make",
-        "what",
-        "mrna",
-        "mean",
-        "future",
-        "treatment"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.501617+00:00"
-    },
-    {
-      "id": "rss-35f705c89462",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Five ways to navigate grief at Christmas, according to a memory scientist",
-      "authors": "Medical Xpress",
-      "abstract": "There is a moment every December that is guaranteed to make me cry. It happens when I least expect it. For me, the trigger is Johnny Mathis' \"When a Child Is Born,\" my stepdad's favorite Christmas song.",
-      "date": "2026-12-15",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-ways-grief-christmas-memory-scientist.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "christmas",
-        "when",
-        "five",
-        "ways",
-        "navigate",
-        "grief",
-        "according",
-        "memory"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.501764+00:00"
-    },
-    {
-      "id": "rss-8dc77f022418",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "New vaccine boosts CAR T cells in lymphoma patients, study finds",
-      "authors": "Medical Xpress",
-      "abstract": "City of Hope found that an investigational vaccine it developed stimulated renewed expansion of chimeric antigen receptor (CAR) T cells in patients with aggressive large B-cell lymphoma. The early findings suggest a potential strategy for enhancing CAR T cell activity after infusion. The two pilot studies were presented Sunday, Dec. 13, 2026, at the American Society of Hematology (ASH) Annual Meeting & Exposition in New Orleans (presentation ID 563).",
-      "date": "2026-12-15",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-vaccine-boosts-car-cells-lymphoma.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "vaccine",
-        "cells",
-        "lymphoma",
-        "patients",
-        "boosts",
-        "finds",
-        "city",
-        "hope"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.501941+00:00"
-    },
-    {
-      "id": "rss-7d199278fa80",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Informal care providers central to health systems but neglected in health policy, study finds",
-      "authors": "Medical Xpress",
-      "abstract": "Family caregivers provide more than 75% of at-home care in Canada but go largely unseen in health policies, say Simon Fraser University researchers.",
-      "date": "2026-12-15",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-central-health-neglected-policy.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "health",
-        "care",
-        "informal",
-        "providers",
-        "central",
-        "systems",
-        "neglected",
-        "policy"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.502080+00:00"
-    },
-    {
-      "id": "rss-24841f9a9c1b",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Targeted therapy leads to long-term remission in child with rare kidney cancer",
-      "authors": "Medical Xpress",
-      "abstract": "A child whose kidney cancer repeatedly returned despite chemotherapy and radiation therapy remains cancer-free seven years after beginning cancer gene–targeted treatment and two years after stopping it, according to a case report from researchers at the Johns Hopkins Sidney Kimmel Comprehensive Cancer Center and Johns Hopkins Children's Center. The findings highlight the potential of precision medicine, which uses genetic changes in a patient's cancer to guide treatment, particularly for rare cancers with limited treatment options.",
-      "date": "2026-12-15",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-therapy-term-remission-child-rare.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "cancer",
-        "treatment",
-        "targeted",
-        "therapy",
-        "child",
-        "rare",
+        "heart",
         "kidney",
-        "years"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.502300+00:00"
-    },
-    {
-      "id": "rss-2a8d32351fb4",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Getting a new smartwatch for Christmas? Researchers warn against letting fitness targets take over",
-      "authors": "Medical Xpress",
-      "abstract": "People receiving smartwatches or fitness trackers for Christmas, or planning to use them to get healthier in the new year, should think carefully about how they respond to the technology, according to new research.",
-      "date": "2026-12-15",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-smartwatch-christmas.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "christmas",
-        "fitness",
-        "getting",
-        "smartwatch",
-        "researchers",
-        "warn",
-        "against",
-        "letting"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.502463+00:00"
-    },
-    {
-      "id": "rss-ff7d0c3d7821",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "An existing drug may help researchers develop a treatment for a rare genetic disease of the nervous system",
-      "authors": "Medical Xpress",
-      "abstract": "Researchers from Tel Aviv University and the University of Vienna have uncovered how a genetic change disrupts the electrical activity of nerve cells. In a screening of approximately 1,500 existing drugs, they identified some that reduced the abnormal activity in cell experiments. The next step: testing whether the effect also occurs in a living organism.",
-      "date": "2026-12-15",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-drug-treatment-rare-genetic-disease.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "existing",
-        "researchers",
-        "genetic",
-        "university",
-        "activity",
-        "drug",
+        "function",
+        "disease",
+        "tracking",
+        "could",
         "help",
-        "develop"
+        "predict"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.502650+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.243346+00:00"
     },
     {
-      "id": "rss-b25fae6c5584",
+      "id": "rss-370fa10baaec",
       "discipline": "clinical",
       "type": "news",
-      "title": "Ibrutinib treatment slows disease progression over the long term in older patients with chronic lymphocytic leukemia",
+      "title": "FDA clears Foundayo for type 2 diabetes, adding a second GLP-1 pill option",
       "authors": "Medical Xpress",
-      "abstract": "In older patients with chronic lymphocytic leukemia (CLL), ibrutinib outperformed chemoimmunotherapy, improving progression-free survival over the long term across CLL subgroups. The findings, presented today at the 68th American Society of Hematology Annual Meeting, were the results of a 10-year follow-up of the Alliance A041702 phase 3 clinical trial led by a research team including UPMC Hillman Cancer Center director John Byrd, M.D.",
-      "date": "2026-12-15",
+      "abstract": "A once-daily pill approved for weight loss can now be used to lower blood sugar in adults with type 2 diabetes, the U.S. Food and Drug Administration (FDA) said Friday. The drug, Foundayo (orforglipron), was first approved in April for adults with obesity or adults who are overweight and have at least one weight-related health issue.",
+      "date": "2026-12-16",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-ibrutinib-treatment-disease-term-older.html",
+      "url": "https://medicalxpress.com/news/2026-12-fda-foundayo-diabetes-adding-glp.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "ibrutinib",
-        "over",
-        "long",
-        "term",
-        "older",
-        "patients",
-        "chronic",
-        "lymphocytic"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.502829+00:00"
-    },
-    {
-      "id": "rss-61828432e496",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Drug use not linked to increased mortality in patients with rheumatoid arthritis and lung cancer",
-      "authors": "Medical Xpress",
-      "abstract": "Disease-modifying antirheumatic drug (DMARD) use during the first year after lung cancer diagnosis is not associated with increased mortality among U.S. veterans with rheumatoid arthritis (RA) and lung cancer, according to a study published online Nov. 20 in Arthritis Care & Research.",
-      "date": "2026-12-15",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-drug-linked-mortality-patients-rheumatoid.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "arthritis",
-        "lung",
-        "cancer",
+        "adults",
+        "foundayo",
+        "type",
+        "diabetes",
+        "pill",
+        "approved",
         "drug",
-        "increased",
-        "mortality",
-        "rheumatoid",
-        "linked"
+        "clears"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.502986+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.243528+00:00"
+    },
+    {
+      "id": "rss-791eb842b56f",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Refined score reliably measures eczema severity on hands and feet",
+      "authors": "Medical Xpress",
+      "abstract": "A refined version of the modified Total Lesion Sign Score (mTLSS) is reliable for assessing the severity of hand and/or foot (HF) eczema, according to a study published online Dec. 4 in the British Journal of Dermatology.",
+      "date": "2026-12-16",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-refined-score-reliably-eczema-severity.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "refined",
+        "score",
+        "eczema",
+        "severity",
+        "reliably",
+        "measures",
+        "hands",
+        "feet"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.243682+00:00"
+    },
+    {
+      "id": "rss-57f65a5331dc",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Baby put on ECMO at 1 hour old is doing well at 7 weeks",
+      "authors": "Medical Xpress",
+      "abstract": "Before Áron was born, scans revealed a rare and serious condition affecting the development of his lungs. To survive, he would need extracorporeal membrane oxygenation (ECMO), a form of life support that temporarily does the work of the lungs, shortly after birth.",
+      "date": "2026-12-16",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-baby-ecmo-hour-weeks.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "ecmo",
+        "lungs",
+        "baby",
+        "hour",
+        "doing",
+        "well",
+        "weeks",
+        "before"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.243869+00:00"
+    },
+    {
+      "id": "rss-0aa2ee6b723b",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Popularity of educational TikTok videos does not guarantee deeper discussions",
+      "authors": "Medical Xpress",
+      "abstract": "Educational TikTok videos with the highest view counts do not necessarily generate the most substantive discussions about the topics they teach. A study published in the journal Discover Artificial Intelligence found that comments on the most recent videos posted by the creators analyzed showed stronger connections between seeking explanations, integrating ideas and applying knowledge than comments on their most-viewed videos.",
+      "date": "2026-12-16",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-popularity-tiktok-videos-deeper-discussions.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "videos",
+        "educational",
+        "tiktok",
+        "discussions",
+        "most",
+        "comments",
+        "popularity",
+        "does"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.244055+00:00"
+    },
+    {
+      "id": "rss-4ade04d3d718",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Genetic predisposition to depression and insomnia linked to more reported COVID-19 symptoms",
+      "authors": "Medical Xpress",
+      "abstract": "People with a higher genetic predisposition to depression, insomnia or neuroticism may experience a more severe course of both COVID-19 and other respiratory infections, according to an international study published in Genome Medicine that analyzed data from more than 78,000 Northern Europeans.",
+      "date": "2026-12-16",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-genetic-predisposition-depression-insomnia-linked.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "more",
+        "genetic",
+        "predisposition",
+        "depression",
+        "insomnia",
+        "covid-",
+        "linked",
+        "reported"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.244216+00:00"
+    },
+    {
+      "id": "rss-f7635ea7bd3a",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "The mental side of menopause needs more attention, poll of Generation X women over 50 suggests",
+      "authors": "Medical Xpress",
+      "abstract": "When the women of Generation X were young adults, menopause didn't get much public attention, aside from a few jokes on sitcoms or headlines about possible risks from treatments used at the time.",
+      "date": "2026-12-16",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-mental-side-menopause-attention-poll.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "menopause",
+        "attention",
+        "generation",
+        "women",
+        "mental",
+        "side",
+        "needs",
+        "more"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.244368+00:00"
+    },
+    {
+      "id": "rss-fdf435f07cbb",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Young people help shape an imagery-based app for managing self-harm",
+      "authors": "Medical Xpress",
+      "abstract": "Self-harm among young people is a growing concern in the UK and in many other countries. According to a survey published by NHS England, around one in four young people aged 16 to 24 in England report having self-harmed at some point in their lives, yet interventions that are both effective and acceptable to young people remain limited. A new project led by Imperial researchers takes a step toward closing that gap.",
+      "date": "2026-12-16",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-young-people-imagery-based-app.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "young",
+        "people",
+        "self-harm",
+        "england",
+        "that",
+        "help",
+        "shape",
+        "imagery-based"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.244544+00:00"
+    },
+    {
+      "id": "rss-8ef06188c0ce",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Advanced genomic profiling proves reliable in more than 90% of patients with common form of ovarian cancer",
+      "authors": "Medical Xpress",
+      "abstract": "A novel study evaluating comprehensive genomic profiling of patients with high-grade serous carcinoma, the most common and aggressive form of ovarian cancer, found reliable results in more than 90% of cases. The approach, as detailed in an article appearing in The Journal of Molecular Diagnostics, identified both established biomarkers used to guide current treatments and emerging tumor features that could support new therapeutic opportunities in the future.",
+      "date": "2026-12-16",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-advanced-genomic-profiling-reliable-patients.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "genomic",
+        "profiling",
+        "reliable",
+        "more",
+        "than",
+        "patients",
+        "common",
+        "form"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.244727+00:00"
+    },
+    {
+      "id": "rss-75498379254d",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Local anesthetics, not painkillers, can make IUD placement less painful",
+      "authors": "Medical Xpress",
+      "abstract": "Pain during the placement of intrauterine devices can be effectively eased by local anesthetics, but not by painkillers, according to two new Cochrane reviews.",
+      "date": "2026-12-16",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-local-anesthetics-painkillers-iud-placement.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "local",
+        "anesthetics",
+        "painkillers",
+        "placement",
+        "make",
+        "less",
+        "painful",
+        "pain"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.244902+00:00"
+    },
+    {
+      "id": "rss-3c0240d2d676",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Moderate-to-vigorous physical activity in childhood may help keep girls' arteries more elastic in adolescence",
+      "authors": "Medical Xpress",
+      "abstract": "Arteries naturally become stiffer with age, but premature arterial stiffening can be prevented through healthy lifestyle choices. A study conducted by the University of Eastern Finland and the University of Jyväskylä and published in Pediatric Exercise Science found that girls who engaged in more moderate-to-vigorous physical activity from childhood to adolescence had more elastic arteries in adolescence. This association was not explained by blood pressure, body fat percentage or biological age.",
+      "date": "2026-12-16",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-moderate-vigorous-physical-childhood-girls.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "arteries",
+        "more",
+        "adolescence",
+        "moderate-to-vigorous",
+        "physical",
+        "activity",
+        "childhood",
+        "girls"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.245105+00:00"
+    },
+    {
+      "id": "rss-19eaad5e68d9",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "How to connect with adolescents and their values",
+      "authors": "Medical Xpress",
+      "abstract": "With social media personalities continuing to gain influence among their followers and young people spending so much time on devices, parents might assume their teens value fame, popularity and conformity above all else.",
+      "date": "2026-12-16",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-adolescents-values.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "their",
+        "connect",
+        "adolescents",
+        "values",
+        "social",
+        "media",
+        "personalities",
+        "continuing"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.245252+00:00"
+    },
+    {
+      "id": "rss-04521c1fbb45",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "E-bike and e-scooter injury rates climb sharply among US children",
+      "authors": "Medical Xpress",
+      "abstract": "Injuries from electric bicycles and scooters among children are rising at an alarming rate. That's the main finding from our newly published research in the Journal of the American Medical Association (JAMA). Using electronic health records from six major U.S. pediatric health systems participating in PEDSnet, a national research collaborative, we examined more than 13,000 injuries involving bikes, scooters and skateboards in children under 18 between January 2023 and March 2026.",
+      "date": "2026-12-16",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-bike-scooter-injury-climb-sharply.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "children",
+        "among",
+        "injuries",
+        "scooters",
+        "health",
+        "e-bike",
+        "e-scooter",
+        "injury"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.245434+00:00"
+    },
+    {
+      "id": "rss-59aacca0955a",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "authors": "TechCrunch AI",
+      "abstract": "Muse app will be available only on iOS in India at launch",
+      "date": "2026-12-16",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "muse",
+        "india",
+        "meta",
+        "brings",
+        "after",
+        "forcing",
+        "instinct",
+        "whatsapp"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.339077+00:00"
+    },
+    {
+      "id": "rss-a85f471c3b51",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "authors": "TechCrunch AI",
+      "abstract": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "impact",
+        "allstate",
+        "finally",
+        "admits",
+        "massive",
+        "tech",
+        "outage",
+        "caused"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.339233+00:00"
+    },
+    {
+      "id": "rss-352b3b70f7bb",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "authors": "TechCrunch AI",
+      "abstract": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "goodfire",
+        "openai",
+        "safety",
+        "auditors",
+        "raises",
+        "valuation",
+        "launched",
+        "handful"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.339360+00:00"
+    },
+    {
+      "id": "rss-ae212b9ba40a",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "authors": "TechCrunch AI",
+      "abstract": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "nvidia",
+        "first",
+        "decision",
+        "latest",
+        "challenge",
+        "open",
+        "weight",
+        "while"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.339470+00:00"
+    },
+    {
+      "id": "rss-fd4a0b5fe55e",
+      "discipline": "cs",
+      "type": "news",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "authors": "TechCrunch AI",
+      "abstract": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "kind",
+        "cyberattack",
+        "targeting",
+        "coding",
+        "agents",
+        "virus",
+        "works",
+        "altering"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.339568+00:00"
+    },
+    {
+      "id": "rss-149b6406ef26",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "authors": "TechCrunch AI",
+      "abstract": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "will",
+        "robot",
+        "homes",
+        "faster",
+        "that",
+        "cuter",
+        "physical",
+        "tuesday"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.339666+00:00"
+    },
+    {
+      "id": "rss-f99478f4b899",
+      "discipline": "cs",
+      "type": "news",
+      "title": "AI agents are running into a busywork problem",
+      "authors": "TechCrunch AI",
+      "abstract": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "agents",
+        "running",
+        "busywork",
+        "problem",
+        "agent",
+        "swarms",
+        "have",
+        "accomplished"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.339766+00:00"
+    },
+    {
+      "id": "rss-eff34eade974",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "authors": "TechCrunch AI",
+      "abstract": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "nvidia",
+        "shipments",
+        "china",
+        "chips",
+        "reportedly",
+        "pauses",
+        "chip",
+        "pausing"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.339899+00:00"
+    },
+    {
+      "id": "rss-3af62a37a911",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "authors": "TechCrunch AI",
+      "abstract": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "million",
+        "freebuff",
+        "raises",
+        "bets",
+        "free",
+        "tools",
+        "combinator-backed",
+        "startup"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.339993+00:00"
+    },
+    {
+      "id": "rss-19a416cba022",
+      "discipline": "cs",
+      "type": "news",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "authors": "TechCrunch AI",
+      "abstract": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "whatsapp",
+        "allow",
+        "agents",
+        "orders",
+        "other",
+        "after",
+        "blocked",
+        "instinct"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.340095+00:00"
+    },
+    {
+      "id": "rss-c36914d52413",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "authors": "TechCrunch AI",
+      "abstract": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "claude",
+        "lets",
+        "create",
+        "widgets",
+        "android",
+        "company",
+        "says",
+        "users"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.340183+00:00"
+    },
+    {
+      "id": "rss-fb8cf406f124",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "authors": "TechCrunch AI",
+      "abstract": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "neuralwatt",
+        "says",
+        "inference",
+        "without",
+        "power",
+        "double",
+        "capacity",
+        "plants"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.340291+00:00"
     },
     {
       "id": "rss-530cf853404c",
@@ -484,7 +868,103 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.553883+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.340396+00:00"
+    },
+    {
+      "id": "rss-cb4a75ce97ee",
+      "discipline": "geo",
+      "type": "news",
+      "title": "Dive into the most loved marine content from 2026",
+      "authors": "NOAA News",
+      "abstract": "Dive into the most loved marine content from 2026 Sea lions swim underwater. Credit: NOAA Fisheries/David Huff (Image credit: NOAA Fisheries/David Huff) Download Image December 15, 2026 0 Off",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "NOAA News",
+      "source": "NOAA News",
+      "sourceApi": "RSS",
+      "url": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "dive",
+        "most",
+        "loved",
+        "marine",
+        "content",
+        "credit",
+        "noaa",
+        "fisheries"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.660224+00:00"
+    },
+    {
+      "id": "rss-3ba4d3d6f899",
+      "discipline": "geo",
+      "type": "news",
+      "title": "Festive fisheries holiday cards",
+      "authors": "NOAA News",
+      "abstract": "Festive fisheries holiday cards (Image credit: NOAA Fisheries) Download Image December 15, 2026 0 Off",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "NOAA News",
+      "source": "NOAA News",
+      "sourceApi": "RSS",
+      "url": "https://www.noaa.gov/stories/shell-ebrate-holidays-with-festive-fisheries-cards-ext",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "fisheries",
+        "festive",
+        "holiday",
+        "cards",
+        "image",
+        "credit",
+        "noaa",
+        "download"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.660356+00:00"
+    },
+    {
+      "id": "rss-cd07239d90af",
+      "discipline": "geo",
+      "type": "news",
+      "title": "NOAA academic partnership program honors the legacy of Congressman José E. Serrano",
+      "authors": "NOAA News",
+      "abstract": "NOAA academic partnership program honors the legacy of Congressman José E. Serrano The university campuses of the four lead Cooperative Science Center institutions. Clockwise from the top left: University of Maryland Eastern Shore, City College of the City University of New York, Florida A&M University, Howard University. (Image credit: Courtesy of the Cooperative Science Centers) Download Image December 15, 2026 Congressman José E. Serrano passed away on December 14, 2026. He was 83 years old. Congressman Serrano devoted his career in local, state, and federal politics to supporting education, economic prosperity, and environmental restoration. In 2019, after announcing his intention to retire, Congress renamed NOAA’s Educational Partnership Program with Minority Serving Institutions in his honor, citing his support for increasing participation in the sciences. The José E. Serrano Ed...",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "NOAA News",
+      "source": "NOAA News",
+      "sourceApi": "RSS",
+      "url": "https://www.noaa.gov/office-education/epp-msi/news/noaa-academic-partnership-program-honors-legacy-of-congressman-jos-e-serrano",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "serrano",
+        "university",
+        "congressman",
+        "noaa",
+        "partnership",
+        "program",
+        "academic",
+        "honors"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:54.660694+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -516,7 +996,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.918632+00:00"
+      "_retrievedAt": "2026-12-16T05:53:49.580964+00:00"
     },
     {
       "id": "rss-e1167a6518d8",
@@ -548,135 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.554020+00:00"
-    },
-    {
-      "id": "rss-d3004e169e4c",
-      "discipline": "cs",
-      "type": "news",
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "authors": "TechCrunch AI",
-      "abstract": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "date": "2026-12-14",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "openai",
-        "skydive",
-        "computer",
-        "offers",
-        "high-speed",
-        "voice-controlled",
-        "allows",
-        "control"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.554135+00:00"
-    },
-    {
-      "id": "rss-d16713fb9f92",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "authors": "TechCrunch AI",
-      "abstract": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "date": "2026-12-14",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "apple",
-        "says",
-        "siri",
-        "recap",
-        "live",
-        "rewind",
-        "ship",
-        "latest"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.554259+00:00"
-    },
-    {
-      "id": "rss-030adc72d4a8",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "authors": "TechCrunch AI",
-      "abstract": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-      "date": "2026-12-14",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "chips",
-        "kara",
-        "raises",
-        "cool",
-        "lab-grown",
-        "diamonds",
-        "cooling",
-        "become"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.554377+00:00"
-    },
-    {
-      "id": "rss-586f308a7ea4",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "authors": "TechCrunch AI",
-      "abstract": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "date": "2026-12-14",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "google",
-        "gemini",
-        "agent",
-        "takes",
-        "muse",
-        "instinct",
-        "making",
-        "available"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.554482+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.340486+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -708,263 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.695161+00:00"
-    },
-    {
-      "id": "rss-a3baf7d18e99",
-      "discipline": "cs",
-      "type": "news",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "authors": "TechCrunch AI",
-      "abstract": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "date": "2026-12-13",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "apple",
-        "could",
-        "launch",
-        "smart",
-        "glasses",
-        "many",
-        "iphones",
-        "will"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.554576+00:00"
-    },
-    {
-      "id": "rss-d0237f648095",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Claude users’ biggest request is AI safety",
-      "authors": "TechCrunch AI",
-      "abstract": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "date": "2026-12-13",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "claude",
-        "users",
-        "biggest",
-        "request",
-        "safety",
-        "anthropic",
-        "asked",
-        "code"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.554674+00:00"
-    },
-    {
-      "id": "rss-b5cfd9801473",
-      "discipline": "cs",
-      "type": "news",
-      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-      "authors": "TechCrunch AI",
-      "abstract": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "date": "2026-12-13",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "that",
-        "there",
-        "more",
-        "viking",
-        "slop",
-        "circulating",
-        "internet",
-        "these"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.554774+00:00"
-    },
-    {
-      "id": "rss-0b2c0453dace",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "authors": "TechCrunch AI",
-      "abstract": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "date": "2026-12-13",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "researchers",
-        "that",
-        "cyberattacks",
-        "found",
-        "video",
-        "games",
-        "like",
-        "tetris"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.554869+00:00"
-    },
-    {
-      "id": "rss-1b7fbcd11328",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Google may have paused its work with data-labeling startup Mercor",
-      "authors": "TechCrunch AI",
-      "abstract": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "mercor",
-        "google",
-        "have",
-        "paused",
-        "work",
-        "data-labeling",
-        "startup",
-        "news"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.554958+00:00"
-    },
-    {
-      "id": "rss-a88e1acfd160",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "authors": "TechCrunch AI",
-      "abstract": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "safety",
-        "anthropic",
-        "former",
-        "ex-openai",
-        "insiders",
-        "turn",
-        "lawmakers",
-        "rein"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.555065+00:00"
-    },
-    {
-      "id": "rss-4735a0b53049",
-      "discipline": "cs",
-      "type": "news",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "authors": "TechCrunch AI",
-      "abstract": "OpenAI reportedly missed most of its revenue targets in November.",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "openai",
-        "reportedly",
-        "revenue",
-        "sees",
-        "major",
-        "slowdown",
-        "missed",
-        "most"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.555147+00:00"
-    },
-    {
-      "id": "rss-dd012dbcfcf5",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "authors": "TechCrunch AI",
-      "abstract": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "date": "2026-12-12",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "delivery",
-        "zoox",
-        "co-founder",
-        "newest",
-        "project",
-        "shape-shifting",
-        "robot",
-        "hyprlabs"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.555248+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.451986+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -996,7 +1092,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.695289+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.452115+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1028,7 +1124,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.695434+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.452244+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1060,7 +1156,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.695544+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.452353+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1092,7 +1188,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.695652+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.452464+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1124,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.695756+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.452571+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1156,7 +1252,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.695861+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.452673+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1188,7 +1284,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.695973+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.452798+00:00"
     },
     {
       "id": "rss-785078406fd5",
@@ -1220,7 +1316,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.696080+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.452915+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1252,7 +1348,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.919481+00:00"
+      "_retrievedAt": "2026-12-16T05:53:49.581812+00:00"
     },
     {
       "id": "rss-fda4a4e353f4",
@@ -1284,7 +1380,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.696188+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.453028+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1316,7 +1412,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.844354+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.660886+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1348,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.844561+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.661061+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1380,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.844731+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.661224+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1412,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.068455+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.746222+00:00"
     },
     {
       "id": "rss-0521656ebbeb",
@@ -1444,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.696293+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.453137+00:00"
     },
     {
       "id": "rss-abd6d7e4fb51",
@@ -1476,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.696419+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.453246+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1508,7 +1604,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.845162+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.661650+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1540,7 +1636,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.845404+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.661903+00:00"
     },
     {
       "id": "rss-c420932bef02",
@@ -1572,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.696526+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.453348+00:00"
     },
     {
       "id": "rss-09ead2eea28d",
@@ -1604,7 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.696636+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.453460+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -1636,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:35.730821+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.168945+00:00"
     },
     {
       "id": "openalex-b11d43e8145b",
@@ -1668,7 +1764,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:35.732746+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.170930+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1700,7 +1796,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.845808+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.662309+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1732,103 +1828,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.846620+00:00"
-    },
-    {
-      "id": "rss-8f43ebd24f86",
-      "discipline": "geo",
-      "type": "news",
-      "title": "ProTechnology Innovation Showcase: From the surface of the sun to the depths of the ocean\" – Use Cases in the Display and Communication of Complex NOAA Scientific Data",
-      "authors": "NOAA News",
-      "abstract": "ProTechnology Innovation Showcase: From the surface of the sun to the depths of the ocean\" – Use Cases in the Display and Communication of Complex NOAA Scientific Data November 23, 2026 A very successful ProTechnology Innovation Showcase was held on November 18, 2026, featuring “Use Cases in the Display and Communication of Complex NOAA Scientific Data”. We had over 200 attendees and featured presentations from six different ProTech Prime vendors and their teams. Please find a copy of their presentations here offsite link . We plan to hold future ProTechnology Innovation Showcases regularly, covering a variety of topics. For the latest updates, please visit our news and events page: news and events page . We value your input! If you have suggestions for a topic for our next event or wish to provide feedback on this gathering, please share your thoughts by completing this Google form:...",
-      "date": "2026-11-23",
-      "year": 2026,
-      "journal": "NOAA News",
-      "source": "NOAA News",
-      "sourceApi": "RSS",
-      "url": "https://www.noaa.gov/acquisition-grants/protech/news/protechnology-innovation-showcase-from-surface-of-sun-to-depths-of-ocean-use-cases-in-display-and",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "protechnology",
-        "innovation",
-        "showcase",
-        "cases",
-        "display",
-        "communication",
-        "complex",
-        "noaa"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.846917+00:00"
-    },
-    {
-      "id": "rss-1be0c8be1e90",
-      "discipline": "geo",
-      "type": "news",
-      "title": "Move over, turkey: Add some seafood dishes to your Thanksgiving table",
-      "authors": "NOAA News",
-      "abstract": "Move over, turkey: Add some seafood dishes to your Thanksgiving table Perhaps some baked oysters and other easy seafood dishes can become part of your Thanksgiving tradition? (Image credit: Heather Soulen/NOAA Fisheries) Download Image November 23, 2026 Fisheries sustainable seafood fish holidays 0 Off",
-      "date": "2026-11-23",
-      "year": 2026,
-      "journal": "NOAA News",
-      "source": "NOAA News",
-      "sourceApi": "RSS",
-      "url": "https://www.noaa.gov/stories/move-over-turkey-weve-got-seafood-dishes-to-add-to-your-thanksgiving-table",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "seafood",
-        "some",
-        "dishes",
-        "your",
-        "thanksgiving",
-        "move",
-        "over",
-        "turkey"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.847064+00:00"
-    },
-    {
-      "id": "rss-14aaaf5d0ed3",
-      "discipline": "geo",
-      "type": "news",
-      "title": "Charting the course on recreational fishing data: A message from NOAA's Laura Grimm",
-      "authors": "NOAA News",
-      "abstract": "Charting the course on recreational fishing data: A message from NOAA's Laura Grimm People recreational fishing from a small ocean boat in Florida Keys National Marine Sanctuary. (Image credit: NOAA) Download Image November 20, 2026 Fisheries NOAA leadership recreational fishing economic data 0 Off",
-      "date": "2026-11-20",
-      "year": 2026,
-      "journal": "NOAA News",
-      "source": "NOAA News",
-      "sourceApi": "RSS",
-      "url": "https://www.noaa.gov/stories/charting-course-on-recreational-fishing-data-message-from-noaas-laura-grimm",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "recreational",
-        "fishing",
-        "noaa",
-        "charting",
-        "course",
-        "message",
-        "laura",
-        "grimm"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:43.847210+00:00"
+      "_retrievedAt": "2026-12-16T05:53:54.663135+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1860,7 +1860,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.069488+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.747275+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1892,7 +1892,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.115649+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.922710+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -1924,7 +1924,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.919741+00:00"
+      "_retrievedAt": "2026-12-16T05:53:49.582064+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -1956,7 +1956,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.918840+00:00"
+      "_retrievedAt": "2026-12-16T05:53:49.581171+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -1988,7 +1988,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.068748+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.746522+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2020,7 +2020,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.116394+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.923507+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2052,7 +2052,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.919047+00:00"
+      "_retrievedAt": "2026-12-16T05:53:49.581380+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -2084,7 +2084,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 76.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.070612+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.748427+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2116,7 +2116,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.117308+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.924492+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2148,7 +2148,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.917572+00:00"
+      "_retrievedAt": "2026-12-16T05:53:49.580166+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2180,7 +2180,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:35.731545+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.169684+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2212,7 +2212,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:35.732439+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.170606+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2244,7 +2244,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.069257+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.747050+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2276,7 +2276,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:35.731019+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.169150+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2308,7 +2308,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.070076+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.747880+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2340,7 +2340,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.067355+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.745081+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2372,7 +2372,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.114664+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.921702+00:00"
+    },
+    {
+      "id": "openalex-74802ffaa54f",
+      "discipline": "bio",
+      "type": "paper",
+      "title": "SPARCS enables scalable recovery of complex image-based phenotypes for genetic screening",
+      "authors": "Niklas Arndt Schmacke, Sophia Clara Mädler, Georg Wallmann, Andreas Metousis, Varvara Varlamova, Sophia Steigerwald",
+      "abstract": "Forward genetic screening links genotype to phenotype by introducing random genetic perturbations and identifying phenotype-altering mutations. Although genome-scale screens are routine for simple phenotypes in cultured cells, extending them to complex image-based phenotypes remains challenging. Here, we present spatially resolved CRISPR screening (SPARCS), a microscopy-based platform for forward genetic screening on single-cell images. SPARCS physically isolates mutants in situ by automated laser microdissection, enabling image-based screening at unprecedented scale with multimodal hit phenotyping. We demonstrate SPARCS in genome-wide CRISPR knockout screens of autophagosome formation and activation of the immune sensor STING across 70 million cells. Via machine learning-based image analysis, SPARCS recovered most macroautophagy genes and identified GPHR as a pH-dependent regulator o...",
+      "date": "2026-10-01",
+      "year": 2026,
+      "journal": "Cell",
+      "source": "Cell",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1016/j.cell.2026.09.021",
+      "doi": "10.1016/j.cell.2026.09.021",
+      "pdfUrl": "https://doi.org/10.1016/j.cell.2026.09.021",
+      "keywords": [
+        "Biology",
+        "Phenotype",
+        "Genetic screen",
+        "CRISPR",
+        "Computational biology",
+        "CRISPR and Genetic Engineering",
+        "Cell Image Analysis Techniques",
+        "interferon and immune responses"
+      ],
+      "readTime": "1 min",
+      "citedBy": 18,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-16T05:53:49.582266+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2404,7 +2436,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:35.732651+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.170833+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2436,7 +2468,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.068145+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.745901+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2468,7 +2500,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.114934+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.921999+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2500,7 +2532,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.115895+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.923002+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2532,7 +2564,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.116863+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.924024+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2564,7 +2596,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.117100+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.924270+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2596,7 +2628,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.117525+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.924711+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2628,7 +2660,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.117757+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.924966+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2660,7 +2692,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.118214+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.925446+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2692,7 +2724,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.917842+00:00"
+      "_retrievedAt": "2026-12-16T05:53:49.580436+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2724,7 +2756,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.066691+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.744353+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2756,7 +2788,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.066923+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.744597+00:00"
     },
     {
       "id": "openalex-be9ca80f43dd",
@@ -2788,7 +2820,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.070296+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.748111+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2820,7 +2852,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.916338+00:00"
+      "_retrievedAt": "2026-12-16T05:53:49.578947+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2852,7 +2884,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:35.730062+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.168183+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -2884,7 +2916,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.918129+00:00"
+      "_retrievedAt": "2026-12-16T05:53:49.580712+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -2916,7 +2948,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:35.730603+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.168707+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -2948,7 +2980,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.067619+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.745339+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -2980,7 +3012,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.916626+00:00"
+      "_retrievedAt": "2026-12-16T05:53:49.579219+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3012,7 +3044,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.067157+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.744857+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3044,7 +3076,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.069832+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.747612+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3076,7 +3108,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:35.732218+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.170391+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3108,7 +3140,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.917304+00:00"
+      "_retrievedAt": "2026-12-16T05:53:49.579906+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3140,7 +3172,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.116664+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.923803+00:00"
     },
     {
       "id": "openalex-ee7054085a86",
@@ -3172,7 +3204,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.117986+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.925203+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3204,7 +3236,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.118421+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.925627+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3236,7 +3268,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.916072+00:00"
+      "_retrievedAt": "2026-12-16T05:53:49.578668+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3268,7 +3300,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:35.731295+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.169439+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3300,7 +3332,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:35.732019+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.170185+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3332,7 +3364,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.067826+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.745556+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3364,7 +3396,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:38.069024+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.746808+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3396,7 +3428,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:35.730396+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.168500+00:00"
     },
     {
       "id": "openalex-4e0ac9f277d3",
@@ -3428,7 +3460,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.115281+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.922362+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3460,7 +3492,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.916837+00:00"
+      "_retrievedAt": "2026-12-16T05:53:49.579428+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3492,7 +3524,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:35.726895+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.165032+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3524,7 +3556,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:35.729575+00:00"
+      "_retrievedAt": "2026-12-16T05:53:50.167682+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3556,7 +3588,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:31.116152+00:00"
+      "_retrievedAt": "2026-12-16T05:53:48.923272+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3588,7 +3620,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.919259+00:00"
+      "_retrievedAt": "2026-12-16T05:53:49.581594+00:00"
     },
     {
       "id": "openalex-26237de6c6dd",
@@ -3620,39 +3652,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.917070+00:00"
-    },
-    {
-      "id": "openalex-506180faa30c",
-      "discipline": "bio",
-      "type": "paper",
-      "title": "The combination of morphogenic regulators BABY BOOM and GRF ‐ GIF improves maize transformation efficiency and promotes leaf regeneration",
-      "authors": "Zongliang Chen, Jiaqi Zhou, Mary Galli, Sessen Daniel Iohannes, Theresa Clark, Juan Manuel Debernardi",
-      "abstract": "Transformation is an indispensable tool for plant genetics and functional genomics. Although stable transformation in maize is no longer a major obstacle, there remains a need for accessible and efficient methods for academic laboratories. Here, we present the GGB system, a rapid and efficient approach optimized for immature embryo transformation in B104 and other maize lines. This system combines two distinct morphogenetic regulators, the wheat GRF4-GIF1 chimera and the maize BABY BOOM (BBM) transcription factor (hence the name \"GGB\") with a modified QuickCorn protocol, enabling regeneration of transformed maize plantlets in c. 2 months with an efficiency 7-fold higher than when compared to either morphogenic factor used in isolation. Expression of both regulators did not significantly affect development, eliminating the need to excise them after regeneration. However, transmission o...",
-      "date": "2026-08-17",
-      "year": 2026,
-      "journal": "New Phytologist",
-      "source": "New Phytologist",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1111/nph.71508",
-      "doi": "10.1111/nph.71508",
-      "pdfUrl": "https://doi.org/10.1111/nph.71508",
-      "keywords": [
-        "Biology",
-        "Somatic embryogenesis",
-        "Transformation (genetics)",
-        "Regeneration (biology)",
-        "Cell biology",
-        "Plant tissue culture and regeneration",
-        "Plant Molecular Biology Research",
-        "Genetically Modified Organisms Research"
-      ],
-      "readTime": "1 min",
-      "citedBy": 36,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-15T10:00:33.918384+00:00"
+      "_retrievedAt": "2026-12-16T05:53:49.579661+00:00"
     }
   ]
 };
