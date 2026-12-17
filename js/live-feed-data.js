@@ -1,11 +1,363 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-12-17T05:45:01.130897+00:00",
+  "generatedAt": "2026-12-17T12:55:13.745461+00:00",
   "total": 114,
   "sources": [
     "RSS",
     "OpenAlex"
   ],
   "papers": [
+    {
+      "id": "rss-2c629f70aadb",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Weight loss success takes more than medication, study finds",
+      "authors": "Medical Xpress",
+      "abstract": "New research from the University of California, Irvine, suggests that successful weight loss involves much more than taking medication. Patients who actively participate in their treatment, build trusting relationships with health care providers and feel confident in their ability to make lifestyle changes are more likely to lose weight and be satisfied with their care.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-weight-loss-success-medication.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "weight",
+        "more",
+        "their",
+        "loss",
+        "than",
+        "medication",
+        "care",
+        "success"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T12:55:13.074283+00:00"
+    },
+    {
+      "id": "rss-3824531897c2",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Sauna bathing has positive effects on lipid metabolism",
+      "authors": "Medical Xpress",
+      "abstract": "Just 30 minutes of sauna bathing can bring about positive changes in lipid metabolism, a new study led by the University of Eastern Finland shows. For instance, sauna bathing combined with regular exercise lowered LDL cholesterol more than exercise alone did. The findings were published in Mayo Clinic Proceedings.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-sauna-positive-effects-lipid-metabolism.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "sauna",
+        "bathing",
+        "positive",
+        "lipid",
+        "metabolism",
+        "exercise",
+        "effects",
+        "just"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T12:55:13.074494+00:00"
+    },
+    {
+      "id": "rss-dcc6cd93565b",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Improving digital health access for better cardiac care",
+      "authors": "Medical Xpress",
+      "abstract": "New technology such as fitness wearables, telehealth visits and remote real-time health monitoring could soon make high-quality cardiovascular care available to more Americans, regardless of how close they live to the nearest specialist.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-digital-health-access-cardiac.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "health",
+        "care",
+        "improving",
+        "digital",
+        "access",
+        "better",
+        "cardiac",
+        "technology"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T12:55:13.074658+00:00"
+    },
+    {
+      "id": "rss-a910345764d8",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "New estimates clarify the risk of placental abruption in a second pregnancy",
+      "authors": "Medical Xpress",
+      "abstract": "A study by Emily Rosenfeld, an instructor in the Division of Maternal Fetal Medicine and Biostatistics and Epidemiology in the Department of Obstetrics, Gynecology, and Reproductive Sciences at Rutgers Robert Wood Johnson Medical School, titled \"Modifiable Risk Factors of Recurrent Placental Abruption,\" has been published in JAMA Network Open.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-placental-abruption-pregnancy.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "risk",
+        "placental",
+        "abruption",
+        "estimates",
+        "clarify",
+        "second",
+        "pregnancy",
+        "emily"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T12:55:13.074831+00:00"
+    },
+    {
+      "id": "rss-ef013bc9e29e",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Teens who experience online victimization are 4 times as likely to have self-harmed, new study finds",
+      "authors": "Medical Xpress",
+      "abstract": "Four in 10 teenagers face online victimization, according to new research led by City St George's, University of London. The study is published in the journal European Child & Adolescent Psychiatry.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-teens-online-victimization.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "online",
+        "victimization",
+        "teens",
+        "experience",
+        "times",
+        "likely",
+        "have",
+        "self-harmed"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T12:55:13.074993+00:00"
+    },
+    {
+      "id": "rss-06477db18439",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Four-drug treatment reduces risk of myeloma progression or death, clinical trial finds",
+      "authors": "Medical Xpress",
+      "abstract": "For patients with multiple myeloma, getting cancer under control is only part of the challenge. Keeping it from returning is just as important. Now, researchers at Sylvester Comprehensive Cancer Center, part of the University of Miami Miller School of Medicine, have found that adding a fourth drug to an established treatment combination can help patients achieve deeper responses and remain free of disease progression longer.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-drug-treatment-myeloma-death-clinical.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "treatment",
+        "myeloma",
+        "progression",
+        "patients",
+        "cancer",
+        "part",
+        "four-drug",
+        "reduces"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T12:55:13.075198+00:00"
+    },
+    {
+      "id": "rss-eae93b6e92b6",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "What nearly 50,000 women reveal about the limits of exercise advice",
+      "authors": "Medical Xpress",
+      "abstract": "In the spring and summer of 2015, thousands of older women across the United States began receiving materials in the mail. There were newsletters with suggestions for becoming more active, guides to exercising at home, resistance bands and pedometers. Monthly automated phone calls offered encouragement. The women were urged to walk a little more, spend less time sitting and build strength where they could.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-women-reveal-limits-advice.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "women",
+        "were",
+        "more",
+        "what",
+        "nearly",
+        "reveal",
+        "about",
+        "limits"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T12:55:13.075378+00:00"
+    },
+    {
+      "id": "rss-9fef16432099",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "With measles spreading, do you need a booster shot?",
+      "authors": "Medical Xpress",
+      "abstract": "Now that measles is officially back in the U.S., some Americans are asking: Do adults need a booster shot?",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-measles-booster-shot.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "measles",
+        "need",
+        "booster",
+        "shot",
+        "spreading",
+        "that",
+        "officially",
+        "back"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T12:55:13.075517+00:00"
+    },
+    {
+      "id": "rss-8e12760ce4ba",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Neuroimaging study suggests children's brains become more individualized as they age",
+      "authors": "Medical Xpress",
+      "abstract": "A study led by the University of California San Diego offers a new way to understand how the brain develops in children and reports a surprising finding: Children's functional brain networks were more similar to one another than adults' networks were. The research suggests that brains develop more on an individual basis as people get older.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-neuroimaging-children-brains-individualized-age.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "children",
+        "more",
+        "suggests",
+        "brains",
+        "brain",
+        "networks",
+        "were",
+        "neuroimaging"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T12:55:13.075691+00:00"
+    },
+    {
+      "id": "rss-52b59e88496c",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "New stroke guideline calls for faster diagnosis, coordinated treatment of bleeding strokes",
+      "authors": "Medical Xpress",
+      "abstract": "When bleeding occurs in brain tissue, rapid diagnosis and coordinated care can be critical to limiting further damage and improving the chance of recovery. A new guideline from the American Stroke Association, a division of the American Heart Association, recommends standardized hospital protocols, targeted blood pressure treatment and other updated approaches for treating adults with intracerebral hemorrhage, a life-threatening type of stroke. The guideline is published in Stroke.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-guideline-faster-diagnosis-treatment.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "stroke",
+        "guideline",
+        "diagnosis",
+        "coordinated",
+        "treatment",
+        "bleeding",
+        "american",
+        "association"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T12:55:13.075881+00:00"
+    },
+    {
+      "id": "rss-45f44699458b",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "3D model points to an enzyme that may help glioblastoma cells become more aggressive",
+      "authors": "Medical Xpress",
+      "abstract": "Researchers from the Keck School of Medicine of USC have developed a new 3D gel culture system to grow and study a more invasive and treatment-resistant subtype of glioblastoma, an aggressive brain cancer. The 3D culture allowed researchers to observe, in a way not possible with traditional lab cultures, how this glioblastoma subtype develops, forms networks and interacts with other cells. This led them to identify an enzyme that helps the cancer grow and survive.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-3d-enzyme-glioblastoma-cells-aggressive.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "glioblastoma",
+        "enzyme",
+        "that",
+        "cells",
+        "more",
+        "aggressive",
+        "researchers",
+        "culture"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T12:55:13.076099+00:00"
+    },
     {
       "id": "rss-6bc6a89a81da",
       "discipline": "clinical",
@@ -36,7 +388,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.399962+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.076272+00:00"
     },
     {
       "id": "rss-b2d18aa5497b",
@@ -68,7 +420,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.400144+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.076491+00:00"
     },
     {
       "id": "rss-89420f5dfca2",
@@ -100,359 +452,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.400246+00:00"
-    },
-    {
-      "id": "rss-235cc0af0b12",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Young adults face unique survivorship needs after stem cell transplantation",
-      "authors": "Medical Xpress",
-      "abstract": "Young adults are often making decisions about their futures—pursuing an education, advancing their careers, building relationships or starting families—when a cancer diagnosis disrupts those plans. For those who undergo a stem cell transplant, treatment can be especially demanding, often requiring extended hospital stays, frequent appointments and months of recovery.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-young-adults-unique-survivorship-stem.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "young",
-        "adults",
-        "stem",
-        "cell",
-        "often",
-        "their",
-        "those",
-        "face"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.400387+00:00"
-    },
-    {
-      "id": "rss-7b85e3e46a1e",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Single-cell, multi-omic method reveals how brain cells change with age",
-      "authors": "Medical Xpress",
-      "abstract": "As the brain ages, neurons become less effective at building new connections, communication between cells slows down and inflammation increases. Yet when scientists studied the messenger RNA (mRNA) inside aging neurons, they found surprisingly modest differences between young and old cells. A new study explains the discrepancy: Aging brain cells often change their production of proteins even when mRNA levels remain steady.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-cell-multi-omic-method-reveals.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "cells",
-        "brain",
-        "change",
-        "neurons",
-        "when",
-        "mrna",
-        "aging",
-        "single-cell"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.400550+00:00"
-    },
-    {
-      "id": "rss-fc5bc7d07c42",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Parents should 'think twice' about AI companion toys for kids this Christmas",
-      "authors": "Medical Xpress",
-      "abstract": "Parents should think twice before buying a chatty AI companion toy for their kids this Christmas, warns an expert in the Christmas issue of The BMJ. Robert Hughes at the London School of Hygiene and Tropical Medicine says these soft and cuddly robots will never tire or lose their temper, and they promise to learn exactly what to say to soothe a crying child. Yet beneath this frictionless caregiving lie profound developmental risks.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-parents-ai-companion-toys-kids.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "this",
-        "christmas",
-        "parents",
-        "should",
-        "think",
-        "twice",
-        "companion",
-        "kids"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.400737+00:00"
-    },
-    {
-      "id": "rss-bce577a1093d",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "England's health atlas links more than 1,000 conditions to higher risk of COVID-19 death",
-      "authors": "Medical Xpress",
-      "abstract": "A team of data scientists, NHS doctors and patients, led by University College London (UCL), has mapped how thousands of pre-existing diseases shaped people's risk of COVID-19, drawing on data from the entire population of England.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-england-health-atlas-links-conditions.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "england",
-        "risk",
-        "covid-",
-        "health",
-        "atlas",
-        "links",
-        "more",
-        "than"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.400873+00:00"
-    },
-    {
-      "id": "rss-81fc114af910",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Is this the last Christmas together?",
-      "authors": "Medical Xpress",
-      "abstract": "As loved ones gather around the table this Christmas, palliative care doctor Matthew Doré reflects on the chances of everyone returning next year.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-christmas.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "this",
-        "christmas",
-        "last",
-        "together",
-        "loved",
-        "ones",
-        "gather",
-        "around"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.400979+00:00"
-    },
-    {
-      "id": "rss-9c6ed2bd2030",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Study finds commonly used ICU flu treatment ineffective",
-      "authors": "Medical Xpress",
-      "abstract": "A major international study led by researchers from Monash University has uncovered serious safety concerns over a common flu medication when used for critically ill patients. Oseltamivir, an antiviral medication commonly known by the brand name Tamiflu, has been used across the world for decades to treat critically ill patients with influenza, despite a lack of evidence around its safety for this patient cohort.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-commonly-icu-flu-treatment-ineffective.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "used",
-        "commonly",
-        "safety",
-        "medication",
-        "critically",
-        "patients",
-        "finds",
-        "treatment"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.401103+00:00"
-    },
-    {
-      "id": "rss-75ca6d2fafb5",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "FIFA rules highlight repeatedly missed signs of concussion in 'Home Alone' bandits",
-      "authors": "Medical Xpress",
-      "abstract": "Harry and Marv, the so-called Wet Bandits in the 1990 film \"Home Alone,\" showed multiple visible signs of suspected concussion under FIFA guidelines after blows to the head, but opportunities for clinical assessment and removal from criminal activity were repeatedly missed, finds a study in the Christmas issue of The BMJ.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-fifa-highlight-concussion-home-bandits.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "fifa",
-        "repeatedly",
-        "missed",
-        "signs",
-        "concussion",
-        "home",
-        "alone",
-        "bandits"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.401220+00:00"
-    },
-    {
-      "id": "rss-60f638f72eb4",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "How accurate is Santa's annual classification of children?",
-      "authors": "Medical Xpress",
-      "abstract": "Santa's annual classification of children into \"naughty\" or \"nice\" reproduces three statistical errors that recur throughout medical research, says a team of UK experts in the Christmas issue of The BMJ.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-accurate-santa-annual-classification-children.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "santa",
-        "annual",
-        "classification",
-        "children",
-        "accurate",
-        "naughty",
-        "nice",
-        "reproduces"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.401322+00:00"
-    },
-    {
-      "id": "rss-317798e3569f",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Overlooked molecule may help regulate fat metabolism in the liver",
-      "authors": "Medical Xpress",
-      "abstract": "Our cells turn nutrients into energy with assistance from enzymes called sirtuins. Sirtuins—widely studied for their roles in metabolism and aging—use a molecule known as NAD⁺ to carry out their biological functions. Yet scientists know little about the molecular byproducts generated when sirtuins break down NAD⁺.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-overlooked-molecule-fat-metabolism-liver.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "sirtuins",
-        "molecule",
-        "metabolism",
-        "their",
-        "overlooked",
-        "help",
-        "regulate",
-        "liver"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.401448+00:00"
-    },
-    {
-      "id": "rss-a41e4ec3c22a",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Drinking outdoors this winter? Why feeling warmer after alcohol can be misleading (and potentially dangerous)",
-      "authors": "Medical Xpress",
-      "abstract": "Imagine settling into your seat at an outdoor hockey game. You have a winter coat, gloves and a beer. By the first intermission, the cold bothers you less than it did before you started drinking. Your friends are heading inside to warm up. Would you stay in your seat for another period?",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-outdoors-winter-warmer-alcohol-potentially.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "your",
-        "drinking",
-        "winter",
-        "seat",
-        "outdoors",
-        "this",
-        "feeling",
-        "warmer"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.401578+00:00"
-    },
-    {
-      "id": "rss-f4a0a7a95a0e",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Illinois becomes first state to shield biomarker data from discrimination",
-      "authors": "Medical Xpress",
-      "abstract": "A law that makes Illinois the first state to extend privacy and anti-discrimination protections to patient biomarker information goes into effect in January, a landmark development that can provide an example for other states and federal policy.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-illinois-state-shield-biomarker-discrimination.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "illinois",
-        "first",
-        "state",
-        "biomarker",
-        "that",
-        "becomes",
-        "shield",
-        "discrimination"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.401686+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.076627+00:00"
     },
     {
       "id": "rss-bd2c034607d8",
@@ -484,7 +484,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.507113+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.155749+00:00"
     },
     {
       "id": "rss-3162e1ccf5af",
@@ -516,7 +516,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.507232+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.155922+00:00"
     },
     {
       "id": "rss-09aeb43ec4dd",
@@ -548,7 +548,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.507330+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.156091+00:00"
+    },
+    {
+      "id": "openalex-7d507d4dcb2f",
+      "discipline": "cs",
+      "type": "paper",
+      "title": "Large Language Model-Based Agents for Software Engineering: A Survey",
+      "authors": "Liu Jun-wei, Kaixin Wang, Yixuan Chen, Xin Peng, Zhenpeng Chen, Lingming Zhang",
+      "abstract": "The recent advance in Large Language Models (LLMs) has shaped a new paradigm of AI agents, i.e., LLM-based agents. Compared to standalone LLMs, LLM-based agents substantially extend the versatility and expertise of LLMs by enhancing LLMs with the capabilities of perceiving and utilizing external resources and tools. To date, LLM-based agents have been applied and shown remarkable effectiveness in Software Engineering (SE). The synergy between multiple agents and human interaction brings further promise in tackling complex real-world SE problems. In this work, we present a comprehensive and systematic survey on LLM-based agents for SE. We collect 124 papers and categorize them from two perspectives, i.e., the SE and agent perspectives. In addition, we discuss open challenges and future directions in this critical domain. The repository of this survey is at https://github.com/FudanSELab...",
+      "date": "2026-12-16",
+      "year": 2026,
+      "journal": "ACM Transactions on Software Engineering and Methodology",
+      "source": "ACM Transactions on Software Engineering and Methodology",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1145/3796507",
+      "doi": "10.1145/3796507",
+      "pdfUrl": "https://doi.org/10.1145/3796507",
+      "keywords": [
+        "Computer science",
+        "Categorization",
+        "Software",
+        "Data science",
+        "Software engineering",
+        "Software Engineering Research",
+        "Software Engineering Techniques and Practices",
+        "Advanced Software Engineering Methodologies"
+      ],
+      "readTime": "1 min",
+      "citedBy": 367,
+      "qualityScore": 84.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T12:55:05.070715+00:00"
     },
     {
       "id": "rss-5987bb5a9def",
@@ -580,7 +612,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.507408+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.156209+00:00"
     },
     {
       "id": "rss-8b4e305c47da",
@@ -612,7 +644,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.507512+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.156334+00:00"
     },
     {
       "id": "rss-592d0b253581",
@@ -644,7 +676,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.507582+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.156434+00:00"
     },
     {
       "id": "rss-ab32adb2d95d",
@@ -676,7 +708,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.507651+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.156535+00:00"
     },
     {
       "id": "rss-93cb44c17a2b",
@@ -708,7 +740,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.507721+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.156637+00:00"
     },
     {
       "id": "rss-efb4a7a36b98",
@@ -740,7 +772,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.507789+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.156737+00:00"
     },
     {
       "id": "rss-2ce483a5d6b5",
@@ -772,7 +804,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.507861+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.156840+00:00"
     },
     {
       "id": "rss-7d33ee3ace6a",
@@ -804,7 +836,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.507939+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.156952+00:00"
     },
     {
       "id": "rss-19086450244a",
@@ -836,7 +868,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.508010+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.157053+00:00"
     },
     {
       "id": "rss-b062dcd3e5ef",
@@ -868,7 +900,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.508085+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.157176+00:00"
     },
     {
       "id": "rss-59aacca0955a",
@@ -900,7 +932,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.508152+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.157269+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -908,7 +940,7 @@ window.LIVE_FEED_DATA = {
       "type": "paper",
       "title": "Starship transposons are natural vectors of fungal horizontal gene transfer",
       "authors": "Andrew S. Urquhart, Samuel O’Donnell, Emile Gluck‐Thaler, Aaron A. Vogan",
-      "abstract": "Horizontal gene transfer (HGT) is an important process affecting the evolutionary trajectories of eukaryotic species. Yet, to date, the mechanism of HGT among eukaryotes has remained a mystery. Here we demonstrate that Starships, a recently discovered group of transposable elements, are vectors capable of transferring DNA among fungal species. We find that multiple Starships simultaneously transfer themselves and their cargo, consisting of dozens of genes encoding adaptive fungal traits, both within Paecilomyces and between the fungal genera Paecilomyces and Aspergillus, which are separated by upwards of 100 million years of evolution. The transfers are accomplished under laboratory conditions during co-culture, can occur without selection and are dependent on tyrosine recombinase ‘captains’ responsible for mobilization. Between 18 and 33% of all Starships in our focal genus, Paecilom...",
+      "abstract": "Horizontal gene transfer (HGT) is an important process affecting the evolutionary trajectories of eukaryotic species. Yet, to date, the mechanism of HGT among eukaryotes has remained a mystery. Here we demonstrate that Starships, a recently discovered group of transposable elements, are vectors capable of transferring DNA among fungal species. We find that multiple Starships simultaneously transfer themselves and their cargo, consisting of dozens of genes encoding adaptive fungal traits, both within Paecilomyces and between the fungal genera Paecilomyces and Aspergillus, which are separated by upwards of 100 million years of evolution. The transfers are accomplished under laboratory conditions during co-culture, can occur without selection and are dependent on tyrosine recombinase 'captains' responsible for mobilization. Between 18 and 33% of all Starships in our focal genus, Paecilom...",
       "date": "2026-12-15",
       "year": 2026,
       "journal": "Nature Ecology & Evolution",
@@ -932,7 +964,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.793021+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.710675+00:00"
     },
     {
       "id": "rss-cb4a75ce97ee",
@@ -964,7 +996,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.852093+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.502820+00:00"
     },
     {
       "id": "rss-3ba4d3d6f899",
@@ -996,7 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.852192+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.502966+00:00"
     },
     {
       "id": "rss-cd07239d90af",
@@ -1028,7 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.852445+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.503361+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -1060,7 +1092,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.792282+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.709579+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1092,7 +1124,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.631209+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.301347+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1124,7 +1156,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.631306+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.301483+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1156,7 +1188,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.631396+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.301612+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1188,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.631473+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.301719+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1220,7 +1252,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.631564+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.301831+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1252,7 +1284,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.631640+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.301937+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1284,7 +1316,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.631712+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.302042+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1316,7 +1348,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.631789+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.302190+00:00"
     },
     {
       "id": "rss-785078406fd5",
@@ -1348,7 +1380,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.631866+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.302297+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1380,7 +1412,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.792856+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.710461+00:00"
     },
     {
       "id": "rss-fda4a4e353f4",
@@ -1412,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.631944+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.302407+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1444,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.852585+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.503531+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1476,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.852708+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.503706+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1508,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.852824+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.503872+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1540,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.970321+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.046149+00:00"
     },
     {
       "id": "rss-0521656ebbeb",
@@ -1572,7 +1604,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.632019+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.302513+00:00"
     },
     {
       "id": "rss-abd6d7e4fb51",
@@ -1604,7 +1636,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.632094+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.302619+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1636,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.853132+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.504321+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1668,7 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.853293+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.504552+00:00"
     },
     {
       "id": "rss-c420932bef02",
@@ -1700,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.632167+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.302722+00:00"
     },
     {
       "id": "rss-09ead2eea28d",
@@ -1732,7 +1764,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.632247+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.302838+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -1760,11 +1792,11 @@ window.LIVE_FEED_DATA = {
         "Statistical Distribution Estimation and Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 29,
+      "citedBy": 30,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.406541+00:00"
+      "_retrievedAt": "2026-12-17T12:55:06.453201+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1796,7 +1828,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.853591+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.504958+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1828,7 +1860,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:45:00.854171+00:00"
+      "_retrievedAt": "2026-12-17T12:55:13.505800+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1860,7 +1892,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.970932+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.046988+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1888,11 +1920,11 @@ window.LIVE_FEED_DATA = {
         "Information and Cyber Security"
       ],
       "readTime": "2 min",
-      "citedBy": 613,
+      "citedBy": 614,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.182209+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.069185+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -1924,7 +1956,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.793199+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.710931+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -1956,7 +1988,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.792426+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.709791+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -1988,7 +2020,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.970542+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.046461+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2016,11 +2048,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 411,
+      "citedBy": 412,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.182899+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.070282+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2052,7 +2084,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.792575+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.710025+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -2080,11 +2112,11 @@ window.LIVE_FEED_DATA = {
         "Hydrology and Watershed Management Studies"
       ],
       "readTime": "2 min",
-      "citedBy": 9,
-      "qualityScore": 76.0,
+      "citedBy": 10,
+      "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.971914+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.048225+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2112,11 +2144,11 @@ window.LIVE_FEED_DATA = {
         "Explainable Artificial Intelligence (XAI)"
       ],
       "readTime": "1 min",
-      "citedBy": 329,
+      "citedBy": 330,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.183345+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.071217+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2144,11 +2176,11 @@ window.LIVE_FEED_DATA = {
         "Genomics and Chromatin Dynamics"
       ],
       "readTime": "1 min",
-      "citedBy": 43,
+      "citedBy": 44,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.791777+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.708799+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2180,7 +2212,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.407041+00:00"
+      "_retrievedAt": "2026-12-17T12:55:06.453933+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2212,7 +2244,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.407670+00:00"
+      "_retrievedAt": "2026-12-17T12:55:06.454854+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2244,7 +2276,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.971102+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.047248+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2276,7 +2308,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.406679+00:00"
+      "_retrievedAt": "2026-12-17T12:55:06.453403+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2304,11 +2336,11 @@ window.LIVE_FEED_DATA = {
         "Atmospheric chemistry and aerosols"
       ],
       "readTime": "1 min",
-      "citedBy": 10,
+      "citedBy": 11,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.971531+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.047518+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2340,7 +2372,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.969507+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.044911+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2368,11 +2400,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 1221,
+      "citedBy": 1232,
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.181540+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.068076+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2404,7 +2436,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.407816+00:00"
+      "_retrievedAt": "2026-12-17T12:55:06.455080+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2436,7 +2468,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.970095+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.045795+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2464,11 +2496,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 828,
+      "citedBy": 834,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.181733+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.068423+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2496,11 +2528,11 @@ window.LIVE_FEED_DATA = {
         "Software Engineering Research"
       ],
       "readTime": "1 min",
-      "citedBy": 560,
+      "citedBy": 561,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.182379+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.069454+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2528,11 +2560,11 @@ window.LIVE_FEED_DATA = {
         "Topic Modeling"
       ],
       "readTime": "1 min",
-      "citedBy": 397,
+      "citedBy": 398,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.183039+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.070501+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2560,43 +2592,11 @@ window.LIVE_FEED_DATA = {
         "Ethics and Social Impacts of AI"
       ],
       "readTime": "1 min",
-      "citedBy": 352,
+      "citedBy": 353,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.183199+00:00"
-    },
-    {
-      "id": "openalex-61f534b0474a",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "TabICLv2: A better, faster, scalable, and open tabular foundation model",
-      "authors": "Jingang Qu, David Holzmüller, Gael P. Varoquaux, Marine Le Morvan",
-      "abstract": "Tabular foundation models, such as TabPFNv2 and TabICL, have recently dethroned gradient-boosted trees at the top of predictive benchmarks, demonstrating the value of in-context learning for tabular data. We introduce TabICLv2, a new state-of-the-art foundation model for regression and classification built on three pillars: (1) a novel synthetic data generation engine designed for high pretraining diversity; (2) various architectural innovations, including a new scalable softmax in attention improving generalization to larger datasets without prohibitive long-sequence pretraining; and (3) optimized pretraining protocols, notably replacing AdamW with the Muon optimizer. On the TabArena and TALENT benchmarks, TabICLv2 without any tuning surpasses the performance of the current state of the art, RealTabPFN-2.5 (hyperparameter-tuned, ensembled, and fine-tuned on real data). With only mode...",
-      "date": "2026-09-29",
-      "year": 2026,
-      "journal": "International Conference on Machine Learning",
-      "source": "International Conference on Machine Learning",
-      "sourceApi": "OpenAlex",
-      "url": "https://proceedings.mlr.press/v306/qu26a.html",
-      "doi": "10.48550/arxiv.2602.11139",
-      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/qu26a/qu26a.pdf",
-      "keywords": [
-        "Softmax function",
-        "Computer science",
-        "Artificial intelligence",
-        "Code (set theory)",
-        "Commit",
-        "Machine Learning and Data Classification",
-        "Domain Adaptation and Few-Shot Learning",
-        "Neural Networks and Applications"
-      ],
-      "readTime": "1 min",
-      "citedBy": 305,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.183499+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.070973+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2624,11 +2624,43 @@ window.LIVE_FEED_DATA = {
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 305,
+      "citedBy": 313,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.183656+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.071473+00:00"
+    },
+    {
+      "id": "openalex-61f534b0474a",
+      "discipline": "cs",
+      "type": "paper",
+      "title": "TabICLv2: A better, faster, scalable, and open tabular foundation model",
+      "authors": "Jingang Qu, David Holzmüller, Gael P. Varoquaux, Marine Le Morvan",
+      "abstract": "Tabular foundation models, such as TabPFNv2 and TabICL, have recently dethroned gradient-boosted trees at the top of predictive benchmarks, demonstrating the value of in-context learning for tabular data. We introduce TabICLv2, a new state-of-the-art foundation model for regression and classification built on three pillars: (1) a novel synthetic data generation engine designed for high pretraining diversity; (2) various architectural innovations, including a new scalable softmax in attention improving generalization to larger datasets without prohibitive long-sequence pretraining; and (3) optimized pretraining protocols, notably replacing AdamW with the Muon optimizer. On the TabArena and TALENT benchmarks, TabICLv2 without any tuning surpasses the performance of the current state of the art, RealTabPFN-2.5 (hyperparameter-tuned, ensembled, and fine-tuned on real data). With only mode...",
+      "date": "2026-09-29",
+      "year": 2026,
+      "journal": "International Conference on Machine Learning",
+      "source": "International Conference on Machine Learning",
+      "sourceApi": "OpenAlex",
+      "url": "https://proceedings.mlr.press/v306/qu26a.html",
+      "doi": "10.48550/arxiv.2602.11139",
+      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/qu26a/qu26a.pdf",
+      "keywords": [
+        "Softmax function",
+        "Computer science",
+        "Artificial intelligence",
+        "Code (set theory)",
+        "Commit",
+        "Machine Learning and Data Classification",
+        "Domain Adaptation and Few-Shot Learning",
+        "Neural Networks and Applications"
+      ],
+      "readTime": "1 min",
+      "citedBy": 309,
+      "qualityScore": 84.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T12:55:05.071693+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2656,11 +2688,11 @@ window.LIVE_FEED_DATA = {
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 279,
+      "citedBy": 282,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.183812+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.071936+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2692,7 +2724,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.791955+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.709085+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2724,7 +2756,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.968951+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.044154+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2756,7 +2788,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.969344+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.044695+00:00"
     },
     {
       "id": "openalex-be9ca80f43dd",
@@ -2788,7 +2820,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.971693+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.048468+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2816,11 +2848,11 @@ window.LIVE_FEED_DATA = {
         "Research, Science, and Academia"
       ],
       "readTime": "1 min",
-      "citedBy": 124,
+      "citedBy": 125,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.790932+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.707574+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2848,11 +2880,11 @@ window.LIVE_FEED_DATA = {
         "Electronic Health Records Systems"
       ],
       "readTime": "3 min",
-      "citedBy": 75,
+      "citedBy": 76,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.406012+00:00"
+      "_retrievedAt": "2026-12-17T12:55:06.452442+00:00"
     },
     {
       "id": "openalex-3dd652be759c",
@@ -2884,7 +2916,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.407987+00:00"
+      "_retrievedAt": "2026-12-17T12:55:06.455329+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -2916,7 +2948,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.792150+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.709378+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -2944,11 +2976,11 @@ window.LIVE_FEED_DATA = {
         "Biomedical Text Mining and Ontologies"
       ],
       "readTime": "1 min",
-      "citedBy": 38,
+      "citedBy": 39,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.406373+00:00"
+      "_retrievedAt": "2026-12-17T12:55:06.452967+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -2980,7 +3012,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.969701+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.045208+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -3008,11 +3040,11 @@ window.LIVE_FEED_DATA = {
         "Academic Writing and Publishing"
       ],
       "readTime": "1 min",
-      "citedBy": 120,
+      "citedBy": 124,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.791116+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.707849+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3044,7 +3076,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.969141+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.044445+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3076,7 +3108,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.971342+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.047880+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3108,7 +3140,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.407523+00:00"
+      "_retrievedAt": "2026-12-17T12:55:06.454637+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3136,11 +3168,11 @@ window.LIVE_FEED_DATA = {
         "Genomics and Chromatin Dynamics"
       ],
       "readTime": "1 min",
-      "citedBy": 45,
+      "citedBy": 47,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.791607+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.708538+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3168,11 +3200,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 414,
+      "citedBy": 415,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.182751+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.070021+00:00"
     },
     {
       "id": "openalex-ee7054085a86",
@@ -3200,43 +3232,11 @@ window.LIVE_FEED_DATA = {
         "Multimodal Machine Learning Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 279,
+      "citedBy": 281,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.183970+00:00"
-    },
-    {
-      "id": "openalex-518b9bf6cea9",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "PPI++: Efficient prediction-powered inference",
-      "authors": "Anastasios N. Angelopoulos, John C. Duchi, Tijana Zrnic",
-      "abstract": "We present PPI++: a computationally lightweight methodology for estimation and inference based on a small labeled dataset and a typically much larger dataset of machine-learning predictions. The methods automatically adapt to the quality of available predictions, yielding easy-to-compute confidence sets—for parameters of any dimensionality—that always improve on classical intervals using only the labeled data. PPI++ builds on prediction-powered inference (PPI), which targets the same problem setting, improving its computational and statistical efficiency. Real and synthetic experiments demonstrate the benefits of the proposed adaptations.",
-      "date": "2026-09-01",
-      "year": 2026,
-      "journal": "The Annals of Applied Statistics",
-      "source": "The Annals of Applied Statistics",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1214/26-aoas2215",
-      "doi": "10.1214/26-aoas2215",
-      "pdfUrl": "https://arxiv.org/pdf/2311.01453",
-      "keywords": [
-        "Inference",
-        "Computer science",
-        "Curse of dimensionality",
-        "Machine learning",
-        "Artificial intelligence",
-        "Statistical Methods and Inference",
-        "Machine Learning and Data Classification",
-        "Probability and Statistical Research"
-      ],
-      "readTime": "1 min",
-      "citedBy": 271,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.184093+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.072189+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3264,11 +3264,11 @@ window.LIVE_FEED_DATA = {
         "Computational Drug Discovery Methods"
       ],
       "readTime": "1 min",
-      "citedBy": 235,
+      "citedBy": 236,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.790739+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.707298+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3296,11 +3296,11 @@ window.LIVE_FEED_DATA = {
         "Gut microbiota and health"
       ],
       "readTime": "1 min",
-      "citedBy": 25,
+      "citedBy": 26,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.406875+00:00"
+      "_retrievedAt": "2026-12-17T12:55:06.453692+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3332,7 +3332,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.407373+00:00"
+      "_retrievedAt": "2026-12-17T12:55:06.454429+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3364,7 +3364,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.969856+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.045441+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3396,7 +3396,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.970771+00:00"
+      "_retrievedAt": "2026-12-17T12:55:07.046751+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3428,7 +3428,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.406231+00:00"
+      "_retrievedAt": "2026-12-17T12:55:06.452757+00:00"
     },
     {
       "id": "openalex-4e0ac9f277d3",
@@ -3456,11 +3456,11 @@ window.LIVE_FEED_DATA = {
         "Bayesian Modeling and Causal Inference"
       ],
       "readTime": "2 min",
-      "citedBy": 768,
+      "citedBy": 769,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.181976+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.068812+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3492,7 +3492,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.791262+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.708074+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3520,11 +3520,11 @@ window.LIVE_FEED_DATA = {
         "Cardiac Ischemia and Reperfusion"
       ],
       "readTime": "21 min",
-      "citedBy": 90,
+      "citedBy": 91,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.403799+00:00"
+      "_retrievedAt": "2026-12-17T12:55:06.449259+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3556,7 +3556,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:55.405676+00:00"
+      "_retrievedAt": "2026-12-17T12:55:06.451946+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3584,11 +3584,11 @@ window.LIVE_FEED_DATA = {
         "Robot Manipulation and Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 508,
+      "citedBy": 512,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.182566+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.069723+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3620,7 +3620,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.792718+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.710255+00:00"
     },
     {
       "id": "openalex-26237de6c6dd",
@@ -3648,11 +3648,11 @@ window.LIVE_FEED_DATA = {
         "Single-cell and spatial transcriptomics"
       ],
       "readTime": "1 min",
-      "citedBy": 53,
+      "citedBy": 54,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T05:44:54.791423+00:00"
+      "_retrievedAt": "2026-12-17T12:55:05.708305+00:00"
     }
   ]
 };
