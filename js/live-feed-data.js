@@ -1,5 +1,5 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-12-17T12:55:13.745461+00:00",
+  "generatedAt": "2026-12-17T21:59:36.434436+00:00",
   "total": 114,
   "sources": [
     "RSS",
@@ -7,452 +7,836 @@ window.LIVE_FEED_DATA = {
   ],
   "papers": [
     {
-      "id": "rss-2c629f70aadb",
+      "id": "rss-d60f804dffb1",
       "discipline": "clinical",
       "type": "news",
-      "title": "Weight loss success takes more than medication, study finds",
+      "title": "Computational model separates holding firm from regulating well",
       "authors": "Medical Xpress",
-      "abstract": "New research from the University of California, Irvine, suggests that successful weight loss involves much more than taking medication. Patients who actively participate in their treatment, build trusting relationships with health care providers and feel confident in their ability to make lifestyle changes are more likely to lose weight and be satisfied with their care.",
+      "abstract": "For most of my adult life, I sat in rooms where people were judged by how well they held together. Meetings where no one raised their voice. Quarters where the numbers stayed calm. I spent two decades in corporate leadership before returning to research and learned that a steady surface says little about what it costs to hold. When I moved into computational psychology, that unease became a question: When we say someone regulates their emotions well, what are we measuring?",
       "date": "2026-12-17",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-weight-loss-success-medication.html",
+      "url": "https://medicalxpress.com/news/2026-12-firm.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "weight",
-        "more",
+        "well",
+        "where",
+        "computational",
         "their",
-        "loss",
-        "than",
-        "medication",
-        "care",
-        "success"
+        "that",
+        "what",
+        "when",
+        "separates"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.074283+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.578856+00:00"
     },
     {
-      "id": "rss-3824531897c2",
+      "id": "rss-40ffd9251e6a",
       "discipline": "clinical",
       "type": "news",
-      "title": "Sauna bathing has positive effects on lipid metabolism",
+      "title": "Better brain scans are changing how doctors spot multiple sclerosis—and sometimes overturning old diagnoses",
       "authors": "Medical Xpress",
-      "abstract": "Just 30 minutes of sauna bathing can bring about positive changes in lipid metabolism, a new study led by the University of Eastern Finland shows. For instance, sauna bathing combined with regular exercise lowered LDL cholesterol more than exercise alone did. The findings were published in Mayo Clinic Proceedings.",
+      "abstract": "Multiple sclerosis (MS) is one of the most common causes of neurological disability in young adults in the U.K. So when people come to my clinic with tingling, numbness or pain, they often worry that they have MS.",
       "date": "2026-12-17",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-sauna-positive-effects-lipid-metabolism.html",
+      "url": "https://medicalxpress.com/news/2026-12-brain-scans-doctors-multiple-sclerosis.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "sauna",
-        "bathing",
-        "positive",
-        "lipid",
-        "metabolism",
-        "exercise",
-        "effects",
-        "just"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.074494+00:00"
-    },
-    {
-      "id": "rss-dcc6cd93565b",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Improving digital health access for better cardiac care",
-      "authors": "Medical Xpress",
-      "abstract": "New technology such as fitness wearables, telehealth visits and remote real-time health monitoring could soon make high-quality cardiovascular care available to more Americans, regardless of how close they live to the nearest specialist.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-digital-health-access-cardiac.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "health",
-        "care",
-        "improving",
-        "digital",
-        "access",
+        "multiple",
+        "sclerosis",
+        "they",
         "better",
-        "cardiac",
-        "technology"
+        "brain",
+        "scans",
+        "changing",
+        "doctors"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.074658+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.579061+00:00"
     },
     {
-      "id": "rss-a910345764d8",
+      "id": "rss-b2e467e7854a",
       "discipline": "clinical",
       "type": "news",
-      "title": "New estimates clarify the risk of placental abruption in a second pregnancy",
+      "title": "Does accessibility to gambling venues affect suicide risk?",
       "authors": "Medical Xpress",
-      "abstract": "A study by Emily Rosenfeld, an instructor in the Division of Maternal Fetal Medicine and Biostatistics and Epidemiology in the Department of Obstetrics, Gynecology, and Reproductive Sciences at Rutgers Robert Wood Johnson Medical School, titled \"Modifiable Risk Factors of Recurrent Placental Abruption,\" has been published in JAMA Network Open.",
+      "abstract": "An analysis published in Health Economics indicates that the opening or closing of gambling venues may influence the number of suicides in an area.",
       "date": "2026-12-17",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-placental-abruption-pregnancy.html",
+      "url": "https://medicalxpress.com/news/2026-12-accessibility-gambling-venues-affect-suicide.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
+        "gambling",
+        "venues",
+        "does",
+        "accessibility",
+        "affect",
+        "suicide",
         "risk",
-        "placental",
-        "abruption",
-        "estimates",
-        "clarify",
-        "second",
-        "pregnancy",
-        "emily"
+        "published"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.074831+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.579210+00:00"
     },
     {
-      "id": "rss-ef013bc9e29e",
+      "id": "rss-be2496502dfd",
       "discipline": "clinical",
       "type": "news",
-      "title": "Teens who experience online victimization are 4 times as likely to have self-harmed, new study finds",
+      "title": "The aging journey of a memory protein reveals a reversible mechanism of memory decline",
       "authors": "Medical Xpress",
-      "abstract": "Four in 10 teenagers face online victimization, according to new research led by City St George's, University of London. The study is published in the journal European Child & Adolescent Psychiatry.",
+      "abstract": "Researchers from the School of Biomedical Sciences at the LKS Faculty of Medicine, the University of Hong Kong (HKUMed), have discovered that age-related memory decline is linked to a brain protein called Orb2. For the first time, the team tracked how this protein changes its structure throughout a fruit fly's adult life and found that these age-related changes weaken the protein's ability to support long-term memory. By modifying the protein's structure, the researchers could reverse these age-related changes and restore memory function in older fruit flies.",
       "date": "2026-12-17",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-teens-online-victimization.html",
+      "url": "https://medicalxpress.com/news/2026-12-aging-journey-memory-protein-reveals.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "online",
-        "victimization",
-        "teens",
-        "experience",
-        "times",
-        "likely",
-        "have",
-        "self-harmed"
+        "memory",
+        "protein",
+        "age-related",
+        "changes",
+        "decline",
+        "researchers",
+        "that",
+        "structure"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.074993+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.579502+00:00"
     },
     {
-      "id": "rss-06477db18439",
+      "id": "rss-80449e39442e",
       "discipline": "clinical",
       "type": "news",
-      "title": "Four-drug treatment reduces risk of myeloma progression or death, clinical trial finds",
+      "title": "Study suggests toxic metal exposure may affect mental health of firefighters",
       "authors": "Medical Xpress",
-      "abstract": "For patients with multiple myeloma, getting cancer under control is only part of the challenge. Keeping it from returning is just as important. Now, researchers at Sylvester Comprehensive Cancer Center, part of the University of Miami Miller School of Medicine, have found that adding a fourth drug to an established treatment combination can help patients achieve deeper responses and remain free of disease progression longer.",
+      "abstract": "The range of toxic metals firefighters are exposed to while battling fires may be linked to symptoms of anxiety, depression, stress and post-traumatic stress disorder, according to a pilot study led by UTHealth Houston.",
       "date": "2026-12-17",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-drug-treatment-myeloma-death-clinical.html",
+      "url": "https://medicalxpress.com/news/2026-12-toxic-metal-exposure-affect-mental.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "treatment",
-        "myeloma",
-        "progression",
-        "patients",
-        "cancer",
-        "part",
-        "four-drug",
-        "reduces"
+        "toxic",
+        "firefighters",
+        "stress",
+        "suggests",
+        "metal",
+        "exposure",
+        "affect",
+        "mental"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.075198+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.579667+00:00"
     },
     {
-      "id": "rss-eae93b6e92b6",
+      "id": "rss-804b52e0f452",
       "discipline": "clinical",
       "type": "news",
-      "title": "What nearly 50,000 women reveal about the limits of exercise advice",
+      "title": "Endometriosis affects 1 in 10 women—and its effects go far beyond the reproductive system",
       "authors": "Medical Xpress",
-      "abstract": "In the spring and summer of 2015, thousands of older women across the United States began receiving materials in the mail. There were newsletters with suggestions for becoming more active, guides to exercising at home, resistance bands and pedometers. Monthly automated phone calls offered encouragement. The women were urged to walk a little more, spend less time sitting and build strength where they could.",
+      "abstract": "Can you think of 10 women in your life? Odds are, one of them has endometriosis. That's about 190 million women of reproductive age worldwide.",
       "date": "2026-12-17",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-women-reveal-limits-advice.html",
+      "url": "https://medicalxpress.com/news/2026-12-endometriosis-affects-women-effects-reproductive.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
         "women",
-        "were",
-        "more",
-        "what",
-        "nearly",
-        "reveal",
-        "about",
-        "limits"
+        "endometriosis",
+        "reproductive",
+        "affects",
+        "effects",
+        "beyond",
+        "system",
+        "think"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.075378+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.579827+00:00"
     },
     {
-      "id": "rss-9fef16432099",
+      "id": "rss-d113614e9c8c",
       "discipline": "clinical",
       "type": "news",
-      "title": "With measles spreading, do you need a booster shot?",
+      "title": "Immune cells already abundant in the liver could become an off-the-shelf cancer treatment",
       "authors": "Medical Xpress",
-      "abstract": "Now that measles is officially back in the U.S., some Americans are asking: Do adults need a booster shot?",
+      "abstract": "Liver cancer is one of the deadliest cancers worldwide, and while immunotherapies have transformed care for several other cancers, responses in liver cancer patients have been inconsistent and often limited. Part of the challenge is the tumor's surroundings: Tumors can recruit certain immune cells and reprogram them to protect the cancer rather than attack it.",
       "date": "2026-12-17",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-measles-booster-shot.html",
+      "url": "https://medicalxpress.com/news/2026-12-immune-cells-abundant-liver-shelf.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "measles",
-        "need",
-        "booster",
-        "shot",
-        "spreading",
-        "that",
-        "officially",
-        "back"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.075517+00:00"
-    },
-    {
-      "id": "rss-8e12760ce4ba",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Neuroimaging study suggests children's brains become more individualized as they age",
-      "authors": "Medical Xpress",
-      "abstract": "A study led by the University of California San Diego offers a new way to understand how the brain develops in children and reports a surprising finding: Children's functional brain networks were more similar to one another than adults' networks were. The research suggests that brains develop more on an individual basis as people get older.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-neuroimaging-children-brains-individualized-age.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "children",
-        "more",
-        "suggests",
-        "brains",
-        "brain",
-        "networks",
-        "were",
-        "neuroimaging"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.075691+00:00"
-    },
-    {
-      "id": "rss-52b59e88496c",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "New stroke guideline calls for faster diagnosis, coordinated treatment of bleeding strokes",
-      "authors": "Medical Xpress",
-      "abstract": "When bleeding occurs in brain tissue, rapid diagnosis and coordinated care can be critical to limiting further damage and improving the chance of recovery. A new guideline from the American Stroke Association, a division of the American Heart Association, recommends standardized hospital protocols, targeted blood pressure treatment and other updated approaches for treating adults with intracerebral hemorrhage, a life-threatening type of stroke. The guideline is published in Stroke.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-guideline-faster-diagnosis-treatment.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "stroke",
-        "guideline",
-        "diagnosis",
-        "coordinated",
-        "treatment",
-        "bleeding",
-        "american",
-        "association"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.075881+00:00"
-    },
-    {
-      "id": "rss-45f44699458b",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "3D model points to an enzyme that may help glioblastoma cells become more aggressive",
-      "authors": "Medical Xpress",
-      "abstract": "Researchers from the Keck School of Medicine of USC have developed a new 3D gel culture system to grow and study a more invasive and treatment-resistant subtype of glioblastoma, an aggressive brain cancer. The 3D culture allowed researchers to observe, in a way not possible with traditional lab cultures, how this glioblastoma subtype develops, forms networks and interacts with other cells. This led them to identify an enzyme that helps the cancer grow and survive.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-3d-enzyme-glioblastoma-cells-aggressive.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "glioblastoma",
-        "enzyme",
-        "that",
+        "cancer",
+        "liver",
+        "immune",
         "cells",
-        "more",
-        "aggressive",
-        "researchers",
-        "culture"
+        "cancers",
+        "have",
+        "already",
+        "abundant"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.076099+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.579999+00:00"
     },
     {
-      "id": "rss-6bc6a89a81da",
+      "id": "rss-18055668618d",
       "discipline": "clinical",
       "type": "news",
-      "title": "Neurological diseases account for 1 in 6 deaths in Canada, study finds",
+      "title": "Brain development research finds an activity pattern that may be uniquely human",
       "authors": "Medical Xpress",
-      "abstract": "Neurological diseases account for an estimated 1 in 6 deaths in Canada, and their impact on the health of Canadians has grown substantially over the past three decades, according to a new study led by researchers at the UBC Faculty of Medicine.",
+      "abstract": "A study led by the Child Mind Institute and published in Science Advances highlights that patterns of human brain activity keep maturing through adolescence, while comparable patterns in macaque monkeys become adult-like within the first year of life.",
       "date": "2026-12-17",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-neurological-diseases-account-deaths-canada.html",
+      "url": "https://medicalxpress.com/news/2026-12-brain-pattern-uniquely-human.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "neurological",
-        "diseases",
-        "account",
-        "deaths",
-        "canada",
+        "brain",
+        "activity",
+        "that",
+        "human",
+        "patterns",
+        "development",
         "finds",
-        "estimated",
-        "their"
+        "pattern"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.076272+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.580150+00:00"
     },
     {
-      "id": "rss-b2d18aa5497b",
+      "id": "rss-fcf86081eadb",
       "discipline": "clinical",
       "type": "news",
-      "title": "Anxiety and depression during pregnancy: The potential risks of leaving them untreated for mother and child",
+      "title": "Economic crisis, rather than social media use, influenced adolescents' eating habits",
       "authors": "Medical Xpress",
-      "abstract": "Anxiety and depression affect approximately 1 in 5 women during the perinatal period, which encompasses pregnancy and the first year following childbirth. These conditions are often inadequately treated, partly because of lingering uncertainties among both women and their physicians about the effects of psychotropic medications on the baby. However, a new study led by Dr. Tina Montreuil at the Research Institute of the McGill University Health Center (The Institute) suggests that leaving psychological distress untreated during pregnancy may pose a greater risk to a child's emotional and behavioral development than treating it with medication.",
+      "abstract": "During the COVID-19 pandemic, adolescent eating disorders and unhealthy eating behaviors spiked across the globe. Researchers attributed this increase to a sudden increase in adolescents' screen time and social media use.",
       "date": "2026-12-17",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-anxiety-depression-pregnancy-potential-untreated.html",
+      "url": "https://medicalxpress.com/news/2026-12-economic-crisis-social-media-adolescents.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "during",
-        "pregnancy",
-        "anxiety",
-        "depression",
-        "leaving",
-        "untreated",
-        "child",
-        "women"
+        "eating",
+        "social",
+        "media",
+        "adolescents",
+        "increase",
+        "economic",
+        "crisis",
+        "rather"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.076491+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.580319+00:00"
     },
     {
-      "id": "rss-89420f5dfca2",
+      "id": "rss-5cf02d66dba7",
       "discipline": "clinical",
       "type": "news",
-      "title": "Scientists build cancer-fighting molecule to find and treat tumors",
+      "title": "Three lifesaving things public health workers do that most people don't know about",
       "authors": "Medical Xpress",
-      "abstract": "A new cancer-fighting molecule could one day help doctors find tumors and target treatment more precisely.",
+      "abstract": "When public health workers do their jobs well, their work often goes unnoticed. But that can be a double-edged sword—if people forget what is being done to keep them healthy, they may also not realize how important that work is. We asked several scholars to tell us about aspects of public health work that most people know nothing about but that are vital to keeping communities healthy.",
       "date": "2026-12-17",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-scientists-cancer-molecule-tumors.html",
+      "url": "https://medicalxpress.com/news/2026-12-lifesaving-health-workers-people-dont.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "cancer-fighting",
-        "molecule",
-        "find",
-        "tumors",
-        "scientists",
-        "build",
-        "treat",
-        "could"
+        "that",
+        "public",
+        "health",
+        "people",
+        "about",
+        "work",
+        "workers",
+        "most"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.076627+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.580523+00:00"
+    },
+    {
+      "id": "rss-1a0353852fe1",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Experimental gene therapy shows promise for a rare neurodevelopmental disorder",
+      "authors": "Medical Xpress",
+      "abstract": "Preclinical studies of a gene therapy developed in the labs of Robert Desimone and Guoping Feng at MIT's McGovern Institute have shown promising results, driving improvements in social behavior, cognitive performance and neural function associated with the severe neurodevelopmental disorder Phelan-McDermid syndrome.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-experimental-gene-therapy-rare-neurodevelopmental.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "gene",
+        "therapy",
+        "neurodevelopmental",
+        "disorder",
+        "experimental",
+        "shows",
+        "promise",
+        "rare"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.580682+00:00"
+    },
+    {
+      "id": "rss-564f7450bff4",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Very low-dose ketamine may rapidly ease suicidal thoughts",
+      "authors": "Medical Xpress",
+      "abstract": "Patients experiencing severe suicidal thoughts found rapid relief using very low-dose ketamine. Most of the 16 acutely suicidal patients had symptom relief within a day—within three hours for some—after taking ketamine lozenges at home. Side effects were minimal. The findings of the case series report were published Nov. 24 in the journal Frontiers in Psychiatry.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-dose-ketamine-rapidly-ease-suicidal.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "ketamine",
+        "suicidal",
+        "very",
+        "low-dose",
+        "thoughts",
+        "patients",
+        "relief",
+        "within"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.580859+00:00"
+    },
+    {
+      "id": "rss-e49bcc89758e",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "AI system allows hospitals to share data on drug repurposing studies",
+      "authors": "Medical Xpress",
+      "abstract": "A unique AI-powered framework developed by Penn Medicine researchers allows scientists to use data from multiple health systems to mimic clinical trials without sharing private patient information or recruiting new patients. In a test of the system, the researchers were able to identify several medications that could potentially be repurposed to reduce the risk of progression from mild cognitive impairment to dementia.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-ai-hospitals-drug-repurposing.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "system",
+        "allows",
+        "researchers",
+        "hospitals",
+        "share",
+        "drug",
+        "repurposing",
+        "studies"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.581030+00:00"
+    },
+    {
+      "id": "rss-a362fd0e68cd",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "The overlooked role of oral health in women's hormonal well-being",
+      "authors": "Medical Xpress",
+      "abstract": "Bleeding gums, a persistently dry mouth or a burning sensation on the tongue might not immediately strike women as symptoms associated with hormonal changes. Yet the hormones that influence so many aspects of women's health can also affect their mouths.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-overlooked-role-oral-health-women.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "women",
+        "health",
+        "hormonal",
+        "overlooked",
+        "role",
+        "oral",
+        "well-being",
+        "bleeding"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.581179+00:00"
+    },
+    {
+      "id": "rss-eea8923ded40",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "authors": "TechCrunch AI",
+      "abstract": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "mercor",
+        "after",
+        "acknowledges",
+        "customers",
+        "paused",
+        "projects",
+        "security",
+        "incident"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.624121+00:00"
+    },
+    {
+      "id": "rss-827415c711c7",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "authors": "TechCrunch AI",
+      "abstract": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "lutnick",
+        "nvidia",
+        "jensen",
+        "huang",
+        "stands",
+        "embattled",
+        "realize",
+        "crazy"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.624278+00:00"
+    },
+    {
+      "id": "rss-bd7ef921f096",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "authors": "TechCrunch AI",
+      "abstract": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "chips",
+        "lutnick",
+        "require",
+        "says",
+        "will",
+        "tech",
+        "brick",
+        "gpus"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.624457+00:00"
+    },
+    {
+      "id": "rss-c13de3aa530c",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "authors": "TechCrunch AI",
+      "abstract": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "small",
+        "pipes",
+        "could",
+        "business",
+        "autofac",
+        "automate",
+        "venture",
+        "capital"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.624633+00:00"
+    },
+    {
+      "id": "rss-04576416cc81",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "authors": "TechCrunch AI",
+      "abstract": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "mistral",
+        "takes",
+        "china",
+        "open",
+        "dominance",
+        "french",
+        "startup",
+        "released"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.624753+00:00"
+    },
+    {
+      "id": "rss-c503f20a41f3",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "authors": "TechCrunch AI",
+      "abstract": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "apps",
+        "native",
+        "lovable",
+        "lets",
+        "vibe-code",
+        "android",
+        "builder",
+        "expanding"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.624858+00:00"
+    },
+    {
+      "id": "rss-ad46aec27c7e",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "authors": "TechCrunch AI",
+      "abstract": "The same model powering Muse's voice interactions is now available to developers.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "muse",
+        "voice",
+        "meta",
+        "wants",
+        "your",
+        "same",
+        "powering",
+        "interactions"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.624953+00:00"
+    },
+    {
+      "id": "rss-60d4e18d044c",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "authors": "TechCrunch AI",
+      "abstract": "Claude can also now live translate a conversation with another person",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "claude",
+        "will",
+        "trigger",
+        "tasks",
+        "write",
+        "emails",
+        "voice",
+        "also"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.625044+00:00"
+    },
+    {
+      "id": "rss-f952d3c8a77a",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "authors": "TechCrunch AI",
+      "abstract": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "nvidia",
+        "about",
+        "chip",
+        "smuggling",
+        "board",
+        "told",
+        "testify",
+        "publicly"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.625146+00:00"
+    },
+    {
+      "id": "rss-256c4eb7954d",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "authors": "TechCrunch AI",
+      "abstract": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "pocket",
+        "revenue",
+        "million",
+        "says",
+        "sold",
+        "devices",
+        "preps",
+        "launch"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.625253+00:00"
+    },
+    {
+      "id": "rss-f1dd73657e4d",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "authors": "TechCrunch AI",
+      "abstract": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "frontier",
+        "labs",
+        "chatbots",
+        "safety",
+        "aren",
+        "opening",
+        "user",
+        "testing"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.625410+00:00"
+    },
+    {
+      "id": "rss-abdce795a045",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "authors": "TechCrunch AI",
+      "abstract": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "lutnick",
+        "testifies",
+        "megaspeed",
+        "senators",
+        "commerce",
+        "delay",
+        "knew",
+        "what"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-17T21:59:35.625588+00:00"
     },
     {
       "id": "rss-bd2c034607d8",
@@ -484,7 +868,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.155749+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.625711+00:00"
     },
     {
       "id": "rss-3162e1ccf5af",
@@ -516,39 +900,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.155922+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.625821+00:00"
     },
     {
-      "id": "rss-09aeb43ec4dd",
+      "id": "rss-b0f6398c8ae9",
       "discipline": "cs",
       "type": "news",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "authors": "TechCrunch AI",
-      "abstract": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "authors": "MIT News AI",
+      "abstract": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
       "date": "2026-12-17",
       "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
+      "journal": "MIT News AI",
+      "source": "MIT News AI",
       "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "former",
-        "researchers",
-        "openai",
-        "anthropic",
-        "safety",
-        "allege",
-        "bent",
-        "standards"
+        "training",
+        "calculations",
+        "adapt",
+        "small",
+        "device",
+        "keep",
+        "notes",
+        "concise"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.156091+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.714414+00:00"
     },
     {
       "id": "openalex-7d507d4dcb2f",
@@ -580,359 +964,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.070715+00:00"
-    },
-    {
-      "id": "rss-5987bb5a9def",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "authors": "TechCrunch AI",
-      "abstract": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "date": "2026-12-16",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "google",
-        "first",
-        "dedicated",
-        "frontier",
-        "cyber",
-        "launches",
-        "titanium",
-        "boasts"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.156209+00:00"
-    },
-    {
-      "id": "rss-8b4e305c47da",
-      "discipline": "cs",
-      "type": "news",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "authors": "TechCrunch AI",
-      "abstract": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "date": "2026-12-16",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "state",
-        "laws",
-        "frontier",
-        "they",
-        "need",
-        "rein",
-        "four",
-        "attorneys"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.156334+00:00"
-    },
-    {
-      "id": "rss-592d0b253581",
-      "discipline": "cs",
-      "type": "news",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "authors": "TechCrunch AI",
-      "abstract": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "date": "2026-12-16",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "jensen",
-        "huang",
-        "timeline",
-        "unfolding",
-        "scandal",
-        "updated",
-        "what",
-        "occurred"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.156434+00:00"
-    },
-    {
-      "id": "rss-ab32adb2d95d",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "authors": "TechCrunch AI",
-      "abstract": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "date": "2026-12-16",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "muse",
-        "arrives",
-        "meta",
-        "glasses",
-        "upgrade",
-        "will",
-        "wearers",
-        "access"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.156535+00:00"
-    },
-    {
-      "id": "rss-93cb44c17a2b",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "authors": "TechCrunch AI",
-      "abstract": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "date": "2026-12-16",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "cyera",
-        "agent",
-        "cybersecurity",
-        "startup",
-        "focused",
-        "safety",
-        "raises",
-        "which"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.156637+00:00"
-    },
-    {
-      "id": "rss-efb4a7a36b98",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "authors": "TechCrunch AI",
-      "abstract": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "date": "2026-12-16",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "cognition",
-        "acquires",
-        "zellic",
-        "second",
-        "cyber",
-        "acquisition",
-        "many",
-        "months"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.156737+00:00"
-    },
-    {
-      "id": "rss-2ce483a5d6b5",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "authors": "TechCrunch AI",
-      "abstract": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "date": "2026-12-16",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "search",
-        "google",
-        "schools",
-        "will",
-        "switch",
-        "after",
-        "settlement",
-        "previously"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.156840+00:00"
-    },
-    {
-      "id": "rss-7d33ee3ace6a",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "authors": "TechCrunch AI",
-      "abstract": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "date": "2026-12-16",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "ramp",
-        "valuation",
-        "billion",
-        "nearly",
-        "doubles",
-        "months",
-        "raise",
-        "raising"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.156952+00:00"
-    },
-    {
-      "id": "rss-19086450244a",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "authors": "TechCrunch AI",
-      "abstract": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "date": "2026-12-16",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "meta",
-        "adds",
-        "teen",
-        "safety",
-        "features",
-        "including",
-        "minute",
-        "break"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.157053+00:00"
-    },
-    {
-      "id": "rss-b062dcd3e5ef",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "authors": "TechCrunch AI",
-      "abstract": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "date": "2026-12-16",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "adobe",
-        "will",
-        "turn",
-        "generative",
-        "photoshop",
-        "lightroom",
-        "users",
-        "setting"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.157176+00:00"
-    },
-    {
-      "id": "rss-59aacca0955a",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "authors": "TechCrunch AI",
-      "abstract": "The Muse app will be available only on iOS in India at launch.",
-      "date": "2026-12-16",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "muse",
-        "india",
-        "meta",
-        "brings",
-        "after",
-        "forcing",
-        "instinct",
-        "whatsapp"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.157269+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.855081+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -964,7 +996,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.710675+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.772335+00:00"
     },
     {
       "id": "rss-cb4a75ce97ee",
@@ -996,7 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.502820+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.994628+00:00"
     },
     {
       "id": "rss-3ba4d3d6f899",
@@ -1028,7 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.502966+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.994799+00:00"
     },
     {
       "id": "rss-cd07239d90af",
@@ -1060,7 +1092,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.503361+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.995137+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -1092,7 +1124,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.709579+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.771269+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1124,7 +1156,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.301347+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.714558+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1156,7 +1188,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.301483+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.714670+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1188,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.301612+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.714794+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1220,7 +1252,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.301719+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.714901+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1252,7 +1284,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.301831+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.715009+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1284,7 +1316,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.301937+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.715114+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1316,7 +1348,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.302042+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.715214+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1348,7 +1380,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.302190+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.715352+00:00"
     },
     {
       "id": "rss-785078406fd5",
@@ -1380,7 +1412,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.302297+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.715468+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1412,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.710461+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.772111+00:00"
     },
     {
       "id": "rss-fda4a4e353f4",
@@ -1444,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.302407+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.715577+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1476,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.503531+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.995316+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1508,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.503706+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.995500+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1540,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.503872+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.995662+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1572,7 +1604,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.046149+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.996846+00:00"
     },
     {
       "id": "rss-0521656ebbeb",
@@ -1604,7 +1636,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.302513+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.715682+00:00"
     },
     {
       "id": "rss-abd6d7e4fb51",
@@ -1636,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.302619+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.715787+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1668,7 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.504321+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.996082+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1700,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.504552+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.996319+00:00"
     },
     {
       "id": "rss-c420932bef02",
@@ -1732,39 +1764,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.302722+00:00"
-    },
-    {
-      "id": "rss-09ead2eea28d",
-      "discipline": "cs",
-      "type": "news",
-      "title": "A new form of memory helps robots learn complex skills",
-      "authors": "MIT News AI",
-      "abstract": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
-      "date": "2026-12-01",
-      "year": 2026,
-      "journal": "MIT News AI",
-      "source": "MIT News AI",
-      "sourceApi": "RSS",
-      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "form",
-        "memory",
-        "helps",
-        "robots",
-        "learn",
-        "complex",
-        "skills",
-        "method"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.302838+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.715886+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -1796,7 +1796,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:06.453201+00:00"
+      "_retrievedAt": "2026-12-17T21:59:30.730051+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1828,7 +1828,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.504958+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.996719+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1860,7 +1860,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:13.505800+00:00"
+      "_retrievedAt": "2026-12-17T21:59:35.997525+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1892,7 +1892,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.046988+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.997627+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1924,7 +1924,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.069185+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.852403+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -1956,7 +1956,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.710931+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.772594+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -1988,7 +1988,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.709791+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.771482+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -2020,7 +2020,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.046461+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.997128+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2052,7 +2052,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.070282+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.854273+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2084,7 +2084,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.710025+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.771693+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -2116,7 +2116,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.048225+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.998747+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2148,7 +2148,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.071217+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.855740+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2180,7 +2180,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.708799+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.770526+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2212,7 +2212,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:06.453933+00:00"
+      "_retrievedAt": "2026-12-17T21:59:30.730770+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2244,7 +2244,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:06.454854+00:00"
+      "_retrievedAt": "2026-12-17T21:59:30.731686+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2276,7 +2276,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.047248+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.997855+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2308,7 +2308,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:06.453403+00:00"
+      "_retrievedAt": "2026-12-17T21:59:30.730245+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2340,7 +2340,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.047518+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.998094+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2372,7 +2372,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.044911+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.995758+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2404,7 +2404,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.068076+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.850766+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2436,7 +2436,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:06.455080+00:00"
+      "_retrievedAt": "2026-12-17T21:59:30.731896+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2468,7 +2468,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.045795+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.996545+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2500,7 +2500,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.068423+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.851197+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2532,7 +2532,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.069454+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.852832+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2564,7 +2564,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.070501+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.854699+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2596,7 +2596,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.070973+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.855499+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2628,7 +2628,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.071473+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.855988+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2660,7 +2660,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.071693+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.856206+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2692,7 +2692,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.071936+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.856461+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2724,7 +2724,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.709085+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.770793+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2756,7 +2756,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.044154+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.995074+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2788,7 +2788,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.044695+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.995561+00:00"
     },
     {
       "id": "openalex-be9ca80f43dd",
@@ -2820,7 +2820,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.048468+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.998966+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2852,7 +2852,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.707574+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.769329+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2884,7 +2884,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:06.452442+00:00"
+      "_retrievedAt": "2026-12-17T21:59:30.729312+00:00"
     },
     {
       "id": "openalex-3dd652be759c",
@@ -2916,7 +2916,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:06.455329+00:00"
+      "_retrievedAt": "2026-12-17T21:59:30.732136+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -2948,7 +2948,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.709378+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.771077+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -2980,7 +2980,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:06.452967+00:00"
+      "_retrievedAt": "2026-12-17T21:59:30.729830+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -3012,7 +3012,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.045208+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.996007+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -3044,7 +3044,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.707849+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.769599+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3076,7 +3076,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.044445+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.995337+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3108,7 +3108,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.047880+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.998441+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3140,7 +3140,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:06.454637+00:00"
+      "_retrievedAt": "2026-12-17T21:59:30.731474+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3172,7 +3172,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.708538+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.770261+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3204,7 +3204,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.070021+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.853835+00:00"
     },
     {
       "id": "openalex-ee7054085a86",
@@ -3236,7 +3236,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.072189+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.856695+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3268,7 +3268,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.707298+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.769055+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3300,7 +3300,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:06.453692+00:00"
+      "_retrievedAt": "2026-12-17T21:59:30.730535+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3332,7 +3332,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:06.454429+00:00"
+      "_retrievedAt": "2026-12-17T21:59:30.731252+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3364,7 +3364,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.045441+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.996214+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3396,7 +3396,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:07.046751+00:00"
+      "_retrievedAt": "2026-12-17T21:59:31.997412+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3428,7 +3428,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:06.452757+00:00"
+      "_retrievedAt": "2026-12-17T21:59:30.729626+00:00"
     },
     {
       "id": "openalex-4e0ac9f277d3",
@@ -3460,7 +3460,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.068812+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.851820+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3492,7 +3492,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.708074+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.769806+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3524,7 +3524,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:06.449259+00:00"
+      "_retrievedAt": "2026-12-17T21:59:30.726132+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3556,7 +3556,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:06.451946+00:00"
+      "_retrievedAt": "2026-12-17T21:59:30.728825+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3588,7 +3588,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.069723+00:00"
+      "_retrievedAt": "2026-12-17T21:59:28.853319+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3620,7 +3620,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.710255+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.771902+00:00"
     },
     {
       "id": "openalex-26237de6c6dd",
@@ -3652,7 +3652,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-17T12:55:05.708305+00:00"
+      "_retrievedAt": "2026-12-17T21:59:29.770032+00:00"
     }
   ]
 };
