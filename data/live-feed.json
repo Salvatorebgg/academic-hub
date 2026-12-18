@@ -1,11 +1,203 @@
 {
-  "generatedAt": "2026-12-18T05:12:39.139950+00:00",
+  "generatedAt": "2026-12-18T12:35:51.162149+00:00",
   "total": 114,
   "sources": [
     "RSS",
     "OpenAlex"
   ],
   "papers": [
+    {
+      "id": "rss-c00861f68927",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Cannabis use associated with higher pain and opioid use after surgery",
+      "authors": "Medical Xpress",
+      "abstract": "Trauma surgery patients who screened positive for THC before surgery experienced higher levels of pain and used more opioids during recovery, according to new research led by UTHealth Houston. The study was published in Anesthesia & Analgesia.",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-cannabis-higher-pain-opioid-surgery.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "surgery",
+        "higher",
+        "pain",
+        "cannabis",
+        "associated",
+        "opioid",
+        "after",
+        "trauma"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T12:35:50.152882+00:00"
+    },
+    {
+      "id": "rss-524817650206",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Survey finds alternative payment models account for nearly half of US health care payments as growth plateaus",
+      "authors": "Medical Xpress",
+      "abstract": "After a period of steady gains, growth in alternative payment models has plateaued. Across all lines of business, 43.7% of U.S. health care payments in 2025 flowed through alternative payment models (APMs) with real cost and quality accountability. That is down slightly from 44.9% in 2024 and only modestly above 41% in 2020, according to the annual APM Measurement Effort survey released by West Health and Catalyst for Payment Reform (CPR).",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-survey-alternative-payment-account-health.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "payment",
+        "alternative",
+        "health",
+        "survey",
+        "care",
+        "payments",
+        "growth",
+        "finds"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T12:35:50.153241+00:00"
+    },
+    {
+      "id": "rss-6a35603363e4",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Heavy metals from war may contribute to increased antibiotic resistance",
+      "authors": "Medical Xpress",
+      "abstract": "Heavy metals released into the environment during wartime can increase bacteria's resistance to antibiotics. This is shown by a new laboratory study from Lund University, published in Communications Biology, in which researchers examined bacteria from wound infections in patients in Ukraine. In just eight days, there was an increase in the bacteria's resistance to an antibiotic used as a last resort for difficult-to-treat infections.",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-heavy-metals-war-contribute-antibiotic.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "resistance",
+        "bacteria",
+        "heavy",
+        "metals",
+        "antibiotic",
+        "increase",
+        "infections",
+        "contribute"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T12:35:50.153536+00:00"
+    },
+    {
+      "id": "rss-868ed266bc14",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Q&A: What should people do to recover from a stroke?",
+      "authors": "Medical Xpress",
+      "abstract": "The frequency of strokes in the U.S. is expected to nearly double in the next 25 years, according to the American Heart Association. Strokes occur when the brain stops getting oxygen because of a blood clot or bleeding in the brain. Additionally, 1 in 3 stroke survivors lose some or all language skills due to a condition called aphasia.",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-qa-people-recover.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "stroke",
+        "strokes",
+        "brain",
+        "what",
+        "should",
+        "people",
+        "recover",
+        "frequency"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T12:35:50.153795+00:00"
+    },
+    {
+      "id": "rss-69fc1b8e72bb",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "US life expectancy hit another record high in 2025",
+      "authors": "Medical Xpress",
+      "abstract": "U.S. life expectancy hit another record last year, surpassing 79 years. The improvement—to a little over 79 years and 3 months—was the result of declining death rates for most of the nation's top killers. Of the top 10 causes of death, only the death rate for flu and pneumonia increased last year, according to a federal report released Thursday.",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-life-high.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "death",
+        "life",
+        "expectancy",
+        "another",
+        "record",
+        "last",
+        "year",
+        "years"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T12:35:50.154031+00:00"
+    },
+    {
+      "id": "rss-f2168df248d8",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "If a holiday ritual is starting to feel like a burden, here's how to make changes",
+      "authors": "Medical Xpress",
+      "abstract": "Daniel Maghini and his extended family celebrated Christmas with a yearly Secret Santa exchange for about a decade, but the fun was wearing thin.",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-holiday-ritual-burden.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "holiday",
+        "ritual",
+        "starting",
+        "feel",
+        "like",
+        "burden",
+        "here",
+        "make"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T12:35:50.154207+00:00"
+    },
     {
       "id": "rss-9952abafbd68",
       "discipline": "clinical",
@@ -36,7 +228,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.175134+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.154388+00:00"
     },
     {
       "id": "rss-98533e8b49ae",
@@ -68,7 +260,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.175266+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.154548+00:00"
     },
     {
       "id": "rss-d561e981f3f6",
@@ -100,7 +292,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.175391+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.154776+00:00"
     },
     {
       "id": "rss-d6604deffcd8",
@@ -132,7 +324,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.175515+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.154970+00:00"
     },
     {
       "id": "rss-9585f3337872",
@@ -164,7 +356,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.175647+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.155183+00:00"
     },
     {
       "id": "rss-1c914fdb11d2",
@@ -196,7 +388,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.175775+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.155380+00:00"
     },
     {
       "id": "rss-444fe6305c1f",
@@ -228,7 +420,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.175901+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.155616+00:00"
     },
     {
       "id": "rss-d091aa3b72ca",
@@ -260,205 +452,13 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.176036+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.155834+00:00"
     },
     {
-      "id": "rss-86cac86b715e",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Multiple micronutrient supplements in pregnancy likely cut low birth weight risk",
-      "authors": "Medical Xpress",
-      "abstract": "An updated review published in the Cochrane Database of Systematic Reviews has found that taking multiple micronutrient supplements (MMS) containing iron and folic acid during pregnancy probably reduces the risk of babies being born with low birth weight or small for gestational age in low- and middle-income countries, compared with iron supplementation with or without folic acid.",
-      "date": "2026-12-18",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-multiple-micronutrient-supplements-pregnancy-birth.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "multiple",
-        "micronutrient",
-        "supplements",
-        "pregnancy",
-        "birth",
-        "weight",
-        "risk",
-        "iron"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.176163+00:00"
-    },
-    {
-      "id": "rss-c954d51a8d7f",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Weight loss treatments: Your options explained",
-      "authors": "Medical Xpress",
-      "abstract": "Losing weight is not always as simple as eating less and exercising more.",
-      "date": "2026-12-18",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-weight-loss-treatments-options.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "weight",
-        "loss",
-        "treatments",
-        "your",
-        "options",
-        "explained",
-        "losing",
-        "always"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.176257+00:00"
-    },
-    {
-      "id": "rss-5cc65997a1f5",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Oral microbiome may help explain HPV-related cancer risk",
-      "authors": "Medical Xpress",
-      "abstract": "At any given time, roughly 1 in 14 adults in the United States has an oral human papillomavirus (HPV) infection. Most of them never even know they have it. But for some people, oral HPV infections can last for decades and lead to cancer in their mouth, throat and tonsils. New research from the laboratory of Cleveland Clinic's Daniel McGrail, Ph.D., suggests that bacteria living in our mouths might explain that difference.",
-      "date": "2026-12-18",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-oral-microbiome-hpv-cancer.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "oral",
-        "explain",
-        "cancer",
-        "that",
-        "microbiome",
-        "help",
-        "hpv-related",
-        "risk"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.176406+00:00"
-    },
-    {
-      "id": "rss-d54a16cf7b00",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Higher urine albumin-to-creatinine ratios within normal range linked to increased mortality, MACE",
-      "authors": "Medical Xpress",
-      "abstract": "Higher urine albumin-to-creatinine ratios (ACRs) within the normal range are associated with increased risks for all-cause mortality, major adverse cardiovascular events (MACE), and kidney replacement therapy (KRT) in patients with chronic kidney disease (CKD), according to a study published online Dec. 10 in JAMA Network Open.",
-      "date": "2026-12-18",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-higher-urine-albumin-creatinine-ratios.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "higher",
-        "urine",
-        "albumin-to-creatinine",
-        "ratios",
-        "within",
-        "normal",
-        "range",
-        "increased"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.176526+00:00"
-    },
-    {
-      "id": "rss-3643b66384de",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Study links endothelin-2 to hypertension-induced retinal degeneration",
-      "authors": "Medical Xpress",
-      "abstract": "Hypertension is a known risk factor for glaucoma, but the exact mechanism by which it leads to vision loss has remained unclear. A research team at The Hong Kong Polytechnic University (PolyU) has identified endothelin-2 (EDN2), a signaling protein that affects vascular function, as a key factor. Uncovering this vascular signaling pathway offers hope for reducing the risk of permanent blindness in hypertensive patients.",
-      "date": "2026-12-18",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-links-endothelin-hypertension-retinal-degeneration.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "endothelin-",
-        "risk",
-        "factor",
-        "signaling",
-        "vascular",
-        "links",
-        "hypertension-induced",
-        "retinal"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.176663+00:00"
-    },
-    {
-      "id": "rss-7173c2bcdc2f",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Combining treatments may help patients gain quicker control of lupus",
-      "authors": "Medical Xpress",
-      "abstract": "Combining two existing treatments commonly used for severe lupus provides improved control of the illness and allows for reduced steroid exposure, suggests new UCL and UCLH-led research.",
-      "date": "2026-12-18",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-combining-treatments-patients-gain-quicker.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "combining",
-        "treatments",
-        "control",
-        "lupus",
-        "help",
-        "patients",
-        "gain",
-        "quicker"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.176769+00:00"
-    },
-    {
-      "id": "rss-fe8cf5bae6c8",
+      "id": "rss-6efd3ae8336d",
       "discipline": "cs",
       "type": "news",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "authors": "TechCrunch AI",
       "abstract": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
       "date": "2026-12-18",
@@ -473,18 +473,18 @@
         "thinking",
         "machines",
         "real-time",
-        "after",
         "launches",
         "limited",
         "preview",
-        "about"
+        "after",
+        "bumpy"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.302658+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.235477+00:00"
     },
     {
       "id": "rss-5e3a352c34e0",
@@ -516,7 +516,39 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.302793+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.235751+00:00"
+    },
+    {
+      "id": "openalex-f458c1a85b64",
+      "discipline": "cs",
+      "type": "paper",
+      "title": "Automated Machine Learning: From Model-Centric Optimization to AI Workflow Automation",
+      "authors": "Zhenqian Shen, Yongqi Zhang, Lanning Wei, Huan Qi Zhao, Quanming Yao",
+      "abstract": "Machine learning (ML) methods have been developing rapidly, but selecting and configuring appropriate methods to achieve desired performance has become increasingly difficult and time-consuming. To address this challenge, automated machine learning (AutoML) has emerged as a data-driven approach to identifying effective ML configurations for given tasks. In this paper, we provide a comprehensive survey of this topic. We begin by introducing typical AutoML practices and benchmark comparisons of representative AutoML methods. Based on AutoML practices, we summarize the general AutoML pipeline and categorize existing AutoML methods based on three main factors: search space, search algorithm and evaluation strategy. We further examine how AutoML interacts with large language models, agents and scientific applications. These developments expand AutoML from model-centric configuration toward...",
+      "date": "2026-12-17",
+      "year": 2026,
+      "journal": "ACM Computing Surveys",
+      "source": "ACM Computing Surveys",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1145/3874850",
+      "doi": "10.1145/3874850",
+      "pdfUrl": "https://doi.org/10.1145/3874850",
+      "keywords": [
+        "Artificial intelligence",
+        "Computer science",
+        "Machine learning",
+        "Pipeline (software)",
+        "Taxonomy (biology)",
+        "Machine Learning and Data Classification",
+        "Machine Learning in Materials Science",
+        "Machine Learning and Algorithms"
+      ],
+      "readTime": "1 min",
+      "citedBy": 635,
+      "qualityScore": 84.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T12:35:42.875507+00:00"
     },
     {
       "id": "rss-12e8311e66e7",
@@ -548,7 +580,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.302884+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.235919+00:00"
     },
     {
       "id": "rss-eea8923ded40",
@@ -580,7 +612,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.302983+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.236081+00:00"
     },
     {
       "id": "rss-827415c711c7",
@@ -612,7 +644,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.303077+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.236280+00:00"
     },
     {
       "id": "rss-bd7ef921f096",
@@ -644,7 +676,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.303164+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.236429+00:00"
     },
     {
       "id": "rss-c13de3aa530c",
@@ -676,7 +708,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.303293+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.236651+00:00"
     },
     {
       "id": "rss-04576416cc81",
@@ -708,7 +740,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.303379+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.236833+00:00"
     },
     {
       "id": "rss-c503f20a41f3",
@@ -740,7 +772,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.303454+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.236960+00:00"
     },
     {
       "id": "rss-ad46aec27c7e",
@@ -772,7 +804,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.303524+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.237077+00:00"
     },
     {
       "id": "rss-60d4e18d044c",
@@ -804,7 +836,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.303592+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.237185+00:00"
     },
     {
       "id": "rss-f952d3c8a77a",
@@ -836,13 +868,13 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.303672+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.237312+00:00"
     },
     {
-      "id": "rss-256c4eb7954d",
+      "id": "rss-d919a8dcd467",
       "discipline": "cs",
       "type": "news",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "authors": "TechCrunch AI",
       "abstract": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
       "date": "2026-12-17",
@@ -868,7 +900,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.303752+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.237439+00:00"
     },
     {
       "id": "rss-f1dd73657e4d",
@@ -900,7 +932,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.303831+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.237568+00:00"
     },
     {
       "id": "rss-b0f6398c8ae9",
@@ -932,7 +964,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.498117+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.334937+00:00"
     },
     {
       "id": "openalex-7d507d4dcb2f",
@@ -964,7 +996,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.495430+00:00"
+      "_retrievedAt": "2026-12-18T12:35:42.877835+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -996,7 +1028,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.095352+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.089007+00:00"
     },
     {
       "id": "rss-cb4a75ce97ee",
@@ -1028,7 +1060,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.749354+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.748148+00:00"
     },
     {
       "id": "rss-3ba4d3d6f899",
@@ -1060,7 +1092,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.749455+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.748421+00:00"
     },
     {
       "id": "rss-cd07239d90af",
@@ -1092,7 +1124,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.749704+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.749092+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -1124,7 +1156,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.094547+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.087625+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1156,7 +1188,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.498231+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.335115+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1188,7 +1220,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.498313+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.335254+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1220,7 +1252,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.498405+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.335403+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1252,7 +1284,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.498486+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.335531+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1284,7 +1316,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.498567+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.335688+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1316,7 +1348,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.498647+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.335818+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1348,7 +1380,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.498725+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.335940+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1380,7 +1412,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.498805+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.336070+00:00"
     },
     {
       "id": "rss-785078406fd5",
@@ -1412,14 +1444,14 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.498884+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.336195+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
       "discipline": "bio",
       "type": "paper",
       "title": "Autism genes converge on excitatory neurogenesis, implicating RNA-binding proteins and microtubule biology",
-      "authors": "Nawei Sun, Noam Teyssier, Belinda Wang, Sam Drake, Meghan Seyler, Yefim Zaltsman",
+      "authors": "Nawei Sun, Noam B. Teyssier, Belinda Wang, Sam Drake, Meghan Seyler, Yefim Zaltsman",
       "abstract": "Recent studies have identified over one hundred high-confidence (hc) autism spectrum disorder (ASD) genes. Systems biological and functional analyses on smaller subsets of these genes have consistently implicated excitatory neurogenesis. However, the extent to which the broader set of hcASD genes are involved in this process has not been explored systematically nor have the biological pathways underlying this convergence been identified. Here, we leveraged CROP-Seq to repress 87 hcASD genes in a human in vitro model of cortical neurogenesis. We identified 17 hcASD genes whose repression significantly alters developmental trajectory and results in a common cellular state characterized by disruptions in proliferation, differentiation, cell cycle, microtubule biology, and RNA-binding proteins (RBPs). We also characterized over 3000 differentially expressed genes, 286 of which had express...",
       "date": "2026-12-07",
       "year": 2026,
@@ -1444,7 +1476,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.095194+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.088680+00:00"
     },
     {
       "id": "rss-fda4a4e353f4",
@@ -1476,7 +1508,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.498985+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.336323+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1508,7 +1540,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.749821+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.749417+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1540,7 +1572,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.749943+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.749776+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1572,7 +1604,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.750083+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.750073+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1604,7 +1636,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.324336+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.880118+00:00"
     },
     {
       "id": "rss-0521656ebbeb",
@@ -1636,7 +1668,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.499069+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.336457+00:00"
     },
     {
       "id": "rss-abd6d7e4fb51",
@@ -1668,7 +1700,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.499152+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.336634+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1700,7 +1732,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.750399+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.750861+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1732,7 +1764,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.750567+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.751289+00:00"
     },
     {
       "id": "rss-c420932bef02",
@@ -1764,14 +1796,14 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.499228+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.336776+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
       "discipline": "clinical",
       "type": "paper",
       "title": "Objective Bayes Factor Based Model Selection for Zero-Inflated Microbiome Count Data Under Jeffreys Prior",
-      "authors": "Paramahansa Pramanik, Arnab K. Maity",
+      "authors": "Paramahansa Pramanik, Arnab Kumar Maity",
       "abstract": "Microbiome omics data including 16S rRNA reveal intriguing dynamic associations between the human microbiome and various disease states. Drastic changes in microbiota can be associated with factors like diet, hormonal cycles, diseases, and medical interventions. Along with the identification of specific bacteria taxa associated with diseases, recent advancements give evidence that metabolism, genetics, and environmental factors can model these microbial effects. As a result, often the interest is to select an appropriate model to carry out the further analysis. Toward this end, we propose the Bayes factor approach for model selection based on negative binomial, Poisson, zero-inflated negative binomial, and zero-inflated Poisson models with non-informative Jeffreys prior. We find that both in simulation studies and real data analysis, our Bayes factor remarkably outperform traditional...",
       "date": "2026-11-30",
       "year": 2026,
@@ -1796,7 +1828,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.693405+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.096501+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1828,7 +1860,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.750860+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.751936+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1860,7 +1892,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:38.751471+00:00"
+      "_retrievedAt": "2026-12-18T12:35:50.752907+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1892,7 +1924,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.324930+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.881603+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1920,11 +1952,11 @@
         "Information and Cyber Security"
       ],
       "readTime": "2 min",
-      "citedBy": 614,
+      "citedBy": 618,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.494257+00:00"
+      "_retrievedAt": "2026-12-18T12:35:42.875929+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -1956,7 +1988,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.095548+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.089378+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -1988,7 +2020,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.094702+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.087884+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -2020,7 +2052,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.324556+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.880654+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2052,7 +2084,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.495101+00:00"
+      "_retrievedAt": "2026-12-18T12:35:42.877296+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2084,7 +2116,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.094860+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.088137+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -2116,14 +2148,14 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.325808+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.883781+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
       "discipline": "cs",
       "type": "paper",
       "title": "Machine psychology for language models",
-      "authors": "Thilo Hagendorff, Ishita Dasgupta, Marcel Binz, Stephanie Chan, Andrew K. Lampinen, Jane X. Wang",
+      "authors": "Thilo Hagendorff, Ishita Dasgupta, Marcel Binz, Stephanie Chan, Andrew Kyle Lampinen, Jane X. Wang",
       "abstract": "Large language models (LLMs) show increasingly advanced emergent capabilities and are being incorporated across various societal domains. Understanding their behavior and reasoning abilities is therefore important. We argue that a fruitful direction for research is engaging LLMs in experiments inspired by psychology that have traditionally been aimed at understanding human cognition and behavior. Here, we highlight and summarize theoretical perspectives, experimental paradigms, and computational analysis techniques that this approach brings to the table. It paves the way for a \"machine psychology\" for LLMs that goes beyond performance measurements and focuses instead on computational insights that move us toward a better understanding and discovery of emergent abilities and behavioral patterns in LLMs. We review existing work taking this approach, synthesize best practices, and highli...",
       "date": "2026-10-28",
       "year": 2026,
@@ -2144,11 +2176,11 @@
         "Explainable Artificial Intelligence (XAI)"
       ],
       "readTime": "1 min",
-      "citedBy": 330,
+      "citedBy": 331,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.495801+00:00"
+      "_retrievedAt": "2026-12-18T12:35:42.878478+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2176,11 +2208,11 @@
         "Genomics and Chromatin Dynamics"
       ],
       "readTime": "1 min",
-      "citedBy": 44,
+      "citedBy": 45,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.093927+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.086540+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2212,7 +2244,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.693993+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.097570+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2244,7 +2276,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.694690+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.098943+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2276,7 +2308,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.325125+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.882044+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2308,14 +2340,14 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.693557+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.096846+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
       "discipline": "geo",
       "type": "paper",
       "title": "Tracking recent extremes and interannual variability of global fire emissions using a near-real-time extension to the Global Fire Emissions Database",
-      "authors": "Yang Chen, Guido R. van der Werf, M. Mu, Dave van Wees, Joanne V. Hall, Louis Giglio",
+      "authors": "Yang Chen, Guido R. van der Werf, Mingquan Mu, Dave van Wees, Joanne V. Hall, Louis Giglio",
       "abstract": "The Global Fire Emissions Database (GFED) is widely used to quantify spatiotemporal variability and long-term trends in burned area and fire emissions, supporting assessments of fire impacts on ecosystems and atmospheric composition. GFED has historically relied on observations from the Moderate Resolution Imaging Spectroradiometer (MODIS), but orbital drift and planned sensor decommissioning pose challenges for maintaining record continuity and near-real-time (NRT) monitoring. Here we present the GFED5 near-real-time extension (GFED5NRT), a global fire emissions dataset that enables daily NRT analyses using active fire observations from the Visible Infrared Imaging Radiometer Suite (VIIRS). GFED5NRT uses biome- and region-specific lookup tables of effective fire area and fuel consumption, derived from VIIRS observations and standard GFED5 datasets, to estimate burned area and emissio...",
       "date": "2026-10-15",
       "year": 2026,
@@ -2340,7 +2372,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.325315+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.882538+00:00"
     },
     {
       "id": "openalex-8df1dcdbdfd4",
@@ -2372,7 +2404,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.095710+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.089738+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2404,7 +2436,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.323456+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.877973+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2432,11 +2464,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 1232,
+      "citedBy": 1233,
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.493399+00:00"
+      "_retrievedAt": "2026-12-18T12:35:42.874389+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2468,14 +2500,14 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.694853+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.099274+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
       "discipline": "geo",
       "type": "paper",
       "title": "Alaska North Slope HYDRATE 02 Geo Data Well (GDW) Downhole Logging, Pressure Coring, and Completion Operations and Data",
-      "authors": "Timothy S. Collett, Scott Marsteller, Ray M. Boswell, William F. Waite, Stephen C. Phillips, J. Pohlman",
+      "authors": "Timothy S. Collett, Scott Marsteller, Ray M. Boswell, William F. Waite, Stephen C. Phillips, John W. Pohlman",
       "abstract": "The “Collaborative Gas Hydrate R&D Project in Alaska,” led by the Japan Organization for Metals and Energy Security (JOGMEC), the U.S. Department of Energy (DOE), and the U.S. Geological Survey, aims to examine and assess gas hydrate reservoir systems, their production behavior, potential environmental impacts, and extraction methodologies. The existing oil and gas infrastructure on the Alaska North Slope (ANS) has enabled long-term field studies and helped pave the way for evaluating Alaska’s gas hydrate production characteristics. In February 2023, a significant milestone was reached in Alaska’s history of gas hydrate-related energy studies with the establishment of a gas hydrate production test site in the Prudhoe Bay Unit (PBU) (an industry operational area). The pressure drawdown tests at this site started on October 24, 2023, and were completed on July 30, 2024. This endeavor fo...",
       "date": "2026-10-01",
       "year": 2026,
@@ -2500,7 +2532,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.324098+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.879515+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2532,7 +2564,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.493668+00:00"
+      "_retrievedAt": "2026-12-18T12:35:42.874802+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2564,7 +2596,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.494463+00:00"
+      "_retrievedAt": "2026-12-18T12:35:42.876249+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2596,7 +2628,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.495269+00:00"
+      "_retrievedAt": "2026-12-18T12:35:42.877561+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2628,7 +2660,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.495625+00:00"
+      "_retrievedAt": "2026-12-18T12:35:42.878175+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2660,7 +2692,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.496005+00:00"
+      "_retrievedAt": "2026-12-18T12:35:42.878866+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2692,7 +2724,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.496177+00:00"
+      "_retrievedAt": "2026-12-18T12:35:42.879217+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2724,7 +2756,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.496369+00:00"
+      "_retrievedAt": "2026-12-18T12:35:42.879603+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2756,7 +2788,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.094153+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.086919+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2788,7 +2820,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.322898+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.876701+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2820,7 +2852,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.323300+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.877597+00:00"
     },
     {
       "id": "openalex-be9ca80f43dd",
@@ -2852,7 +2884,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.325998+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.884214+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2880,11 +2912,11 @@
         "Research, Science, and Academia"
       ],
       "readTime": "1 min",
-      "citedBy": 125,
+      "citedBy": 126,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.093187+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.085340+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2916,7 +2948,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.692828+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.095369+00:00"
     },
     {
       "id": "openalex-3dd652be759c",
@@ -2948,7 +2980,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.695050+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.099653+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -2980,14 +3012,14 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.094393+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.087358+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
       "discipline": "clinical",
       "type": "paper",
       "title": "The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development",
-      "authors": "Harrison G. Zhang, Peter Eckmann, Jiacheng Miao, Andrew B. Mahon, James Zou",
+      "authors": "Harrison G. Zhang, Peter Eckmann, Jiacheng Miao, Andrew B. Mahon, James Y. Zou",
       "abstract": "Drug development requires evidence integration across biological scales and modalities, but relevant tools are fragmented. We introduce the Virtual Biotech, an organization of artificial intelligence (AI) agents modeled on a drug-development company, with agentic divisions spanning target discovery, safety assessment, modality selection, and clinical development. We demonstrate its utility at three drug-development decision points. First, more than 37,000 agents annotated outcomes from 55,984 trials and found that drugs targeting cell type-specific genes were 48% more likely to reach market with 32% fewer adverse events. Second, it integrated multimodal evidence to propose a therapeutic strategy in lung cancer. Third, it analyzed a terminated ulcerative colitis trial and inferred potential mechanisms of failure. These results demonstrate that human-guided multi-agent systems can condu...",
       "date": "2026-09-17",
       "year": 2026,
@@ -3012,7 +3044,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.693234+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.096173+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -3044,14 +3076,14 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.323657+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.878442+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
       "discipline": "bio",
       "type": "paper",
       "title": "Reimagining research papers as interactive and reliable AI agents",
-      "authors": "Jiacheng Miao, Joe R. Davis, Yaohui Zhang, Jonathan K. Pritchard, James Zou",
+      "authors": "Jiacheng Miao, Joe R. Davis, Yaohui Zhang, Jonathan K. Pritchard, James Y. Zou",
       "abstract": "Here we introduce Paper2Agent, an automated framework that converts research papers into artificial intelligence (AI) agents. Paper2Agent transforms research output from passive artefacts into active systems that accelerate use and discovery. Conventional research papers require readers to understand and adapt the paper's code, data and methods to their work, creating barriers to dissemination and reuse. Paper2Agent addresses this challenge by converting a paper into an AI agent that functions as a virtual corresponding author, exposing its manuscript, supplementary materials, datasets, code and workflows as active, agent-native knowledge rather than static text. It analyses the paper and codebase using multiple agents to construct a model context protocol (MCP) server, then generates and runs tests to refine and increase robustness of the MCP. These paper MCPs can be connected to a c...",
       "date": "2026-09-16",
       "year": 2026,
@@ -3076,7 +3108,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.093400+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.085686+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3108,7 +3140,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.323126+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.877165+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3140,7 +3172,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.325571+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.883192+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3172,7 +3204,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.694525+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.098599+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3204,7 +3236,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.093733+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.086230+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3236,39 +3268,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.494904+00:00"
-    },
-    {
-      "id": "openalex-ee7054085a86",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "VLA-RL: Towards Masterful and General Robotic Manipulation with Scalable Reinforcement Learning",
-      "authors": "Guanxing Lu, Wenkai Guo, Chubin Zhang, Yuheng Zhou, Haonan Jiang, Zifeng Gao",
-      "abstract": "Recent high-capacity vision-language-action (VLA) models perform well on robotic manipulation by imitating human demonstrations, yet limited state coverage in offline data still causes failures in out-of-distribution scenarios. An exploration-based approach that improves from online data at test time can address this gap. We present VLA-RL, a systematic framework that leverages online reinforcement learning (RL) to improve pretrained auto-regressive VLAs on downstream tasks. Within a unified perspective, we cast robotic manipulation trajectories as multi-modal, multi-turn conversations to make RL optimization compatible with auto-regressive VLAs. To handle sparse rewards, we fine-tune a pretrained vision-language model as a robotic process reward model trained with pseudo reward labels from automatically extracted task segments. To scale up, we identify practical strategies that impro...",
-      "date": "2026-09-01",
-      "year": 2026,
-      "journal": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "source": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1109/iros61738.2026.11776895",
-      "doi": "10.1109/iros61738.2026.11776895",
-      "pdfUrl": "https://arxiv.org/pdf/2505.18719",
-      "keywords": [
-        "Computer science",
-        "Reinforcement learning",
-        "Artificial intelligence",
-        "Scalability",
-        "Task (project management)",
-        "Robot Manipulation and Learning",
-        "Reinforcement Learning in Robotics",
-        "Multimodal Machine Learning Applications"
-      ],
-      "readTime": "1 min",
-      "citedBy": 281,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.496561+00:00"
+      "_retrievedAt": "2026-12-18T12:35:42.877019+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3296,11 +3296,11 @@
         "Computational Drug Discovery Methods"
       ],
       "readTime": "1 min",
-      "citedBy": 236,
+      "citedBy": 237,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.092973+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.085017+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3332,7 +3332,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.693787+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.097229+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3364,7 +3364,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.694368+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.098258+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3396,7 +3396,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.323823+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.878879+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3428,7 +3428,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:33.324760+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.881184+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3460,14 +3460,14 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.693078+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.095866+00:00"
     },
     {
       "id": "openalex-4e0ac9f277d3",
       "discipline": "cs",
       "type": "paper",
       "title": "Bayesian Workflow",
-      "authors": "Andrew Gelman, Aki Vehtari, Richard McElreath, Daniel Simpson, Charles C. Margossian, Yuling Yao",
+      "authors": "Andrew E. Gelman, Aki Vehtari, Richard McElreath, Daniel Simpson, Charles C. Margossian, Yuling Yao",
       "abstract": "Bayesian statistics and statistical practice have evolved over the years, driven by advancements in theory, methods, and computational tools. Bayesian Workflow explores the intricate workflows of applied Bayesian statistics, aiming to uncover the tacit knowledge often overlooked in published papers and textbooks. By systematizing the process of Bayesian model development, the book seeks to improve applied analyses and inspire future innovations in theory, methods, and software. It emphasizes the importance of iterative model building, model checking, computational troubleshooting, and simulated-data experimentation, offering a comprehensive perspective on statistical analysis. Through detailed examples and practical guidance, the book bridges the gap between theory and application, empowering practitioners and researchers to navigate the complexities of Bayesian inference. It is not a...",
       "date": "2026-08-28",
       "year": 2026,
@@ -3488,11 +3488,11 @@
         "Bayesian Modeling and Causal Inference"
       ],
       "readTime": "2 min",
-      "citedBy": 769,
+      "citedBy": 771,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.493979+00:00"
+      "_retrievedAt": "2026-12-18T12:35:42.875227+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3520,11 +3520,11 @@
         "T-cell and B-cell Immunology"
       ],
       "readTime": "1 min",
-      "citedBy": 80,
+      "citedBy": 81,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.093559+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.085947+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3552,11 +3552,11 @@
         "Cardiac Ischemia and Reperfusion"
       ],
       "readTime": "21 min",
-      "citedBy": 91,
+      "citedBy": 94,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.690386+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.089316+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3584,11 +3584,11 @@
         "Cardiovascular and exercise physiology"
       ],
       "readTime": "19 min",
-      "citedBy": 82,
+      "citedBy": 83,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.692458+00:00"
+      "_retrievedAt": "2026-12-18T12:35:45.094612+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3620,7 +3620,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:31.494675+00:00"
+      "_retrievedAt": "2026-12-18T12:35:42.876637+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3652,7 +3652,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T05:12:32.095037+00:00"
+      "_retrievedAt": "2026-12-18T12:35:44.088397+00:00"
     }
   ]
 }
