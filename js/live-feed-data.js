@@ -1,5 +1,5 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-12-18T12:35:51.162149+00:00",
+  "generatedAt": "2026-12-18T21:54:36.970767+00:00",
   "total": 114,
   "sources": [
     "RSS",
@@ -7,452 +7,516 @@ window.LIVE_FEED_DATA = {
   ],
   "papers": [
     {
-      "id": "rss-c00861f68927",
+      "id": "rss-90fb173fe31d",
       "discipline": "clinical",
       "type": "news",
-      "title": "Cannabis use associated with higher pain and opioid use after surgery",
+      "title": "Triple burden of malnutrition hits Ecuador's youngest children",
       "authors": "Medical Xpress",
-      "abstract": "Trauma surgery patients who screened positive for THC before surgery experienced higher levels of pain and used more opioids during recovery, according to new research led by UTHealth Houston. The study was published in Anesthesia & Analgesia.",
+      "abstract": "Ecuador is facing a \"triple burden\" of malnutrition in early childhood, in which undernutrition, obesity and anemia coexist, according to a study led by researchers at City St George's and published in The Lancet Regional Health—Americas.",
       "date": "2026-12-18",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-cannabis-higher-pain-opioid-surgery.html",
+      "url": "https://medicalxpress.com/news/2026-12-triple-burden-malnutrition-ecuador-youngest.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "surgery",
-        "higher",
-        "pain",
-        "cannabis",
-        "associated",
-        "opioid",
-        "after",
-        "trauma"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.152882+00:00"
-    },
-    {
-      "id": "rss-524817650206",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Survey finds alternative payment models account for nearly half of US health care payments as growth plateaus",
-      "authors": "Medical Xpress",
-      "abstract": "After a period of steady gains, growth in alternative payment models has plateaued. Across all lines of business, 43.7% of U.S. health care payments in 2025 flowed through alternative payment models (APMs) with real cost and quality accountability. That is down slightly from 44.9% in 2024 and only modestly above 41% in 2020, according to the annual APM Measurement Effort survey released by West Health and Catalyst for Payment Reform (CPR).",
-      "date": "2026-12-18",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-survey-alternative-payment-account-health.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "payment",
-        "alternative",
-        "health",
-        "survey",
-        "care",
-        "payments",
-        "growth",
-        "finds"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.153241+00:00"
-    },
-    {
-      "id": "rss-6a35603363e4",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Heavy metals from war may contribute to increased antibiotic resistance",
-      "authors": "Medical Xpress",
-      "abstract": "Heavy metals released into the environment during wartime can increase bacteria's resistance to antibiotics. This is shown by a new laboratory study from Lund University, published in Communications Biology, in which researchers examined bacteria from wound infections in patients in Ukraine. In just eight days, there was an increase in the bacteria's resistance to an antibiotic used as a last resort for difficult-to-treat infections.",
-      "date": "2026-12-18",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-heavy-metals-war-contribute-antibiotic.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "resistance",
-        "bacteria",
-        "heavy",
-        "metals",
-        "antibiotic",
-        "increase",
-        "infections",
-        "contribute"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.153536+00:00"
-    },
-    {
-      "id": "rss-868ed266bc14",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Q&A: What should people do to recover from a stroke?",
-      "authors": "Medical Xpress",
-      "abstract": "The frequency of strokes in the U.S. is expected to nearly double in the next 25 years, according to the American Heart Association. Strokes occur when the brain stops getting oxygen because of a blood clot or bleeding in the brain. Additionally, 1 in 3 stroke survivors lose some or all language skills due to a condition called aphasia.",
-      "date": "2026-12-18",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-qa-people-recover.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "stroke",
-        "strokes",
-        "brain",
-        "what",
-        "should",
-        "people",
-        "recover",
-        "frequency"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.153795+00:00"
-    },
-    {
-      "id": "rss-69fc1b8e72bb",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "US life expectancy hit another record high in 2025",
-      "authors": "Medical Xpress",
-      "abstract": "U.S. life expectancy hit another record last year, surpassing 79 years. The improvement—to a little over 79 years and 3 months—was the result of declining death rates for most of the nation's top killers. Of the top 10 causes of death, only the death rate for flu and pneumonia increased last year, according to a federal report released Thursday.",
-      "date": "2026-12-18",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-life-high.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "death",
-        "life",
-        "expectancy",
-        "another",
-        "record",
-        "last",
-        "year",
-        "years"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.154031+00:00"
-    },
-    {
-      "id": "rss-f2168df248d8",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "If a holiday ritual is starting to feel like a burden, here's how to make changes",
-      "authors": "Medical Xpress",
-      "abstract": "Daniel Maghini and his extended family celebrated Christmas with a yearly Secret Santa exchange for about a decade, but the fun was wearing thin.",
-      "date": "2026-12-18",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-holiday-ritual-burden.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "holiday",
-        "ritual",
-        "starting",
-        "feel",
-        "like",
+        "triple",
         "burden",
-        "here",
-        "make"
+        "malnutrition",
+        "ecuador",
+        "hits",
+        "youngest",
+        "children",
+        "facing"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.154207+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.805856+00:00"
     },
     {
-      "id": "rss-9952abafbd68",
+      "id": "rss-abb1be9be7f0",
       "discipline": "clinical",
       "type": "news",
-      "title": "Ebola survey in DRC reveals what people know and who they trust with their lives",
+      "title": "Molecular brake keeps prostate cancer from turning more aggressive in lab models",
       "authors": "Medical Xpress",
-      "abstract": "The 2026 epidemic of the Bundibugyo Ebola virus began around February in the Democratic Republic of Congo (DRC). It was declared in May 2026, and by mid-December, more than 13,000 cases and nearly 6,500 deaths were confirmed.",
+      "abstract": "A team of researchers at Memorial Sloan Kettering Cancer Center (MSK) has identified what appears to be a critical biological brake that prevents common prostate cancers from transforming into one of the disease's deadliest forms. The discovery, published in Science, could eventually lead to treatments that stop or even reverse the development of neuroendocrine prostate cancer (NEPC).",
       "date": "2026-12-18",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-ebola-survey-drc-reveals-people.html",
+      "url": "https://medicalxpress.com/news/2026-12-molecular-prostate-cancer-aggressive-lab.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "ebola",
-        "survey",
-        "reveals",
-        "what",
-        "people",
-        "know",
-        "they",
-        "trust"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.154388+00:00"
-    },
-    {
-      "id": "rss-98533e8b49ae",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Back, side or stomach? How to pick the right sleep position for your body",
-      "authors": "Medical Xpress",
-      "abstract": "If you were asked your favorite sleep position, you'd probably be able to answer pretty quickly.",
-      "date": "2026-12-18",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-side-stomach-position-body.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "sleep",
-        "position",
-        "your",
-        "back",
-        "side",
-        "stomach",
-        "pick",
-        "right"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.154548+00:00"
-    },
-    {
-      "id": "rss-d561e981f3f6",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Mathematicians model the spread of influenza",
-      "authors": "Medical Xpress",
-      "abstract": "Can flu forecasting be more reliable than weather forecasting? That question is driving researchers at the University of Alberta as they collaborate with experts in epidemiology, public health and policy to create modeling tools that support the health system's response to seasonal viruses.",
-      "date": "2026-12-18",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-mathematicians-influenza.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "forecasting",
+        "prostate",
+        "cancer",
+        "brake",
         "that",
-        "health",
-        "mathematicians",
-        "spread",
-        "influenza",
+        "molecular",
+        "keeps",
+        "turning",
+        "more"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T21:54:36.806038+00:00"
+    },
+    {
+      "id": "rss-06085ae02462",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Finding it hard to stay active because of a disability? Here are 5 things that can help",
+      "authors": "Medical Xpress",
+      "abstract": "We all know being physically active is good for our health. But for the 5.5 million Australians living with disability, being active isn't as simple as following advice to \"move more.\"",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-hard-stay-disability.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "active",
+        "disability",
+        "being",
+        "finding",
+        "hard",
+        "stay",
+        "because",
+        "here"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T21:54:36.806175+00:00"
+    },
+    {
+      "id": "rss-f3191b0815f8",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Large colorectal cancer study reveals warning signs in younger adults and impact of earlier screening",
+      "authors": "Medical Xpress",
+      "abstract": "A new study led by researchers at The University of Texas MD Anderson Cancer Center found that lowering the recommended colorectal cancer screening age to 45 was associated with a substantial increase in cancer detection through screening, while symptoms and medical emergencies remained the primary reasons for diagnosis among younger patients.",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-large-colorectal-cancer-reveals-younger.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "cancer",
+        "screening",
+        "colorectal",
+        "younger",
+        "large",
+        "reveals",
+        "warning",
+        "signs"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T21:54:36.806353+00:00"
+    },
+    {
+      "id": "rss-588835c096ff",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "New immune-boosting drug shows promise when paired with radiotherapy",
+      "authors": "Medical Xpress",
+      "abstract": "Encouraging preclinical results indicate that a next-generation cancer immunotherapy could enhance the effectiveness of radiotherapy and help the immune system mount a stronger attack on tumors. A research team led by scientists at The Institute of Cancer Research, London, investigated a new drug known as BI-1703880, a synthetic molecule designed to stimulate the body's innate immune response against cancer. BI-1703880 works by activating the STING (stimulator of interferon genes) protein, which has a key role in immunity.",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-immune-boosting-drug-paired-radiotherapy.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "cancer",
+        "drug",
+        "radiotherapy",
+        "immune",
+        "immune-boosting",
+        "shows",
+        "promise",
+        "when"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T21:54:36.806531+00:00"
+    },
+    {
+      "id": "rss-d6cfbaff99bd",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Number games: Why two statistics that mean the same thing can seem so different",
+      "authors": "Medical Xpress",
+      "abstract": "We encounter statistics daily, from weather forecasts to personal health data. What we might not realize, however, is that two numbers with exactly the same meaning can leave us with very different impressions.",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-games-statistics.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "statistics",
+        "that",
+        "same",
+        "different",
+        "number",
+        "games",
+        "mean",
+        "thing"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T21:54:36.806663+00:00"
+    },
+    {
+      "id": "rss-4f0df81f9f68",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Forecasting tool could flag dominant SARS-CoV-2 mutations months in advance",
+      "authors": "Medical Xpress",
+      "abstract": "The Faculty of Medicine (CU Medicine) at The Chinese University of Hong Kong (CUHK) has developed Beth-2, a novel computational biology method that analyzes deep sequencing data of viral genomes from individuals infected with SARS-CoV-2 to identify mutations that may become predominant in the future.",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-tool-flag-dominant-sars-cov.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "sars-cov-",
+        "mutations",
+        "medicine",
+        "that",
+        "forecasting",
+        "tool",
+        "could",
+        "flag"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T21:54:36.806802+00:00"
+    },
+    {
+      "id": "rss-caf481b7d09e",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Experiences of racism are linked to depression and suicidal thoughts among Colorado teens",
+      "authors": "Medical Xpress",
+      "abstract": "Black, Asian American and Latino high school students in Colorado are far more likely than their white classmates to report experiences of racism. The more of those experiences they report, the more likely they are to report mental health concerns, such as feeling depressed and experiencing suicidal thoughts, according to our analysis of the 2023 Healthy Kids Colorado Survey.",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-racism-linked-depression-suicidal-thoughts.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "experiences",
+        "colorado",
         "more",
-        "reliable"
+        "report",
+        "racism",
+        "suicidal",
+        "thoughts",
+        "likely"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.154776+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.806950+00:00"
     },
     {
-      "id": "rss-d6604deffcd8",
+      "id": "rss-73aa9ccca7b1",
       "discipline": "clinical",
       "type": "news",
-      "title": "New guidance on genetic testing for living kidney donor evaluation",
+      "title": "Organoids reveal that the shape and size of developing tissues play a role in the formation of the nervous system",
       "authors": "Medical Xpress",
-      "abstract": "The American College of Medical Genetics and Genomics (ACMG) has published a new Points to Consider statement in Genetics in Medicine addressing the use of genetic and genomic testing in the evaluation of living kidney donor candidates, an area where the rapid expansion of genetic testing has outpaced formal clinical guidance.",
+      "abstract": "How do the brain and spinal cord form in the earliest stages of life? This is a crucial question for understanding certain congenital abnormalities of the nervous system. Two studies conducted by a team in the Department of Biomedical Sciences (DSB) in the Faculty of Biology and Medicine (FBM) at the University of Lausanne (Unil) shed new light on this question.",
       "date": "2026-12-18",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-guidance-genetic-kidney-donor.html",
+      "url": "https://medicalxpress.com/news/2026-12-organoids-reveal-size-tissues-play.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "genetic",
-        "testing",
-        "guidance",
-        "living",
-        "kidney",
-        "donor",
-        "evaluation",
-        "genetics"
+        "nervous",
+        "system",
+        "this",
+        "question",
+        "organoids",
+        "reveal",
+        "that",
+        "shape"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.154970+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.807100+00:00"
     },
     {
-      "id": "rss-9585f3337872",
+      "id": "rss-2bfad7afe3c4",
       "discipline": "clinical",
       "type": "news",
-      "title": "Neuron hyperactivity may contribute to muscle weakness",
+      "title": "Sugar and collagen: The chemistry of aging",
       "authors": "Medical Xpress",
-      "abstract": "Growing old is inevitable, but the effects of aging may not have to be. According to a new study from the University of Missouri School of Medicine, hyperactivity in one region of the brain may contribute to age-related weakness, making it a potential target for future therapies for aging and some neurological disorders. \"Motor Cortex Hyperexcitability Is Coupled to Neuromuscular Dysfunction in Aged Mice\" is published in Aging Cell.",
+      "abstract": "Collagen has become a buzzword in the health and beauty industries, with supplements promising everything from younger-looking skin to healthier joints. But one factor that influences how collagen functions is the sugar already circulating in your bloodstream.",
       "date": "2026-12-18",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-neuron-hyperactivity-contribute-muscle-weakness.html",
+      "url": "https://medicalxpress.com/news/2026-12-sugar-collagen-chemistry-aging.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
+        "collagen",
+        "sugar",
+        "chemistry",
         "aging",
-        "hyperactivity",
-        "contribute",
-        "weakness",
-        "neuron",
-        "muscle",
-        "growing",
-        "inevitable"
+        "become",
+        "buzzword",
+        "health",
+        "beauty"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.155183+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.807223+00:00"
     },
     {
-      "id": "rss-1c914fdb11d2",
+      "id": "rss-24267dc0b321",
       "discipline": "clinical",
       "type": "news",
-      "title": "Red light therapy: What does the science tell us?",
+      "title": "Genetics and environment may hold clues to risk for multiple sclerosis",
       "authors": "Medical Xpress",
-      "abstract": "Red light therapy is increasingly marketed for skin health, pain relief and recovery, but what does the scientific evidence actually tell us? Nottingham Trent University's Professor Gareth Cave explains how it works, where it shows promise and how NTU researchers are investigating its potential to improve outcomes for people living with the long-term effects of cancer treatment.",
+      "abstract": "Multiple sclerosis (MS) is an autoimmune disease of the central nervous system that occurs worldwide, but the risk of experiencing it varies greatly among different populations.",
       "date": "2026-12-18",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-red-therapy-science.html",
+      "url": "https://medicalxpress.com/news/2026-12-genetics-environment-clues-multiple-sclerosis.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "light",
-        "therapy",
-        "what",
-        "does",
-        "tell",
-        "increasingly",
-        "marketed",
-        "skin"
+        "risk",
+        "multiple",
+        "sclerosis",
+        "genetics",
+        "environment",
+        "hold",
+        "clues",
+        "autoimmune"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.155380+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.807360+00:00"
     },
     {
-      "id": "rss-444fe6305c1f",
+      "id": "rss-ffc51bfcf58d",
       "discipline": "clinical",
       "type": "news",
-      "title": "Analysis challenges evidence linking a common pregnancy pain reliever to daughters' fertility",
+      "title": "Potential new treatment strategy for pregnancy-related heart failure",
       "authors": "Medical Xpress",
-      "abstract": "Acetaminophen is used to treat pain and fever. Writing in Human Reproduction Open, hospital pharmacist Paola Mian and perinatologist Sanne Gordijn of the University Medical Center Groningen (UMCG) concluded that the findings of a Danish study on ovarian development do not warrant changing current guidance on the drug's use during pregnancy.",
+      "abstract": "Pregnancy-related heart failure (peripartum cardiomyopathy, PPCM) affects 1 in every 1,000 to 2,000 women who were previously free of heart disease. In severe cases, there is a risk of cardiogenic shock. Researchers at Hannover Medical School have shown in a study that the established drug levosimendan is of limited use for PPCM patients.",
       "date": "2026-12-18",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-analysis-evidence-linking-common-pregnancy.html",
+      "url": "https://medicalxpress.com/news/2026-12-potential-treatment-strategy-pregnancy-heart.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "pregnancy",
-        "pain",
-        "challenges",
-        "evidence",
-        "linking",
-        "common",
-        "reliever",
-        "daughters"
+        "heart",
+        "pregnancy-related",
+        "failure",
+        "ppcm",
+        "potential",
+        "treatment",
+        "strategy",
+        "peripartum"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.155616+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.807499+00:00"
     },
     {
-      "id": "rss-d091aa3b72ca",
+      "id": "rss-f21565b6ac63",
       "discipline": "clinical",
       "type": "news",
-      "title": "The key to understanding long COVID may be the viral spike protein",
+      "title": "A matter of the heart: Understanding loneliness as a cardiovascular health concern",
       "authors": "Medical Xpress",
-      "abstract": "New research has found that in long COVID, the viral spike protein can persist in the small blood vessels for months to years after the infection clears and still cause disease. The findings from the study in The American Journal of Pathology shed light on the biological mechanisms underlying the disease and can inform prevention and treatment strategies.",
+      "abstract": "Growing evidence suggests loneliness can have big consequences for physical health, including a higher risk of cardiovascular disease. Yet despite its potential impact, loneliness remains an overlooked factor in heart health and patient care.",
       "date": "2026-12-18",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-key-covid-viral-spike-protein.html",
+      "url": "https://medicalxpress.com/news/2026-12-heart-loneliness-cardiovascular-health.html",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "long",
-        "covid",
-        "viral",
-        "spike",
-        "protein",
-        "disease",
+        "loneliness",
+        "health",
+        "heart",
+        "cardiovascular",
+        "matter",
         "understanding",
-        "found"
+        "concern",
+        "growing"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.155834+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.807626+00:00"
+    },
+    {
+      "id": "rss-f2967e7917d6",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Gliomas get their start through a twist in cell fate",
+      "authors": "Medical Xpress",
+      "abstract": "A mutation common in brain cancers known as gliomas drives their formation by switching cells' developmental fates, a preclinical study led by researchers in the Children's Medical Center Research Institute at UT Southwestern (CRI) shows. The findings, published in Science, could lead to new ways to fight gliomas, the most common primary brain cancers in adolescents and young adults.",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-gliomas-cell-fate.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "gliomas",
+        "their",
+        "common",
+        "brain",
+        "cancers",
+        "start",
+        "twist",
+        "cell"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T21:54:36.807770+00:00"
+    },
+    {
+      "id": "rss-c230ebab4769",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "authors": "TechCrunch AI",
+      "abstract": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "anthropic",
+        "pace",
+        "development",
+        "wall",
+        "street",
+        "wants",
+        "betting",
+        "acceleration"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T21:54:36.835199+00:00"
+    },
+    {
+      "id": "rss-1d8541e5d23e",
+      "discipline": "cs",
+      "type": "news",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "authors": "TechCrunch AI",
+      "abstract": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "chatgpt",
+        "what",
+        "openai",
+        "adds",
+        "live",
+        "video",
+        "chat",
+        "this"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T21:54:36.835366+00:00"
     },
     {
       "id": "rss-6efd3ae8336d",
@@ -460,7 +524,7 @@ window.LIVE_FEED_DATA = {
       "type": "news",
       "title": "Thinking Machines launches its real-time AI model in limited preview",
       "authors": "TechCrunch AI",
-      "abstract": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "abstract": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "date": "2026-12-18",
       "year": 2026,
       "journal": "TechCrunch AI",
@@ -484,7 +548,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.235477+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.835473+00:00"
     },
     {
       "id": "rss-5e3a352c34e0",
@@ -516,7 +580,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.235751+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.835568+00:00"
+    },
+    {
+      "id": "rss-a15fd7fa7acd",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "authors": "MIT News AI",
+      "abstract": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+      "date": "2026-12-18",
+      "year": 2026,
+      "journal": "MIT News AI",
+      "source": "MIT News AI",
+      "sourceApi": "RSS",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "concerto",
+        "biosciences",
+        "tapping",
+        "power",
+        "microbial",
+        "communities",
+        "alumni-founded",
+        "startup"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-18T21:54:36.874631+00:00"
     },
     {
       "id": "openalex-f458c1a85b64",
@@ -548,7 +644,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.875507+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.615081+00:00"
     },
     {
       "id": "rss-12e8311e66e7",
@@ -556,7 +652,7 @@ window.LIVE_FEED_DATA = {
       "type": "news",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "authors": "TechCrunch AI",
-      "abstract": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "abstract": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "date": "2026-12-17",
       "year": 2026,
       "journal": "TechCrunch AI",
@@ -580,7 +676,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.235919+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.835665+00:00"
     },
     {
       "id": "rss-eea8923ded40",
@@ -612,7 +708,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.236081+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.835753+00:00"
     },
     {
       "id": "rss-827415c711c7",
@@ -620,7 +716,7 @@ window.LIVE_FEED_DATA = {
       "type": "news",
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "authors": "TechCrunch AI",
-      "abstract": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "abstract": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
       "date": "2026-12-17",
       "year": 2026,
       "journal": "TechCrunch AI",
@@ -644,7 +740,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.236280+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.835842+00:00"
     },
     {
       "id": "rss-bd7ef921f096",
@@ -652,7 +748,7 @@ window.LIVE_FEED_DATA = {
       "type": "news",
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "authors": "TechCrunch AI",
-      "abstract": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "abstract": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
       "date": "2026-12-17",
       "year": 2026,
       "journal": "TechCrunch AI",
@@ -676,15 +772,15 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.236429+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.835939+00:00"
     },
     {
-      "id": "rss-c13de3aa530c",
+      "id": "rss-e6e7384b3aca",
       "discipline": "cs",
       "type": "news",
-      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "title": "Small pipes could be a big business — if Autofac can automate it",
       "authors": "TechCrunch AI",
-      "abstract": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+      "abstract": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]",
       "date": "2026-12-17",
       "year": 2026,
       "journal": "TechCrunch AI",
@@ -708,13 +804,13 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.236651+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.836078+00:00"
     },
     {
-      "id": "rss-04576416cc81",
+      "id": "rss-b8d22e6740c7",
       "discipline": "cs",
       "type": "news",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "authors": "TechCrunch AI",
       "abstract": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
       "date": "2026-12-17",
@@ -740,7 +836,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.236833+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.836176+00:00"
     },
     {
       "id": "rss-c503f20a41f3",
@@ -772,7 +868,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.236960+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.836279+00:00"
     },
     {
       "id": "rss-ad46aec27c7e",
@@ -804,7 +900,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.237077+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.836366+00:00"
     },
     {
       "id": "rss-60d4e18d044c",
@@ -836,7 +932,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.237185+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.836445+00:00"
     },
     {
       "id": "rss-f952d3c8a77a",
@@ -868,71 +964,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.237312+00:00"
-    },
-    {
-      "id": "rss-d919a8dcd467",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "authors": "TechCrunch AI",
-      "abstract": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "pocket",
-        "revenue",
-        "million",
-        "says",
-        "sold",
-        "devices",
-        "preps",
-        "launch"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.237439+00:00"
-    },
-    {
-      "id": "rss-f1dd73657e4d",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "authors": "TechCrunch AI",
-      "abstract": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "frontier",
-        "labs",
-        "chatbots",
-        "safety",
-        "aren",
-        "opening",
-        "user",
-        "testing"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.237568+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.836534+00:00"
     },
     {
       "id": "rss-b0f6398c8ae9",
@@ -964,7 +996,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.334937+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.874753+00:00"
     },
     {
       "id": "openalex-7d507d4dcb2f",
@@ -996,7 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.877835+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.616668+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -1028,7 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.089007+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.913163+00:00"
     },
     {
       "id": "rss-cb4a75ce97ee",
@@ -1060,7 +1092,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.748148+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.915932+00:00"
     },
     {
       "id": "rss-3ba4d3d6f899",
@@ -1092,7 +1124,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.748421+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.916045+00:00"
     },
     {
       "id": "rss-cd07239d90af",
@@ -1124,7 +1156,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.749092+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.916368+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -1156,7 +1188,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.087625+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.912204+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1188,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.335115+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.874862+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1220,7 +1252,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.335254+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.874959+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1252,7 +1284,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.335403+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.875073+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1284,7 +1316,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.335531+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.875167+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1316,7 +1348,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.335688+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.875286+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1348,7 +1380,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.335818+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.875384+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1380,7 +1412,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.335940+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.875475+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1412,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.336070+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.875573+00:00"
     },
     {
       "id": "rss-785078406fd5",
@@ -1444,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.336195+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.875668+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1476,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.088680+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.912976+00:00"
     },
     {
       "id": "rss-fda4a4e353f4",
@@ -1508,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.336323+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.875765+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1540,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.749417+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.916511+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1572,7 +1604,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.749776+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.916663+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1604,7 +1636,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.750073+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.916810+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1636,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.880118+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.548734+00:00"
     },
     {
       "id": "rss-0521656ebbeb",
@@ -1668,7 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.336457+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.875861+00:00"
     },
     {
       "id": "rss-abd6d7e4fb51",
@@ -1700,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.336634+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.875956+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1732,7 +1764,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.750861+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.917174+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1764,39 +1796,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.751289+00:00"
-    },
-    {
-      "id": "rss-c420932bef02",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Children, AI, and chatbots",
-      "authors": "MIT News AI",
-      "abstract": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
-      "date": "2026-12-01",
-      "year": 2026,
-      "journal": "MIT News AI",
-      "source": "MIT News AI",
-      "sourceApi": "RSS",
-      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "children",
-        "chatbots",
-        "during",
-        "this",
-        "year",
-        "arthur",
-        "miller",
-        "lecture"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.336776+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.917399+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -1828,7 +1828,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.096501+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.176710+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1860,7 +1860,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.751936+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.917750+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1892,7 +1892,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:50.752907+00:00"
+      "_retrievedAt": "2026-12-18T21:54:36.918467+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1924,7 +1924,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.881603+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.549431+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1956,7 +1956,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.875929+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.615403+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -1988,7 +1988,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.089378+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.913412+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -2020,7 +2020,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.087884+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.912405+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -2052,7 +2052,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.880654+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.548987+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2084,7 +2084,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.877296+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.616312+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2116,7 +2116,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.088137+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.912593+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -2148,7 +2148,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.883781+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.550443+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2180,7 +2180,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.878478+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.617065+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2212,7 +2212,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.086540+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.911536+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2244,7 +2244,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.097570+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.177374+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2276,7 +2276,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.098943+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.178171+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2308,7 +2308,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.882044+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.549636+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2340,7 +2340,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.096846+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.176887+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2372,7 +2372,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.882538+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.549857+00:00"
     },
     {
       "id": "openalex-8df1dcdbdfd4",
@@ -2404,7 +2404,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.089738+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.913597+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2436,7 +2436,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.877973+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.547714+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2468,7 +2468,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.874389+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.614205+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2500,7 +2500,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.099274+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.178391+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2532,7 +2532,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.879515+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.548453+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2564,7 +2564,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.874802+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.614551+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2596,7 +2596,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.876249+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.615629+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2628,7 +2628,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.877561+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.616494+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2660,7 +2660,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.878175+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.616877+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2692,7 +2692,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.878866+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.617286+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2724,7 +2724,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.879217+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.617479+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2756,7 +2756,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.879603+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.617688+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2788,7 +2788,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.086919+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.911784+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2820,7 +2820,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.876701+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.547077+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2852,7 +2852,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.877597+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.547535+00:00"
     },
     {
       "id": "openalex-be9ca80f43dd",
@@ -2884,7 +2884,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.884214+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.550645+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2916,7 +2916,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.085340+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.910676+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2948,7 +2948,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.095369+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.176019+00:00"
     },
     {
       "id": "openalex-3dd652be759c",
@@ -2980,7 +2980,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.099653+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.178619+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -3012,7 +3012,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.087358+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.912035+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -3044,7 +3044,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.096173+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.176510+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -3076,7 +3076,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.878442+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.547945+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -3108,7 +3108,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.085686+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.910915+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3140,7 +3140,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.877165+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.547329+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3172,7 +3172,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.883192+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.550146+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3204,7 +3204,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.098599+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.177980+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3236,7 +3236,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.086230+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.911311+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3268,7 +3268,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.877019+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.616096+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3300,7 +3300,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.085017+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.910439+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3332,7 +3332,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.097229+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.177145+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3364,7 +3364,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.098258+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.177801+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3396,7 +3396,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.878879+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.548140+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3428,7 +3428,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.881184+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.549221+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3460,7 +3460,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.095866+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.176323+00:00"
     },
     {
       "id": "openalex-4e0ac9f277d3",
@@ -3492,7 +3492,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.875227+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.614872+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3524,7 +3524,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.085947+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.911097+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3556,7 +3556,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.089316+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.173207+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3588,7 +3588,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:45.094612+00:00"
+      "_retrievedAt": "2026-12-18T21:54:33.175578+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3620,7 +3620,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:42.876637+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.615857+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3652,7 +3652,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-18T12:35:44.088397+00:00"
+      "_retrievedAt": "2026-12-18T21:54:32.912787+00:00"
     }
   ]
 };
