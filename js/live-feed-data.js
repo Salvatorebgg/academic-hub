@@ -1,11 +1,43 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-12-20T17:15:56.248176+00:00",
+  "generatedAt": "2026-12-20T21:30:41.161970+00:00",
   "total": 114,
   "sources": [
     "RSS",
     "OpenAlex"
   ],
   "papers": [
+    {
+      "id": "rss-8a0c7c184e13",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "'Shouldn't you be resting?' Why pregnant women struggle to stay active",
+      "authors": "Medical Xpress",
+      "abstract": "Most pregnant women know that physical activity is good for them, yet few get enough of it. Research in Québec suggests motivation isn't the main hurdle. Beliefs, support from those around them and whether they feel they can fit exercise into their daily lives matter just as much.",
+      "date": "2026-12-20",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-shouldnt-resting-pregnant-women-struggle.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "pregnant",
+        "women",
+        "them",
+        "they",
+        "shouldn",
+        "resting",
+        "struggle",
+        "stay"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-20T21:30:40.785265+00:00"
+    },
     {
       "id": "rss-504eaa57e5e0",
       "discipline": "clinical",
@@ -36,7 +68,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.350383+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.785455+00:00"
     },
     {
       "id": "rss-6c7eaadd4e7b",
@@ -68,7 +100,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.350588+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.785595+00:00"
     },
     {
       "id": "rss-fedb184b7f63",
@@ -100,7 +132,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.350827+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.785753+00:00"
     },
     {
       "id": "rss-87c9083e715f",
@@ -132,7 +164,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.351032+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.785905+00:00"
     },
     {
       "id": "rss-7b203f8000c7",
@@ -164,7 +196,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.351231+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.786046+00:00"
     },
     {
       "id": "rss-2f39f2883e43",
@@ -196,7 +228,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.351540+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.786256+00:00"
     },
     {
       "id": "rss-2b9b8d8b0bea",
@@ -228,7 +260,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.351786+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.786418+00:00"
     },
     {
       "id": "rss-256b7e30b343",
@@ -260,7 +292,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.352016+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.786599+00:00"
     },
     {
       "id": "rss-7ff06bf6f36c",
@@ -292,7 +324,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.352182+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.786720+00:00"
     },
     {
       "id": "rss-d3a057d681c9",
@@ -324,7 +356,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.352429+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.786906+00:00"
     },
     {
       "id": "rss-cb3b6f058417",
@@ -356,7 +388,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.352608+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.787036+00:00"
     },
     {
       "id": "rss-ff5a4568a5aa",
@@ -388,7 +420,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.352817+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.787180+00:00"
     },
     {
       "id": "rss-b09fb6ba3c41",
@@ -420,39 +452,71 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.353039+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.787344+00:00"
     },
     {
-      "id": "rss-2271a38646b9",
-      "discipline": "clinical",
+      "id": "rss-d637f4227287",
+      "discipline": "cs",
       "type": "news",
-      "title": "Opening champagne this Christmas? Beware the risk of serious eye injuries",
-      "authors": "Medical Xpress",
-      "abstract": "I enjoy the festive season as much as anyone, but, as an eye doctor, one sound at Christmas and New Year's parties makes me wince: the pop of a champagne cork.",
+      "title": "US Senate passes new chip export controls",
+      "authors": "TechCrunch AI",
+      "abstract": "The House could take up the bill on Monday.",
       "date": "2026-12-20",
       "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-champagne-christmas-beware-eye-injuries.html",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "champagne",
-        "christmas",
-        "opening",
-        "this",
-        "beware",
-        "risk",
-        "serious",
-        "injuries"
+        "senate",
+        "passes",
+        "chip",
+        "export",
+        "controls",
+        "house",
+        "could",
+        "take"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.353212+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.831164+00:00"
+    },
+    {
+      "id": "rss-fb8a706bf987",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "authors": "TechCrunch AI",
+      "abstract": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "date": "2026-12-20",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "timoth",
+        "chalamet",
+        "plea",
+        "closes",
+        "guardrails",
+        "ended",
+        "fourth",
+        "stint"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-20T21:30:40.831305+00:00"
     },
     {
       "id": "rss-336d7ce79edf",
@@ -484,7 +548,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.486283+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.831428+00:00"
     },
     {
       "id": "rss-dfa457a4ab00",
@@ -516,7 +580,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.486503+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.831573+00:00"
     },
     {
       "id": "rss-05b367be75b1",
@@ -548,7 +612,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.486639+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.831664+00:00"
     },
     {
       "id": "rss-abd332110ec9",
@@ -580,7 +644,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.486830+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.831767+00:00"
     },
     {
       "id": "rss-fc5f4c69e05b",
@@ -612,7 +676,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.486975+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.831862+00:00"
     },
     {
       "id": "rss-c230ebab4769",
@@ -644,7 +708,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.487117+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.831958+00:00"
     },
     {
       "id": "rss-1d8541e5d23e",
@@ -676,7 +740,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.487241+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.832041+00:00"
     },
     {
       "id": "rss-6efd3ae8336d",
@@ -708,7 +772,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.487375+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.832133+00:00"
     },
     {
       "id": "rss-5e3a352c34e0",
@@ -740,7 +804,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.487506+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.832224+00:00"
     },
     {
       "id": "rss-a15fd7fa7acd",
@@ -772,7 +836,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.665525+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.897252+00:00"
     },
     {
       "id": "openalex-f458c1a85b64",
@@ -804,7 +868,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.014153+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.511768+00:00"
     },
     {
       "id": "rss-12e8311e66e7",
@@ -836,7 +900,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.487640+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.832320+00:00"
     },
     {
       "id": "rss-eea8923ded40",
@@ -868,7 +932,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.487781+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.832419+00:00"
     },
     {
       "id": "rss-827415c711c7",
@@ -900,71 +964,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.487913+00:00"
-    },
-    {
-      "id": "rss-bd7ef921f096",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "authors": "TechCrunch AI",
-      "abstract": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "chips",
-        "lutnick",
-        "require",
-        "says",
-        "will",
-        "tech",
-        "brick",
-        "gpus"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.488056+00:00"
-    },
-    {
-      "id": "rss-e6e7384b3aca",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Small pipes could be a big business — if Autofac can automate it",
-      "authors": "TechCrunch AI",
-      "abstract": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "small",
-        "pipes",
-        "could",
-        "business",
-        "autofac",
-        "automate",
-        "venture",
-        "capital"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.488269+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.832549+00:00"
     },
     {
       "id": "rss-b0f6398c8ae9",
@@ -996,7 +996,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.665722+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.897372+00:00"
     },
     {
       "id": "openalex-7d507d4dcb2f",
@@ -1028,7 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.016107+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.513054+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -1060,7 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.532501+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.535521+00:00"
     },
     {
       "id": "rss-cb4a75ce97ee",
@@ -1092,7 +1092,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.905512+00:00"
+      "_retrievedAt": "2026-12-20T21:30:41.005449+00:00"
     },
     {
       "id": "rss-3ba4d3d6f899",
@@ -1124,7 +1124,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.905674+00:00"
+      "_retrievedAt": "2026-12-20T21:30:41.005597+00:00"
     },
     {
       "id": "rss-cd07239d90af",
@@ -1156,7 +1156,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.906133+00:00"
+      "_retrievedAt": "2026-12-20T21:30:41.005882+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -1188,7 +1188,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.530797+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.534302+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1220,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.665884+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.897479+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1252,7 +1252,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.666018+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.897604+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1284,7 +1284,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.666171+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.897716+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1316,7 +1316,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.666304+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.897809+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1348,7 +1348,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.666441+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.897905+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1380,7 +1380,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.666575+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.897998+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1412,7 +1412,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.666730+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.898091+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1444,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.666874+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.898187+00:00"
     },
     {
       "id": "rss-785078406fd5",
@@ -1476,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.667007+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.898282+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1508,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.531599+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.534887+00:00"
     },
     {
       "id": "rss-fda4a4e353f4",
@@ -1540,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.667144+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.898379+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1572,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.906342+00:00"
+      "_retrievedAt": "2026-12-20T21:30:41.006023+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1604,7 +1604,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.906559+00:00"
+      "_retrievedAt": "2026-12-20T21:30:41.006168+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1636,7 +1636,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.906781+00:00"
+      "_retrievedAt": "2026-12-20T21:30:41.006310+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1668,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.588788+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.079267+00:00"
     },
     {
       "id": "rss-0521656ebbeb",
@@ -1700,7 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.667285+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.898475+00:00"
     },
     {
       "id": "rss-abd6d7e4fb51",
@@ -1732,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.667420+00:00"
+      "_retrievedAt": "2026-12-20T21:30:40.898605+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1764,7 +1764,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.907306+00:00"
+      "_retrievedAt": "2026-12-20T21:30:41.006689+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1796,7 +1796,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.907589+00:00"
+      "_retrievedAt": "2026-12-20T21:30:41.006893+00:00"
     },
     {
       "id": "openalex-3cbd583f93c5",
@@ -1828,7 +1828,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.591248+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.081029+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -1860,7 +1860,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.095761+00:00"
+      "_retrievedAt": "2026-12-20T21:30:36.482363+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1892,7 +1892,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.908113+00:00"
+      "_retrievedAt": "2026-12-20T21:30:41.007231+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1924,7 +1924,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:55.909190+00:00"
+      "_retrievedAt": "2026-12-20T21:30:41.007903+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1956,7 +1956,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.589451+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.079737+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1988,7 +1988,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.013860+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.511563+00:00"
     },
     {
       "id": "openalex-b62e88c6db99",
@@ -2020,7 +2020,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.529828+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.533626+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -2052,7 +2052,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.532232+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.535316+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -2084,7 +2084,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.531068+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.534508+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -2116,7 +2116,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.589170+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.079534+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2148,7 +2148,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.015459+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.512700+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2180,7 +2180,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.531334+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.534698+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -2212,7 +2212,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.590920+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.080784+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2244,7 +2244,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.016731+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.513455+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2276,7 +2276,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.529417+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.533353+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2308,7 +2308,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.096680+00:00"
+      "_retrievedAt": "2026-12-20T21:30:36.483013+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2340,7 +2340,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.097537+00:00"
+      "_retrievedAt": "2026-12-20T21:30:36.483629+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2372,7 +2372,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.589772+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.079952+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2404,7 +2404,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.096013+00:00"
+      "_retrievedAt": "2026-12-20T21:30:36.482549+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2436,7 +2436,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.590087+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.080174+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2468,7 +2468,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.587013+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.078033+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2500,7 +2500,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.012595+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.510690+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2532,7 +2532,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.588387+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.078994+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2564,7 +2564,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.012968+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.510938+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2596,7 +2596,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.014469+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.511990+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2628,7 +2628,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.015810+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.512882+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2660,7 +2660,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.016423+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.513268+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2692,7 +2692,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.017097+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.513678+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2724,7 +2724,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.017428+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.513865+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2756,7 +2756,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.530170+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.533866+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2788,7 +2788,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.586135+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.077395+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2820,7 +2820,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.586435+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.077634+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2852,7 +2852,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.528523+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.532729+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2884,7 +2884,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.094806+00:00"
+      "_retrievedAt": "2026-12-20T21:30:36.481702+00:00"
     },
     {
       "id": "openalex-1ebcb56d41d3",
@@ -2916,7 +2916,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.098460+00:00"
+      "_retrievedAt": "2026-12-20T21:30:36.484272+00:00"
     },
     {
       "id": "openalex-3dd652be759c",
@@ -2948,7 +2948,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.097004+00:00"
+      "_retrievedAt": "2026-12-20T21:30:36.483234+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -2980,7 +2980,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.530530+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.534121+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -3012,7 +3012,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.095472+00:00"
+      "_retrievedAt": "2026-12-20T21:30:36.482167+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -3044,7 +3044,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.587337+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.078259+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -3076,7 +3076,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.528199+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.532473+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3108,7 +3108,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.586753+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.077852+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3140,7 +3140,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.590515+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.080477+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3172,7 +3172,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.097802+00:00"
+      "_retrievedAt": "2026-12-20T21:30:36.483808+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3204,7 +3204,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.529096+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.533127+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3236,7 +3236,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.015159+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.512457+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3268,7 +3268,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.017652+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.514015+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3300,7 +3300,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.527834+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.532211+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3332,7 +3332,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.096374+00:00"
+      "_retrievedAt": "2026-12-20T21:30:36.482799+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3364,7 +3364,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.098141+00:00"
+      "_retrievedAt": "2026-12-20T21:30:36.484050+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3396,7 +3396,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.587611+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.078456+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3428,7 +3428,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.587969+00:00"
+      "_retrievedAt": "2026-12-20T21:30:37.078710+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3460,7 +3460,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.095213+00:00"
+      "_retrievedAt": "2026-12-20T21:30:36.481985+00:00"
     },
     {
       "id": "openalex-4e0ac9f277d3",
@@ -3492,7 +3492,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.013413+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.511251+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3524,7 +3524,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.090781+00:00"
+      "_retrievedAt": "2026-12-20T21:30:36.478921+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3556,7 +3556,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.528803+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.532919+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3588,7 +3588,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:51.094178+00:00"
+      "_retrievedAt": "2026-12-20T21:30:36.481257+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3620,7 +3620,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.014813+00:00"
+      "_retrievedAt": "2026-12-20T21:30:34.512214+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3652,7 +3652,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T17:15:50.531889+00:00"
+      "_retrievedAt": "2026-12-20T21:30:35.535080+00:00"
     }
   ]
 };
