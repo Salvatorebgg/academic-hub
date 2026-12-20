@@ -1,11 +1,75 @@
 {
-  "generatedAt": "2026-12-20T12:04:24.189583+00:00",
+  "generatedAt": "2026-12-20T17:15:56.248176+00:00",
   "total": 114,
   "sources": [
     "RSS",
     "OpenAlex"
   ],
   "papers": [
+    {
+      "id": "rss-504eaa57e5e0",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link",
+      "authors": "Medical Xpress",
+      "abstract": "With Alzheimer's disease affecting roughly 1 in 9 South Carolinians age 65 and older, researchers at MUSC are tackling the challenge by exploring a new approach to treatment. In a study published in EMBO Reports, the team identified a mechanism that may help to explain why aging brain cells struggle to remove damaged mitochondria, a process that appears to be disrupted in the disease.",
+      "date": "2026-12-20",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-anticancer-drug-alzheimer-treatment-link.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "alzheimer",
+        "treatment",
+        "researchers",
+        "disease",
+        "that",
+        "could",
+        "anticancer",
+        "drug"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-20T17:15:55.350383+00:00"
+    },
+    {
+      "id": "rss-6c7eaadd4e7b",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Heavy smartphone use linked to severe back pain and headaches",
+      "authors": "Medical Xpress",
+      "abstract": "Hours of scrolling may be taking a toll on your back, according to a new study.",
+      "date": "2026-12-20",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-heavy-smartphone-linked-severe-pain.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "back",
+        "heavy",
+        "smartphone",
+        "linked",
+        "severe",
+        "pain",
+        "headaches",
+        "hours"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-20T17:15:55.350588+00:00"
+    },
     {
       "id": "rss-fedb184b7f63",
       "discipline": "clinical",
@@ -36,7 +100,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.557281+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.350827+00:00"
     },
     {
       "id": "rss-87c9083e715f",
@@ -68,7 +132,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.557449+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.351032+00:00"
     },
     {
       "id": "rss-7b203f8000c7",
@@ -100,7 +164,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.557593+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.351231+00:00"
     },
     {
       "id": "rss-2f39f2883e43",
@@ -132,7 +196,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.557798+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.351540+00:00"
     },
     {
       "id": "rss-2b9b8d8b0bea",
@@ -164,7 +228,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.557969+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.351786+00:00"
     },
     {
       "id": "rss-256b7e30b343",
@@ -196,7 +260,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.558134+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.352016+00:00"
     },
     {
       "id": "rss-7ff06bf6f36c",
@@ -228,7 +292,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.558251+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.352182+00:00"
     },
     {
       "id": "rss-d3a057d681c9",
@@ -260,7 +324,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.558427+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.352429+00:00"
     },
     {
       "id": "rss-cb3b6f058417",
@@ -292,7 +356,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.558569+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.352608+00:00"
     },
     {
       "id": "rss-ff5a4568a5aa",
@@ -324,7 +388,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.558712+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.352817+00:00"
     },
     {
       "id": "rss-b09fb6ba3c41",
@@ -356,7 +420,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.558873+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.353039+00:00"
     },
     {
       "id": "rss-2271a38646b9",
@@ -388,71 +452,39 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.559016+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.353212+00:00"
     },
     {
-      "id": "rss-efb91b9f6965",
-      "discipline": "clinical",
+      "id": "rss-336d7ce79edf",
+      "discipline": "cs",
       "type": "news",
-      "title": "Popular asthma drug increases risk of insomnia, nightmares among preschool kids",
-      "authors": "Medical Xpress",
-      "abstract": "Preschool children could suffer from insomnia, nightmares and sleepwalking if they take a widely prescribed asthma medication, a new study says. The drug montelukast (Singulair) increases the risk of sleep disorders in young children by 40%, researchers report in the journal Thorax.",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "authors": "TechCrunch AI",
+      "abstract": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
       "date": "2026-12-20",
       "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-popular-asthma-drug-insomnia-nightmares.html",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "asthma",
-        "drug",
-        "increases",
-        "risk",
-        "insomnia",
-        "nightmares",
-        "preschool",
-        "children"
+        "martin",
+        "casado",
+        "building",
+        "westworld",
+        "been",
+        "successful",
+        "gone",
+        "all-in"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.559153+00:00"
-    },
-    {
-      "id": "rss-fa153fb1a8db",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Considerable financial burden seen for colorectal cancer deaths in people under 50",
-      "authors": "Medical Xpress",
-      "abstract": "Individuals aged 16 to 49 years account for 8.9% of colorectal cancer (CRC) deaths, 18.2% of person-years of life lost (PYLL) and 38.2% of future lost earnings, according to a study published online in the Journal of the National Cancer Institute.",
-      "date": "2026-12-20",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-considerable-financial-burden-colorectal-cancer.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "cancer",
-        "colorectal",
-        "deaths",
-        "lost",
-        "considerable",
-        "financial",
-        "burden",
-        "seen"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.559283+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.486283+00:00"
     },
     {
       "id": "rss-dfa457a4ab00",
@@ -484,7 +516,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.593065+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.486503+00:00"
     },
     {
       "id": "rss-05b367be75b1",
@@ -516,7 +548,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.593192+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.486639+00:00"
     },
     {
       "id": "rss-abd332110ec9",
@@ -548,7 +580,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.593299+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.486830+00:00"
     },
     {
       "id": "rss-fc5f4c69e05b",
@@ -580,7 +612,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.593395+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.486975+00:00"
     },
     {
       "id": "rss-c230ebab4769",
@@ -612,7 +644,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.593492+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.487117+00:00"
     },
     {
       "id": "rss-1d8541e5d23e",
@@ -644,7 +676,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.593576+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.487241+00:00"
     },
     {
       "id": "rss-6efd3ae8336d",
@@ -676,7 +708,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.593667+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.487375+00:00"
     },
     {
       "id": "rss-5e3a352c34e0",
@@ -708,7 +740,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.593758+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.487506+00:00"
     },
     {
       "id": "rss-a15fd7fa7acd",
@@ -740,7 +772,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.714173+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.665525+00:00"
     },
     {
       "id": "openalex-f458c1a85b64",
@@ -772,7 +804,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.748717+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.014153+00:00"
     },
     {
       "id": "rss-12e8311e66e7",
@@ -804,7 +836,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.593851+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.487640+00:00"
     },
     {
       "id": "rss-eea8923ded40",
@@ -836,7 +868,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.593936+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.487781+00:00"
     },
     {
       "id": "rss-827415c711c7",
@@ -868,7 +900,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.594046+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.487913+00:00"
     },
     {
       "id": "rss-bd7ef921f096",
@@ -900,7 +932,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.594153+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.488056+00:00"
     },
     {
       "id": "rss-e6e7384b3aca",
@@ -932,39 +964,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.594293+00:00"
-    },
-    {
-      "id": "rss-b8d22e6740c7",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "authors": "TechCrunch AI",
-      "abstract": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "mistral",
-        "takes",
-        "china",
-        "open",
-        "dominance",
-        "french",
-        "startup",
-        "released"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.594391+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.488269+00:00"
     },
     {
       "id": "rss-b0f6398c8ae9",
@@ -996,7 +996,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.714293+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.665722+00:00"
     },
     {
       "id": "openalex-7d507d4dcb2f",
@@ -1028,7 +1028,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.749999+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.016107+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -1060,7 +1060,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.065435+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.532501+00:00"
     },
     {
       "id": "rss-cb4a75ce97ee",
@@ -1092,7 +1092,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.852380+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.905512+00:00"
     },
     {
       "id": "rss-3ba4d3d6f899",
@@ -1124,7 +1124,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.852495+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.905674+00:00"
     },
     {
       "id": "rss-cd07239d90af",
@@ -1156,7 +1156,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.852789+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.906133+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -1188,7 +1188,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.064282+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.530797+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1220,7 +1220,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.714399+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.665884+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1252,7 +1252,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.714492+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.666018+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1284,7 +1284,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.714619+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.666171+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1316,7 +1316,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.714718+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.666304+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1348,7 +1348,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.714821+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.666441+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1380,7 +1380,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.714916+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.666575+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1412,7 +1412,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.715028+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.666730+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1444,7 +1444,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.715130+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.666874+00:00"
     },
     {
       "id": "rss-785078406fd5",
@@ -1476,7 +1476,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.715232+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.667007+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1508,7 +1508,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.064826+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.531599+00:00"
     },
     {
       "id": "rss-fda4a4e353f4",
@@ -1540,7 +1540,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.715329+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.667144+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1572,7 +1572,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.852932+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.906342+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1604,7 +1604,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.853102+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.906559+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1636,7 +1636,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.853247+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.906781+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1668,7 +1668,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.895174+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.588788+00:00"
     },
     {
       "id": "rss-0521656ebbeb",
@@ -1700,7 +1700,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.715426+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.667285+00:00"
     },
     {
       "id": "rss-abd6d7e4fb51",
@@ -1732,7 +1732,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.715524+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.667420+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1764,7 +1764,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.853603+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.907306+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1796,7 +1796,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.853804+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.907589+00:00"
     },
     {
       "id": "openalex-3cbd583f93c5",
@@ -1828,7 +1828,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.896842+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.591248+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -1860,7 +1860,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.182407+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.095761+00:00"
     },
     {
       "id": "rss-3344ce7de3e7",
@@ -1892,7 +1892,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.854173+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.908113+00:00"
     },
     {
       "id": "rss-62726e3dbe05",
@@ -1924,7 +1924,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:23.854854+00:00"
+      "_retrievedAt": "2026-12-20T17:15:55.909190+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1956,7 +1956,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.895623+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.589451+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1988,7 +1988,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.748512+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.013860+00:00"
     },
     {
       "id": "openalex-b62e88c6db99",
@@ -2020,7 +2020,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.063611+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.529828+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -2052,7 +2052,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.065247+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.532232+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -2084,7 +2084,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.064468+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.531068+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -2116,7 +2116,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.895430+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.589170+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2148,7 +2148,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.749637+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.015459+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2180,7 +2180,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.064646+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.531334+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -2212,7 +2212,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.896620+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.590920+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2244,7 +2244,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.750408+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.016731+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2276,7 +2276,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.063359+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.529417+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2308,7 +2308,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.183122+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.096680+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2340,7 +2340,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.183774+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.097537+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2372,7 +2372,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.895827+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.589772+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2404,7 +2404,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.182593+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.096013+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2436,7 +2436,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.896057+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.590087+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2468,7 +2468,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.893899+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.587013+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2500,7 +2500,7 @@
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.747579+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.012595+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2532,7 +2532,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.894881+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.588387+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2564,7 +2564,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.747850+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.012968+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2596,7 +2596,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.748938+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.014469+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2628,7 +2628,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.749813+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.015810+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2660,7 +2660,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.750218+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.016423+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2692,7 +2692,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.750636+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.017097+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2724,7 +2724,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.750829+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.017428+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2756,7 +2756,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.063842+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.530170+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2788,7 +2788,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.893281+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.586135+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2820,7 +2820,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.893499+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.586435+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2852,7 +2852,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.062719+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.528523+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2884,7 +2884,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.181734+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.094806+00:00"
     },
     {
       "id": "openalex-1ebcb56d41d3",
@@ -2916,7 +2916,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.184445+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.098460+00:00"
     },
     {
       "id": "openalex-3dd652be759c",
@@ -2948,7 +2948,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.183389+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.097004+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -2980,7 +2980,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.064106+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.530530+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -3012,7 +3012,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.182209+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.095472+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -3044,7 +3044,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.894146+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.587337+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -3076,7 +3076,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.062489+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.528199+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3108,7 +3108,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.893715+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.586753+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3140,7 +3140,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.896347+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.590515+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3172,7 +3172,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.183971+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.097802+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3204,7 +3204,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.063128+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.529096+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3236,7 +3236,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.749438+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.015159+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3268,7 +3268,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.750997+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.017652+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3300,7 +3300,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.062243+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.527834+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3332,7 +3332,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.182848+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.096374+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3364,7 +3364,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.184214+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.098141+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3396,7 +3396,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.894335+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.587611+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3428,7 +3428,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.894590+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.587969+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3460,7 +3460,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.182024+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.095213+00:00"
     },
     {
       "id": "openalex-4e0ac9f277d3",
@@ -3492,7 +3492,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.748203+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.013413+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3524,7 +3524,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.178990+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.090781+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3556,7 +3556,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.062905+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.528803+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3588,7 +3588,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:20.181296+00:00"
+      "_retrievedAt": "2026-12-20T17:15:51.094178+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3620,7 +3620,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:17.749187+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.014813+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3652,7 +3652,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-20T12:04:19.065021+00:00"
+      "_retrievedAt": "2026-12-20T17:15:50.531889+00:00"
     }
   ]
 }
