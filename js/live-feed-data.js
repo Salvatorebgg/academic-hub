@@ -1,11 +1,363 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-12-23T05:54:23.879377+00:00",
+  "generatedAt": "2026-12-23T13:39:18.785914+00:00",
   "total": 114,
   "sources": [
     "RSS",
     "OpenAlex"
   ],
   "papers": [
+    {
+      "id": "rss-3092f972069e",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Cardiac anatomy could influence the success of mitral valve replacement",
+      "authors": "Medical Xpress",
+      "abstract": "If the mitral valve in the heart is leaking, blood can flow back in the wrong direction. For some patients, catheter-assisted mitral valve replacement is then an important treatment option. A research team at the Medical University of Vienna has now shown that certain anatomical features of the heart may be associated with an increased risk following the procedure.",
+      "date": "2026-12-23",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-cardiac-anatomy-success-mitral-valve.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "mitral",
+        "valve",
+        "replacement",
+        "heart",
+        "cardiac",
+        "anatomy",
+        "could",
+        "influence"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-23T13:39:17.982350+00:00"
+    },
+    {
+      "id": "rss-f3911128fac0",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Q&A: A wake-up call on TikTok misinformation about children's melatonin use",
+      "authors": "Medical Xpress",
+      "abstract": "Social media platforms may seem like fun and games until they begin replacing reliable sources of health information. This becomes especially risky in areas where medical data and guidance may be difficult to find; melatonin use is one such example.",
+      "date": "2026-12-23",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-qa-tiktok-misinformation-children-melatonin.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "melatonin",
+        "wake-up",
+        "call",
+        "tiktok",
+        "misinformation",
+        "about",
+        "children",
+        "social"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-23T13:39:17.982594+00:00"
+    },
+    {
+      "id": "rss-98bff588509d",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Gut enzyme leakage may help explain how aging affects organs",
+      "authors": "Medical Xpress",
+      "abstract": "Even the most hardworking organs in our body can get tardy or become weak due to the biochemical changes brought about by aging. The gut works relentlessly, receiving food and digestive enzymes released by nearby organs in close contact, which set off the process of breaking down what we eat. Aging, however, can disrupt this system. In older animals, pancreatic digestive enzymes appear to leak continuously from the gastrointestinal tract into the bloodstream.",
+      "date": "2026-12-23",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-gut-enzyme-leakage-aging-affects.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "aging",
+        "organs",
+        "digestive",
+        "enzymes",
+        "enzyme",
+        "leakage",
+        "help",
+        "explain"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-23T13:39:17.982831+00:00"
+    },
+    {
+      "id": "rss-3e9ee9aff953",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "AI is already part of your health care, often without you knowing",
+      "authors": "Medical Xpress",
+      "abstract": "You're at home, talking to your doctor in a video consultation about the results of a recent cancer screening. The journey to this moment has likely been shaped by AI (artificial intelligence). But you wouldn't necessarily know. The cancer screening scenario is hypothetical. But it illustrates how AI is already used in health care somewhere in the world.",
+      "date": "2026-12-23",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-ai-health.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "already",
+        "your",
+        "health",
+        "care",
+        "cancer",
+        "screening",
+        "part",
+        "often"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-23T13:39:17.983042+00:00"
+    },
+    {
+      "id": "rss-350db4dc755a",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Global gap in healthy aging widens to 35 years, new study finds",
+      "authors": "Medical Xpress",
+      "abstract": "People around the world are experiencing vastly different levels of health as they age, with inequalities between countries widening despite decades of improvements in age-related health, according to a new Global Burden of Disease (GBD) 2023 study.",
+      "date": "2026-12-23",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-global-gap-healthy-aging-widens.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "global",
+        "health",
+        "healthy",
+        "aging",
+        "widens",
+        "years",
+        "finds",
+        "people"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-23T13:39:17.983248+00:00"
+    },
+    {
+      "id": "rss-21823a35d529",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Florida chimpanzee becomes the first to receive a lifesaving pacemaker",
+      "authors": "Medical Xpress",
+      "abstract": "An aging chimpanzee in Florida has become the first of his species to get a lifesaving pacemaker, according to the doctors who completed the operation.",
+      "date": "2026-12-23",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-florida-chimpanzee-lifesaving-pacemaker.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "florida",
+        "chimpanzee",
+        "first",
+        "lifesaving",
+        "pacemaker",
+        "becomes",
+        "receive",
+        "aging"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-23T13:39:17.983422+00:00"
+    },
+    {
+      "id": "rss-bef14bbbd783",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "A guide to the (sometimes strange) health advice you may have seen in 2026",
+      "authors": "Medical Xpress",
+      "abstract": "New health information comes flying at us every year from government health agencies, doctors' groups, slick advertisements, social media marketing campaigns and even friends and family.",
+      "date": "2026-12-23",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-strange-health-advice.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "health",
+        "guide",
+        "sometimes",
+        "strange",
+        "advice",
+        "have",
+        "seen",
+        "information"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-23T13:39:17.983600+00:00"
+    },
+    {
+      "id": "rss-ceca42913b7e",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Do diagnostic definitions of neurodevelopmental disability affect children's access to services?",
+      "authors": "Medical Xpress",
+      "abstract": "The concept of \"neurodisability\" encompasses traditionally defined neurodevelopmental disorders while recognizing a broader range of conditions that can affect children's functioning, including movement, learning, communication and sensory functioning. In research published in Developmental Medicine & Child Neurology, investigators analyzed linked health, education and social services data for children in British Columbia, Canada, to examine how different definitions of neurodevelopmental disability relate to population estimates and access to publicly funded disability services.",
+      "date": "2026-12-23",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-diagnostic-definitions-neurodevelopmental-disability-affect.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "neurodevelopmental",
+        "disability",
+        "children",
+        "services",
+        "definitions",
+        "affect",
+        "access",
+        "functioning"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-23T13:39:17.983839+00:00"
+    },
+    {
+      "id": "rss-3bfc8eabe6c4",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Certain diabetes drugs may increase the risk of foreskin tightening",
+      "authors": "Medical Xpress",
+      "abstract": "Sodium-glucose cotransporter 2 (SGLT2) inhibitors are effective medications that lower blood sugar and protect the heart and kidneys, but they may increase the risk of genital infections. New research in the Journal of Internal Medicine found that the drugs were also associated with a condition called phimosis, in which the foreskin is too tight to pull back over the head of an uncircumcised penis.",
+      "date": "2026-12-23",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-diabetes-drugs-foreskin-tightening.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "drugs",
+        "increase",
+        "risk",
+        "foreskin",
+        "that",
+        "certain",
+        "diabetes",
+        "tightening"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-23T13:39:17.984046+00:00"
+    },
+    {
+      "id": "rss-da1d5ac8b28f",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Prenatal exposure to climate disaster linked to differences in children's stress hormones and anxiety",
+      "authors": "Medical Xpress",
+      "abstract": "The effects of a major storm may last long after the skies clear—even for children who experienced it before they were born. Children who were exposed to Superstorm Sandy while in the womb show lasting differences in stress-related hormones and are more likely to experience anxiety and other internalizing behavioral difficulties in early childhood, according to a new study led by researchers at the CUNY Graduate Center and Queens College.",
+      "date": "2026-12-23",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-prenatal-exposure-climate-disaster-linked.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "children",
+        "differences",
+        "hormones",
+        "anxiety",
+        "were",
+        "prenatal",
+        "exposure",
+        "climate"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-23T13:39:17.984326+00:00"
+    },
+    {
+      "id": "rss-b451370ec99e",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Natural disasters during pregnancy can affect childhood stress",
+      "authors": "Medical Xpress",
+      "abstract": "To assess how a natural disaster during pregnancy relates to a child's later experiences of stress, investigators analyzed data from the Stress in Pregnancy Study pertaining to 97 children whose mothers lived through Superstorm Sandy during pregnancy and compared those data with data from 261 \"unexposed\" children.",
+      "date": "2026-12-23",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-natural-disasters-pregnancy-affect-childhood.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "pregnancy",
+        "during",
+        "stress",
+        "natural",
+        "children",
+        "disasters",
+        "affect",
+        "childhood"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-23T13:39:17.984526+00:00"
+    },
     {
       "id": "rss-e0a102fc5205",
       "discipline": "clinical",
@@ -36,7 +388,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.542310+00:00"
+      "_retrievedAt": "2026-12-23T13:39:17.984697+00:00"
     },
     {
       "id": "rss-b49ae00ec7e2",
@@ -68,7 +420,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.542558+00:00"
+      "_retrievedAt": "2026-12-23T13:39:17.984864+00:00"
     },
     {
       "id": "rss-6e8bc64b7714",
@@ -100,359 +452,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.542800+00:00"
+      "_retrievedAt": "2026-12-23T13:39:17.985047+00:00"
     },
     {
-      "id": "rss-15952f9770d1",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "A doctor's take: A guide for choosing the ER vs. urgent care",
-      "authors": "Medical Xpress",
-      "abstract": "It's cold and flu season, which means emergency departments and urgent care clinics are hopping, and wait times may be longer than normal.",
-      "date": "2026-12-23",
+      "id": "openalex-0c2092d51f84",
+      "discipline": "geo",
+      "type": "paper",
+      "title": "Towards Knowledge Guided Pretraining Approaches for Multimodal Foundation Models: Applications in Remote Sensing",
+      "authors": "Praveen Ravirathinam, Ajitesh Parthasarathy, Ankush Khandelwal, Rahul Ghosh, Vipin Kumar",
+      "abstract": "Self-supervised learning has emerged as a powerful paradigm for pretraining foundation models using large-scale data. Existing pretraining approaches predominantly rely on masked reconstruction or next-token prediction strategies, demonstrating strong performance across various downstream tasks, including geoscience applications. However, these approaches do not fully capture the knowledge of causal interplay between different geospatial and environmental variables. To address this limitation, we propose Knowledge Guided Variable-Step Forecasting (KG-VSF), a novel pretraining task that models forecasting as a conditional generation task, where driver variables (e.g., weather) inform the prediction of response variables (e.g., satellite imagery). We demonstrate that pretraining in such a fashion leads to strong embeddings which give enhanced performance when finetuned on downstream tas...",
+      "date": "2026-12-22",
       "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-doctor-er-urgent.html",
-      "doi": "",
-      "pdfUrl": "",
+      "journal": "ACM Transactions on Spatial Algorithms and Systems",
+      "source": "ACM Transactions on Spatial Algorithms and Systems",
+      "sourceApi": "OpenAlex",
+      "url": "https://dl.acm.org/doi/10.1145/3806229",
+      "doi": "10.1145/3806229",
+      "pdfUrl": "https://dl.acm.org/doi/10.1145/3806229",
       "keywords": [
-        "urgent",
-        "care",
-        "doctor",
-        "take",
-        "guide",
-        "choosing",
-        "cold",
-        "season"
+        "Computer science",
+        "Geospatial analysis",
+        "Exploit",
+        "Task (project management)",
+        "Artificial intelligence",
+        "Remote-Sensing Image Classification",
+        "Remote Sensing in Agriculture",
+        "Advanced Neural Network Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
+      "citedBy": 23,
+      "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.543019+00:00"
-    },
-    {
-      "id": "rss-42110e7fb8af",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Scientists find the molecular switch behind a natural defense against Alzheimer's disease",
-      "authors": "Medical Xpress",
-      "abstract": "Scientists at the Buck Institute for Research on Aging have identified a molecular mechanism that may explain why people who carry two copies of the APOE2 gene variant are so strikingly resistant to Alzheimer's disease. Publishing in Nature Communications, the team reports that APOE2, which is associated with exceptional longevity, raises levels of a protein-building translation factor called EIF4A1, which rebalances the way neurons manufacture proteins, reining in excess synapses and dialing down pathways tied to Alzheimer's pathology.",
-      "date": "2026-12-23",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-scientists-molecular-natural-defense-alzheimer.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "alzheimer",
-        "scientists",
-        "molecular",
-        "disease",
-        "that",
-        "apoe",
-        "which",
-        "find"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.543337+00:00"
-    },
-    {
-      "id": "rss-3b11077d54f8",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Researchers develop AI tool to help doctors personalize treatment plans",
-      "authors": "Medical Xpress",
-      "abstract": "A patient in his early 50s walks into his doctor's office with elevated blood pressure and cholesterol, putting him at high risk of a heart attack or stroke. By entering the patient's information into an artificial intelligence tool, his doctor could search thousands of patient records for people with similar medical histories but a lower predicted risk of cardiovascular disease. Their health measurements and medications could help the doctor determine what treatment goals are realistic for his patient.",
-      "date": "2026-12-23",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-ai-tool-doctors-personalize-treatment.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "patient",
-        "doctor",
-        "tool",
-        "help",
-        "treatment",
-        "risk",
-        "could",
-        "researchers"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.543624+00:00"
-    },
-    {
-      "id": "rss-83b8ee4d4b35",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Q&A: 1 in 10 adults face partner gun threats; holidays add risk",
-      "authors": "Medical Xpress",
-      "abstract": "While firearms are widely known to be the deadliest weapon used in domestic violence, far less attention has been paid to the everyday reality of partners using guns to threaten, intimidate or control without pulling the trigger.",
-      "date": "2026-12-23",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-qa-adults-partner-gun-threats.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "adults",
-        "face",
-        "partner",
-        "threats",
-        "holidays",
-        "risk",
-        "while",
-        "firearms"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.543872+00:00"
-    },
-    {
-      "id": "rss-b0e9c87d0456",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Q&A: How social factors influence genetic risk predictions for heart disease",
-      "authors": "Medical Xpress",
-      "abstract": "Carl Sadek and Akl Fahed, MD, MPH, both of the Mass General Brigham Heart and Vascular Institute, are the lead and senior authors of a paper published in Genome Medicine, \"Interactions between coronary artery disease polygenic risk score and social determinants of health.\" Here, they answer questions about their latest study.",
-      "date": "2026-12-23",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-qa-social-factors-genetic-heart.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "social",
-        "risk",
-        "heart",
-        "disease",
-        "factors",
-        "influence",
-        "genetic",
-        "predictions"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.544154+00:00"
-    },
-    {
-      "id": "rss-6268ccdbcde0",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Tobacco smoke residue may enter young children's bodies through skin",
-      "authors": "Medical Xpress",
-      "abstract": "A child's skin may play a bigger role in tobacco smoke exposure than scientists previously realized. New research from Cincinnati Children's found that children with eczema and weaker skin barriers had higher blood levels of a nicotine metabolite linked to environmental tobacco smoke exposure.",
-      "date": "2026-12-23",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-tobacco-residue-young-children-bodies.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "tobacco",
-        "smoke",
-        "children",
-        "skin",
-        "exposure",
-        "residue",
-        "enter",
-        "young"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.544405+00:00"
-    },
-    {
-      "id": "rss-9dd435cf4121",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "'Tis the season for sharp rise in drinking and hangover symptoms, study finds",
-      "authors": "Medical Xpress",
-      "abstract": "During the Christmas and New Year period, alcohol consumption increases significantly, with people typically drinking the equivalent of an extra 125ml (4.2 fluid ounces) glass of wine per day and experiencing worse hangovers than at other times of the year, according to a study of more than 14,000 adults. The findings suggest the festive season could be an effective time to promote healthier drinking habits through public health messaging.",
-      "date": "2026-12-23",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-tis-season-sharp-hangover-symptoms.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "drinking",
-        "season",
-        "year",
-        "than",
-        "sharp",
-        "rise",
-        "hangover",
-        "symptoms"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.544675+00:00"
-    },
-    {
-      "id": "rss-6e5dc850839f",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Fewer Americans anticipate increased holiday stress, but grief and gift concerns persist",
-      "authors": "Medical Xpress",
-      "abstract": "Fewer Americans anticipate increased holiday stress this year, but concerns about grief, gifts and family relationships remain common, according to the latest American Psychiatric Association Healthy Minds Poll. About 1 in 3 adults (32%) expects more stress during the 2026 holiday season than in 2025, down from the 41% who anticipated increased stress at this time last year. Nearly half (47%) expect about the same amount of holiday stress as last year, and 21% expect less.",
-      "date": "2026-12-23",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-americans-holiday-stress-grief-gift.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "stress",
-        "holiday",
-        "increased",
-        "year",
-        "about",
-        "fewer",
-        "americans",
-        "anticipate"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.544951+00:00"
-    },
-    {
-      "id": "rss-a6d8289b111c",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Blood markers point to a new way to assess pulmonary hypertension risk",
-      "authors": "Medical Xpress",
-      "abstract": "A set of 10 proteins present in the blood could help identify people at greater risk of developing pulmonary hypertension even before the disease manifests itself. The discovery, led by Brazilian researchers, paves the way for the development of a less invasive test focused on early detection, in addition to revealing biological mechanisms that could lead to new treatments.",
-      "date": "2026-12-23",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-blood-markers-pulmonary-hypertension.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "blood",
-        "pulmonary",
-        "hypertension",
-        "risk",
-        "could",
-        "markers",
-        "point",
-        "assess"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.545222+00:00"
-    },
-    {
-      "id": "rss-85aaabde06ef",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Student-led outreach helps food-insecure students use campus food aid",
-      "authors": "Medical Xpress",
-      "abstract": "For many University of California San Diego students, paying for college means making difficult choices about how to stretch limited dollars. Between tuition, rent, utilities and other living expenses, food is often one of the first necessities students cut when money runs short.",
-      "date": "2026-12-23",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-student-outreach-food-insecure-students.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "students",
-        "food",
-        "student-led",
-        "outreach",
-        "helps",
-        "food-insecure",
-        "campus",
-        "many"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.545454+00:00"
-    },
-    {
-      "id": "rss-323fb4ae20b0",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "What period-tracking apps offer women's health and where they fall short",
-      "authors": "Medical Xpress",
-      "abstract": "It was late on a Thursday. I was feeling bloated like a dead cow and irritable—classic signs that my period was about to arrive. My period-tracking app said it wasn't due for another two days. I trusted the tech but woke to realize I should have trusted my body.",
-      "date": "2026-12-23",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-period-tracking-apps-women-health.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "period-tracking",
-        "trusted",
-        "what",
-        "apps",
-        "offer",
-        "women",
-        "health",
-        "where"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.545711+00:00"
+      "_retrievedAt": "2026-12-23T13:39:10.681212+00:00"
     },
     {
       "id": "rss-91c35a86d9b9",
@@ -484,7 +516,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.571300+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.118335+00:00"
     },
     {
       "id": "rss-786cde5e94a4",
@@ -516,7 +548,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.571518+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.118523+00:00"
     },
     {
       "id": "rss-d55798b81f07",
@@ -548,7 +580,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.571680+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.118658+00:00"
     },
     {
       "id": "rss-211372157a7e",
@@ -580,7 +612,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.571851+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.118801+00:00"
     },
     {
       "id": "rss-5061a6be3047",
@@ -612,7 +644,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.572019+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.118937+00:00"
     },
     {
       "id": "rss-a70b35a78481",
@@ -644,7 +676,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.572236+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.119069+00:00"
     },
     {
       "id": "rss-d8401627f28e",
@@ -676,7 +708,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.611739+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.282340+00:00"
     },
     {
       "id": "rss-6911046c35f9",
@@ -708,7 +740,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.611914+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.282493+00:00"
     },
     {
       "id": "rss-4396a7afd513",
@@ -740,7 +772,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.572415+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.119230+00:00"
     },
     {
       "id": "rss-71ffb20d937a",
@@ -772,7 +804,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.572566+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.119356+00:00"
     },
     {
       "id": "rss-191e4e670f3d",
@@ -804,7 +836,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.572735+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.119493+00:00"
     },
     {
       "id": "rss-d9fbf6a32278",
@@ -836,7 +868,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.572872+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.119598+00:00"
     },
     {
       "id": "rss-5135c841e8ab",
@@ -868,7 +900,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.573048+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.119740+00:00"
     },
     {
       "id": "rss-a2af9f03576a",
@@ -900,7 +932,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.573213+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.119853+00:00"
     },
     {
       "id": "rss-97bed7856d8a",
@@ -932,7 +964,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.573369+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.119974+00:00"
     },
     {
       "id": "rss-a9c17050fe9d",
@@ -964,7 +996,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.573526+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.120093+00:00"
     },
     {
       "id": "rss-c0001ac19065",
@@ -996,7 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.829305+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.524702+00:00"
     },
     {
       "id": "rss-41c46ba2397e",
@@ -1028,7 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.829939+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.525301+00:00"
     },
     {
       "id": "rss-a15fd7fa7acd",
@@ -1060,7 +1092,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.612120+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.282640+00:00"
     },
     {
       "id": "openalex-f458c1a85b64",
@@ -1092,7 +1124,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.715340+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.173920+00:00"
     },
     {
       "id": "rss-b0f6398c8ae9",
@@ -1124,7 +1156,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.612312+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.282782+00:00"
     },
     {
       "id": "openalex-7d507d4dcb2f",
@@ -1152,11 +1184,11 @@ window.LIVE_FEED_DATA = {
         "Advanced Software Engineering Methodologies"
       ],
       "readTime": "1 min",
-      "citedBy": 382,
+      "citedBy": 384,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.718581+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.175705+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -1188,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.194459+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.037507+00:00"
     },
     {
       "id": "rss-cb4a75ce97ee",
@@ -1220,7 +1252,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.830157+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.525474+00:00"
     },
     {
       "id": "rss-3ba4d3d6f899",
@@ -1252,7 +1284,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.830324+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.525603+00:00"
     },
     {
       "id": "rss-cd07239d90af",
@@ -1284,7 +1316,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.830743+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.525966+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -1316,7 +1348,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.192618+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.035849+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1348,7 +1380,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.612491+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.282927+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1380,7 +1412,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.612650+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.283053+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1412,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.612829+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.283214+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1444,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.612989+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.283348+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1476,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.613196+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.283480+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1508,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.613372+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.283606+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1540,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.613530+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.283728+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1572,7 +1604,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.613705+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.283865+00:00"
     },
     {
       "id": "rss-785078406fd5",
@@ -1604,7 +1636,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.613871+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.283994+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1636,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.193503+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.036648+00:00"
     },
     {
       "id": "rss-fda4a4e353f4",
@@ -1668,7 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.614039+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.284125+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1700,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.830964+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.526153+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1732,7 +1764,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.831262+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.526367+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1764,7 +1796,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.831501+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.526561+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1796,7 +1828,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.216075+00:00"
+      "_retrievedAt": "2026-12-23T13:39:10.682643+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1828,7 +1860,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.832035+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.527033+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1860,7 +1892,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:23.832401+00:00"
+      "_retrievedAt": "2026-12-23T13:39:18.527316+00:00"
+    },
+    {
+      "id": "openalex-3cbd583f93c5",
+      "discipline": "geo",
+      "type": "paper",
+      "title": "Comprehensive flood impact assessment for Iowa bridge infrastructure using integrated AHP and Fuzzy AHP analysis",
+      "authors": "Ege Duran, Jerry Mount, İbrahim Demir",
+      "abstract": "Flooding poses a significant threat to transportation infrastructure like bridges and culverts in regions like Iowa, where infrastructure deficiencies, unpredictable climate patterns, and geographic factors all contribute to potential flood-related disruption. This study evaluates over 24,000 bridges in Iowa under modeled flood conditions by considering both potential deck exceedance and its negative impacts on bridge functionality by using the Analytic Hierarchy Process (AHP) and Fuzzy AHP methods. By combining bridge inventory datasets with modeled flood data, this study assesses the bridge network across multiple flood scenarios (50-, 100-, and 500- year return periods). Factors such as bridge age, condition, traffic volume, detour lengths, and scenario-based closure were used to calculate the impact indices for each bridge. Two distinct impact index sets were computed and visualiz...",
+      "date": "2026-12-01",
+      "year": 2026,
+      "journal": "Resilient Cities and Structures",
+      "source": "Resilient Cities and Structures",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1016/j.rcns.2026.11.004",
+      "doi": "10.1016/j.rcns.2026.11.004",
+      "pdfUrl": "https://doi.org/10.1016/j.rcns.2026.11.004",
+      "keywords": [
+        "Analytic hierarchy process",
+        "Flood myth",
+        "Bridge (graph theory)",
+        "Fuzzy logic",
+        "Civil engineering",
+        "Infrastructure Resilience and Vulnerability Analysis",
+        "Flood Risk Assessment and Management",
+        "Civil and Structural Engineering Research"
+      ],
+      "readTime": "1 min",
+      "citedBy": 11,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-23T13:39:10.684622+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -1892,7 +1956,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.805322+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.987546+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1920,11 +1984,11 @@ window.LIVE_FEED_DATA = {
         "Remote Sensing and Land Use"
       ],
       "readTime": "1 min",
-      "citedBy": 12,
+      "citedBy": 13,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.216783+00:00"
+      "_retrievedAt": "2026-12-23T13:39:10.683286+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1952,11 +2016,11 @@ window.LIVE_FEED_DATA = {
         "Information and Cyber Security"
       ],
       "readTime": "2 min",
-      "citedBy": 651,
+      "citedBy": 652,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.714836+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.173646+00:00"
     },
     {
       "id": "openalex-b62e88c6db99",
@@ -1984,11 +2048,11 @@ window.LIVE_FEED_DATA = {
         "Genetics, Bioinformatics, and Biomedical Research"
       ],
       "readTime": "1 min",
-      "citedBy": 46,
+      "citedBy": 49,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.191220+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.034620+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -2020,7 +2084,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.194159+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.037238+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -2052,7 +2116,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.192906+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.036107+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -2084,7 +2148,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.216483+00:00"
+      "_retrievedAt": "2026-12-23T13:39:10.682999+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2112,11 +2176,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 426,
+      "citedBy": 433,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.717618+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.175205+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2148,39 +2212,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.193208+00:00"
-    },
-    {
-      "id": "openalex-818836e119b0",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "The Global Gravity-based Groundwater Product (G3P)",
-      "authors": "Andreas Güntner, Ehsan Sharifi, Julian Haas, Eva Boergens, Feifei Cao, Christoph Dahle",
-      "abstract": "Groundwater is one of the most important freshwater resources for ecosystems and mankind. Because of its fundamental role in the Earth's water and energy cycles, groundwater has been declared an essential climate variable by GCOS, the Global Climate Observing System. Similar to other subsurface states and fluxes, groundwater is difficult to monitor at the global scale, with sufficient spatial coverage and over climate-relevant time scales. The Global Gravity-based Groundwater Product (G3P) is a global observation-based data set of large-scale groundwater storage variations. G3P capitalizes on the unique capability of GRACE and GRACE-FO satellite gravimetry as the only remote sensing technology to monitor subsurface mass variations. In a mass balance approach, satellite-based, in situ observation-based and model-based water storage variations of snow water equivalent, root-zone soil mo...",
-      "date": "2026-10-29",
-      "year": 2026,
-      "journal": "Earth system science data",
-      "source": "Earth system science data",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.5194/essd-18-7787-2026",
-      "doi": "10.5194/essd-18-7787-2026",
-      "pdfUrl": "https://essd.copernicus.org/articles/18/7787/2026/essd-18-7787-2026.pdf",
-      "keywords": [
-        "Groundwater",
-        "Environmental science",
-        "Aquifer",
-        "Hydrology (agriculture)",
-        "Water storage",
-        "Geophysics and Gravity Measurements",
-        "Soil Moisture and Remote Sensing",
-        "Hydrology and Watershed Management Studies"
-      ],
-      "readTime": "2 min",
-      "citedBy": 11,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.218328+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.036377+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2208,11 +2240,11 @@ window.LIVE_FEED_DATA = {
         "Explainable Artificial Intelligence (XAI)"
       ],
       "readTime": "1 min",
-      "citedBy": 360,
+      "citedBy": 362,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.719616+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.176280+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2244,7 +2276,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.191563+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.034931+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2276,7 +2308,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.806309+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.988181+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2308,7 +2340,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.806603+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.988445+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2340,7 +2372,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.217112+00:00"
+      "_retrievedAt": "2026-12-23T13:39:10.683576+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2368,11 +2400,11 @@ window.LIVE_FEED_DATA = {
         "Radiomics and Machine Learning in Medical Imaging"
       ],
       "readTime": "1 min",
-      "citedBy": 30,
+      "citedBy": 31,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.805589+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.987277+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2404,7 +2436,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.217453+00:00"
+      "_retrievedAt": "2026-12-23T13:39:10.683882+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2436,14 +2468,14 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.214221+00:00"
+      "_retrievedAt": "2026-12-23T13:39:10.680642+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
       "discipline": "cs",
       "type": "paper",
       "title": "An open vision-language model for diverse medical applications",
-      "authors": "Andrew Sellergren, Sahar Kazemzadeh, Fereshteh Mahvar, Atilla P. Kiraly, Madeleine Traverse, Timo Kohlberger",
+      "authors": "Andrew B. Sellergren, Sahar Kazemzadeh, Fereshteh Mahvar, Atilla P. Kiraly, Madeleine Traverse, Timo Kohlberger",
       "abstract": "Artificial intelligence has high potential for impact in healthcare applications, but its training and deployment are challenging due to diverse data, a complex spectrum of possible tasks and important privacy needs. High-performing foundation models that enable data-efficient fine-tuning for diverse downstream tasks can meaningfully accelerate development in this domain. We introduce MedGemma, a collection of medical vision-language foundation models based on Gemma 3. MedGemma demonstrates advanced medical understanding and reasoning across images and text and multiple medical imaging domains, exceeding the performance of similarly sized generative models while maintaining the general capabilities of the Gemma base models. For out-of-distribution tasks, MedGemma achieves improvements of 2.6-10% in medical image question answering, 15.5-18.1% in chest X-ray finding classification and...",
       "date": "2026-10-01",
       "year": 2026,
@@ -2464,11 +2496,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 1275,
+      "citedBy": 1285,
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.712766+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.172378+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2500,7 +2532,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.215658+00:00"
+      "_retrievedAt": "2026-12-23T13:39:10.682262+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2528,11 +2560,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 867,
+      "citedBy": 877,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.713331+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.172745+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2560,11 +2592,11 @@ window.LIVE_FEED_DATA = {
         "Software Engineering Research"
       ],
       "readTime": "1 min",
-      "citedBy": 582,
+      "citedBy": 592,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.715881+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.174249+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2592,11 +2624,11 @@ window.LIVE_FEED_DATA = {
         "Topic Modeling"
       ],
       "readTime": "1 min",
-      "citedBy": 420,
+      "citedBy": 428,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.718128+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.175462+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2628,7 +2660,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.719133+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.175996+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2656,11 +2688,11 @@ window.LIVE_FEED_DATA = {
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 346,
+      "citedBy": 361,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.720184+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.176573+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2688,11 +2720,11 @@ window.LIVE_FEED_DATA = {
         "Neural Networks and Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 333,
+      "citedBy": 338,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.720705+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.176833+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2724,7 +2756,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.191930+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.035260+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2756,7 +2788,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.213282+00:00"
+      "_retrievedAt": "2026-12-23T13:39:10.679769+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2788,7 +2820,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.213925+00:00"
+      "_retrievedAt": "2026-12-23T13:39:10.680395+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2820,7 +2852,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.190202+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.033714+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2852,7 +2884,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.804307+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.986393+00:00"
+    },
+    {
+      "id": "openalex-bb495dcdfd86",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Performance and safety of a multi-cancer early detection test: the PATHFINDER 2 study",
+      "authors": "Nima Nabavizadeh, Charles H. McDonnell, Dax Kurbegov, Marc Ryan Matrana, Shirish M. Gadgeel, Raymond H. Kim",
+      "abstract": "Early cancer detection improves survival; however, most cancer types do not have guideline-recommended screening. We previously reported the first PATHFINDER study that established feasibility of cancer screening with a blood-based multi-cancer early detection (MCED) test that predicts cancer signal origin (CSO) to guide diagnostic workup. The prospective, interventional PATHFINDER 2 study expands clinical evidence for the MCED test by evaluating co-primary endpoints of MCED performance metrics and safety in participants aged 50 years or older without clinical suspicion of cancer. Performance measures included cancer detection rate, positive and negative predictive values, episode sensitivity, specificity and CSO prediction accuracy. Safety was evaluated in terms of number and type of invasive procedures performed and adverse events due to diagnostic testing, after 12 months of follow...",
+      "date": "2026-09-22",
+      "year": 2026,
+      "journal": "Nature Medicine",
+      "source": "Nature Medicine",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1038/s41591-026-04618-w",
+      "doi": "10.1038/s41591-026-04618-w",
+      "pdfUrl": "https://www.nature.com/articles/s41591-026-04618-w.pdf",
+      "keywords": [
+        "Medicine",
+        "Pathfinder",
+        "Predictive value",
+        "Cancer",
+        "Confidence interval",
+        "Global Cancer Incidence and Screening",
+        "Cancer Genomics and Diagnostics",
+        "Colorectal Cancer Screening and Detection"
+      ],
+      "readTime": "1 min",
+      "citedBy": 21,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-23T13:39:09.989590+00:00"
     },
     {
       "id": "openalex-1ebcb56d41d3",
@@ -2884,7 +2948,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.807595+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.989902+00:00"
     },
     {
       "id": "openalex-3dd652be759c",
@@ -2916,7 +2980,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.806943+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.988742+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -2948,7 +3012,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.192341+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.035612+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -2980,7 +3044,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.805007+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.987024+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -3012,7 +3076,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.214563+00:00"
+      "_retrievedAt": "2026-12-23T13:39:10.680947+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -3040,11 +3104,11 @@ window.LIVE_FEED_DATA = {
         "Academic Writing and Publishing"
       ],
       "readTime": "1 min",
-      "citedBy": 144,
+      "citedBy": 147,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.189844+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.033406+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3076,7 +3140,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.213619+00:00"
+      "_retrievedAt": "2026-12-23T13:39:10.680080+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3108,7 +3172,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.217892+00:00"
+      "_retrievedAt": "2026-12-23T13:39:10.684299+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3136,11 +3200,11 @@ window.LIVE_FEED_DATA = {
         "Artificial Intelligence in Healthcare and Education"
       ],
       "readTime": "1 min",
-      "citedBy": 21,
+      "citedBy": 22,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.807878+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.988989+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3172,39 +3236,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.190808+00:00"
-    },
-    {
-      "id": "openalex-3d0d090d179c",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "ABCFlux v2: Arctic–boreal CO 2 and CH 4 monthly flux observations and ancillary information across terrestrial and freshwater ecosystems",
-      "authors": "Anna‐Maria Virkkala, Isabel K. Wargowsky, Judith Vogt, McKenzie A. Kuhn, Simran Madaan, Tiffany Windholz",
-      "abstract": "Measurements of surface-atmosphere carbon dioxide (CO 2) and methane (CH 4) fluxes have been relatively sparse across the Arctic tundra and boreal biomes, causing significant uncertainties in carbon budget estimates from the region. While the availability of Arctic-boreal carbon flux data has increased substantially over the past decade, the data have remained spread across different repositories, scientific articles, and unpublished sources, making it difficult to leverage. Here we present a new dataset of monthly Arctic-boreal carbon fluxes (ABCFlux v2) across terrestrial (wetlands and uplands) and freshwater (lakes and rivers) ecosystems compiled from previous syntheses including the Arctic-boreal CO 2 flux database (ABCFlux v1), the Boreal-Arctic Wetland and Lake Methane Dataset (BAWLD-CH4), and the Global River Methane Database (GRiMeDB). In addition, we consider data from genera...",
-      "date": "2026-09-03",
-      "year": 2026,
-      "journal": "Earth system science data",
-      "source": "Earth system science data",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.5194/essd-18-6357-2026",
-      "doi": "10.5194/essd-18-6357-2026",
-      "pdfUrl": "https://essd.copernicus.org/articles/18/6357/2026/essd-18-6357-2026.pdf",
-      "keywords": [
-        "Eddy covariance",
-        "Environmental science",
-        "Flux (metallurgy)",
-        "Tundra",
-        "Ecosystem",
-        "Climate change and permafrost",
-        "Atmospheric and Environmental Gas Dynamics",
-        "Peatlands and Wetlands Ecology"
-      ],
-      "readTime": "2 min",
-      "citedBy": 11,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.218877+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.034256+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3232,11 +3264,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 429,
+      "citedBy": 435,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.717060+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.174907+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3264,11 +3296,11 @@ window.LIVE_FEED_DATA = {
         "Probability and Statistical Research"
       ],
       "readTime": "1 min",
-      "citedBy": 298,
+      "citedBy": 301,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.721151+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.177043+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3296,11 +3328,11 @@ window.LIVE_FEED_DATA = {
         "Computational Drug Discovery Methods"
       ],
       "readTime": "1 min",
-      "citedBy": 248,
+      "citedBy": 249,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.189468+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.033032+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3332,39 +3364,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.805965+00:00"
-    },
-    {
-      "id": "openalex-ca255fd3798b",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Real-world treatment patterns and clinical outcomes in patients with emerging estrogen receptor 1 (ESR1)-mutated ER+ metastatic breast cancer in the U.S., 2018-2024",
-      "authors": "Jane Lowe Meisel, Clara Chen, Ayush Kris, Meng Ru, Timothy Pham, James Roose",
-      "abstract": "PURPOSE: Clinical studies have highlighted the potential utility of monitoring for Estrogen receptor alpha 1 (ESR1) mutation (m) (ESR1m) emergence during first-line therapy (1L) for metastatic breast cancer (mBC). However, less is known about the real-world practice for patients with emergent ESR1m before progression and their outcomes. This study aimed to characterize real-world treatment patterns among patients with mBC who underwent ESR1m mutation testing during first-line (1L) therapy, and to evaluate the association between ESR1m detection during 1L and clinical outcomes. METHODS: This retrospective, observational cohort study used the US-based, deidentified Flatiron Health Research Database and included patients diagnosed with ER+/human epidermal growth factor receptor 2-negative (HER2-) metastatic BC between 2018 and June 2024. rwOS and rwPFS were estimated using the Kaplan-Mei...",
-      "date": "2026-09-01",
-      "year": 2026,
-      "journal": "Breast Cancer Research and Treatment",
-      "source": "Breast Cancer Research and Treatment",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1007/s10549-026-08061-w",
-      "doi": "10.1007/s10549-026-08061-w",
-      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s10549-026-08061-w.pdf",
-      "keywords": [
-        "Metastatic breast cancer",
-        "Medicine",
-        "Oncology",
-        "Estrogen receptor alpha",
-        "Internal medicine",
-        "Advanced Breast Cancer Therapies",
-        "Breast Cancer Treatment Studies",
-        "Prostate Cancer Treatment and Research"
-      ],
-      "readTime": "1 min",
-      "citedBy": 21,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.808260+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.987882+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3396,7 +3396,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.214853+00:00"
+      "_retrievedAt": "2026-12-23T13:39:10.681516+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3428,7 +3428,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:04.215227+00:00"
+      "_retrievedAt": "2026-12-23T13:39:10.681852+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3460,7 +3460,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.804731+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.986777+00:00"
     },
     {
       "id": "openalex-4e0ac9f277d3",
@@ -3488,11 +3488,11 @@ window.LIVE_FEED_DATA = {
         "Bayesian Modeling and Causal Inference"
       ],
       "readTime": "2 min",
-      "citedBy": 793,
+      "citedBy": 794,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.714086+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.173216+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3524,7 +3524,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.800130+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.982623+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3552,11 +3552,11 @@ window.LIVE_FEED_DATA = {
         "T-cell and B-cell Immunology"
       ],
       "readTime": "1 min",
-      "citedBy": 88,
+      "citedBy": 90,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.190490+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.033964+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3584,11 +3584,11 @@ window.LIVE_FEED_DATA = {
         "Cardiovascular and exercise physiology"
       ],
       "readTime": "19 min",
-      "citedBy": 92,
+      "citedBy": 93,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.803645+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.985800+00:00"
     },
     {
       "id": "openalex-6e7aa9ad6862",
@@ -3616,11 +3616,11 @@ window.LIVE_FEED_DATA = {
         "Robot Manipulation and Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 531,
+      "citedBy": 538,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:02.716469+00:00"
+      "_retrievedAt": "2026-12-23T13:39:08.174580+00:00"
     },
     {
       "id": "openalex-514dbfd7d5d8",
@@ -3652,7 +3652,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-23T05:54:03.193791+00:00"
+      "_retrievedAt": "2026-12-23T13:39:09.036906+00:00"
     }
   ]
 };
