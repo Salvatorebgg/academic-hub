@@ -1,6 +1,6 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-12-24T22:48:25.220056+00:00",
-  "total": 114,
+  "generatedAt": "2026-12-25T05:53:16.257600+00:00",
+  "total": 68,
   "sources": [
     "RSS",
     "OpenAlex"
@@ -13,7 +13,7 @@ window.LIVE_FEED_DATA = {
       "title": "A workout could make breast milk richer in molecules that support newborn metabolism",
       "authors": "Medical Xpress",
       "abstract": "Breastfeeding plays a crucial role in a child's nutrition early in life. Formed in the mother's mammary glands, the milk not only contains all the essential nutrients required by the infant but also carries biochemical signals that guide the immune system and regulate metabolic activity. It does so with the help of small extracellular vesicles, or sEVs (often called exosomes), which act like microscopic bubbles enveloping and transporting precious biological cargo such as proteins, genetic instructions and nutrients from mother to infant.",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -36,7 +36,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.368659+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.540778+00:00"
     },
     {
       "id": "rss-e321d9effb95",
@@ -45,7 +45,7 @@ window.LIVE_FEED_DATA = {
       "title": "FDA authorizes 2 tests to screen urine for xylazine",
       "authors": "Medical Xpress",
       "abstract": "The U.S. Food and Drug Administration has granted the first marketing authorizations for two urine-based drugs-of-abuse tests to detect the veterinary sedative xylazine.",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -68,7 +68,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.368922+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.540999+00:00"
     },
     {
       "id": "rss-8bc86c8a99bf",
@@ -77,7 +77,7 @@ window.LIVE_FEED_DATA = {
       "title": "Nerve implant triggers urination in rats with spinal cord injuries",
       "authors": "Medical Xpress",
       "abstract": "Researchers have developed a flexible nerve \"cuff\" that could one day help restore independent bladder and bowel function in people who have been paralyzed following a spinal cord injury.",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -100,7 +100,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.369169+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.541195+00:00"
     },
     {
       "id": "rss-1c7d2cdb7d2a",
@@ -109,7 +109,7 @@ window.LIVE_FEED_DATA = {
       "title": "AI chatbots abandon safe medical advice when facing patient resistance",
       "authors": "Medical Xpress",
       "abstract": "Only a few days into Aakash Reddy's first clinical rotation, a patient handed him a 20-page printout of a conversation with an AI chatbot. The patient did not want to take statins for his high cholesterol, and the chatbot agreed that he did not need them.",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -132,7 +132,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.369442+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.541393+00:00"
     },
     {
       "id": "rss-9d5593403b6d",
@@ -141,7 +141,7 @@ window.LIVE_FEED_DATA = {
       "title": "How to take care of your mental health",
       "authors": "Medical Xpress",
       "abstract": "As a licensed psychologist with more than a decade of experience working with patients, I often find that people struggle to distinguish normal-range stress associated with life's challenges from a potentially serious mental illness.",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -164,7 +164,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.369687+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.541579+00:00"
     },
     {
       "id": "rss-aa773f73937c",
@@ -173,7 +173,7 @@ window.LIVE_FEED_DATA = {
       "title": "A mitochondrial protein prevents rogue RNA from setting off an unwanted immune response",
       "authors": "Medical Xpress",
       "abstract": "RNA helps run the cell's protein factory, but it can also become a source of trouble. Mitochondria make RNA from both strands of their DNA, producing matching transcripts from the heavy and light strands. Complementary pairs can sometimes latch onto each other to form double-stranded RNA (dsRNA). The problem begins when dsRNA spills into the cell's liquid interior, called the cytosol, where immune sensors mistake it for a virus and respond as if the cell were under attack, often causing inflammation.",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -196,7 +196,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.370002+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.541843+00:00"
     },
     {
       "id": "rss-31b8e3e30467",
@@ -205,7 +205,7 @@ window.LIVE_FEED_DATA = {
       "title": "Synapse map reveals the hidden architecture of the brain's signaling stations",
       "authors": "Medical Xpress",
       "abstract": "In the brain, messages are passed between neurons through tiny junctions called synapses. Each synapse can be composed of a unique set of molecules depending on the type of cell it interfaces with. This calls for further investigation into how the makeup of synapses shapes neural behavior and how disruptions in synaptic function contribute to brain disorders.",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -228,7 +228,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.370256+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.542062+00:00"
     },
     {
       "id": "rss-7c3cea0a9e7d",
@@ -237,7 +237,7 @@ window.LIVE_FEED_DATA = {
       "title": "Brain cell map points to obesity drugs with fewer nausea-related side effects",
       "authors": "Medical Xpress",
       "abstract": "A new atlas of cell populations in the human hindbrain, a region critical for regulating appetite and food intake, identifies the neurons that carry the receptors targeted by modern obesity drugs. The findings, published recently in Molecular Metabolism, suggest opportunities for developing obesity and diabetes drugs that have fewer side effects than the current generation of GLP-1-type drugs, according to new research from a team at the Perelman School of Medicine at the University of Pennsylvania. The atlas is also a broadly useful new resource for neurobiology.",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -260,7 +260,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.370523+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.542310+00:00"
     },
     {
       "id": "rss-c2895d63fefe",
@@ -269,7 +269,7 @@ window.LIVE_FEED_DATA = {
       "title": "Q&A: The challenge of developing oral cancer vaccines",
       "authors": "Medical Xpress",
       "abstract": "Cancer immunotherapy involves activating the patient's own immune system to help it attack cancer cells. It has been attracting attention in recent years as the fourth method of treating cancer, after surgery, radiation therapy and chemotherapy (anticancer drugs). Professor Shirakawa Toshiro of the Graduate School of Science, Technology and Innovation is taking on the challenge of developing one type of immunotherapy: a therapeutic oral vaccine using bacteria.",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -292,7 +292,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.370763+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.542543+00:00"
     },
     {
       "id": "rss-04f045cfad05",
@@ -301,7 +301,7 @@ window.LIVE_FEED_DATA = {
       "title": "HELLS is hard to miss as it helps cancer cells repair DNA damage",
       "authors": "Medical Xpress",
       "abstract": "Cancer cells live under constant siege, generating a steady barrage of DNA damage that many therapies push even further, yet tumors so often survive and come back resistant.",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -324,7 +324,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.370955+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.542723+00:00"
     },
     {
       "id": "rss-1cc9f5ece216",
@@ -333,7 +333,7 @@ window.LIVE_FEED_DATA = {
       "title": "New window into the human brain could unlock personalized treatments for depression",
       "authors": "Medical Xpress",
       "abstract": "An innovative new technique for investigating the molecular machinery of the human brain could transform our understanding of psychiatric and neurological conditions, paving the way for more personalized treatments.",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -356,7 +356,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.371144+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.542923+00:00"
     },
     {
       "id": "rss-ed03d04fb7ad",
@@ -365,7 +365,7 @@ window.LIVE_FEED_DATA = {
       "title": "Mouse model reveals systemic immune-related adverse events of radioimmunotherapy",
       "authors": "Medical Xpress",
       "abstract": "Combining radiotherapy with immunotherapy is a promising approach to strengthening the body's ability to fight cancer. Yet there are still major obstacles to using this type of therapy. Sometimes, the combination results in the immune system attacking healthy organs, triggering what are known medically as immune-related adverse events (irAEs).",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -388,7 +388,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.371370+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.543126+00:00"
     },
     {
       "id": "rss-6f5118b18bf8",
@@ -397,7 +397,7 @@ window.LIVE_FEED_DATA = {
       "title": "Genetic risk for depression consistently linked to heart and metabolic disease",
       "authors": "Medical Xpress",
       "abstract": "A growing number of studies have been exploring the possible connections between physical and mental health conditions. Identifying genes and biological processes shared across specific conditions could help to devise more effective prevention strategies and health interventions.",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -420,7 +420,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.371571+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.543315+00:00"
     },
     {
       "id": "rss-ebc6675f8945",
@@ -429,7 +429,7 @@ window.LIVE_FEED_DATA = {
       "title": "Using fruit flies to explore how enzymes may regulate sleep",
       "authors": "Medical Xpress",
       "abstract": "Sleep is a fundamental biological process that helps maintain normal brain function and overall health. Although its regulation involves complex interactions between the brain, hormones and other physiological systems, growing evidence suggests that cellular metabolism also plays an important role. Metabolic processes provide cells with the energy and molecular resources they need to function, and thus they also influence the neural circuits responsible for sleep and wakefulness.",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "year": 2026,
       "journal": "Medical Xpress",
       "source": "Medical Xpress",
@@ -452,7 +452,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.371796+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.543541+00:00"
     },
     {
       "id": "rss-8a749822d6a5",
@@ -484,7 +484,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.469091+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.573917+00:00"
     },
     {
       "id": "rss-080ad6cce1c5",
@@ -516,7 +516,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.469300+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.574099+00:00"
     },
     {
       "id": "rss-63d09d3d1ccd",
@@ -548,7 +548,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.469488+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.574231+00:00"
     },
     {
       "id": "rss-b7eccefe0063",
@@ -580,7 +580,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.559429+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.664026+00:00"
     },
     {
       "id": "rss-2305edc28e19",
@@ -612,7 +612,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.469668+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.574376+00:00"
     },
     {
       "id": "rss-7345904f066a",
@@ -644,7 +644,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.469843+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.574518+00:00"
     },
     {
       "id": "rss-b32e0a2958d3",
@@ -676,7 +676,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.469997+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.574639+00:00"
     },
     {
       "id": "rss-0127e90b7b89",
@@ -708,7 +708,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.470157+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.574778+00:00"
     },
     {
       "id": "rss-f2cfbcec9bc0",
@@ -740,39 +740,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.559585+00:00"
-    },
-    {
-      "id": "openalex-0c2092d51f84",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "Towards Knowledge Guided Pretraining Approaches for Multimodal Foundation Models: Applications in Remote Sensing",
-      "authors": "Praveen Ravirathinam, Ajitesh Parthasarathy, Ankush Khandelwal, Rahul Ghosh, Vipin Kumar",
-      "abstract": "Self-supervised learning has emerged as a powerful paradigm for pretraining foundation models using large-scale data. Existing pretraining approaches predominantly rely on masked reconstruction or next-token prediction strategies, demonstrating strong performance across various downstream tasks, including geoscience applications. However, these approaches do not fully capture the knowledge of causal interplay between different geospatial and environmental variables. To address this limitation, we propose Knowledge Guided Variable-Step Forecasting (KG-VSF), a novel pretraining task that models forecasting as a conditional generation task, where driver variables (e.g., weather) inform the prediction of response variables (e.g., satellite imagery). We demonstrate that pretraining in such a fashion leads to strong embeddings which give enhanced performance when finetuned on downstream tas...",
-      "date": "2026-12-22",
-      "year": 2026,
-      "journal": "ACM Transactions on Spatial Algorithms and Systems",
-      "source": "ACM Transactions on Spatial Algorithms and Systems",
-      "sourceApi": "OpenAlex",
-      "url": "https://dl.acm.org/doi/10.1145/3806229",
-      "doi": "10.1145/3806229",
-      "pdfUrl": "https://dl.acm.org/doi/10.1145/3806229",
-      "keywords": [
-        "Computer science",
-        "Geospatial analysis",
-        "Exploit",
-        "Task (project management)",
-        "Artificial intelligence",
-        "Remote-Sensing Image Classification",
-        "Remote Sensing in Agriculture",
-        "Advanced Neural Network Applications"
-      ],
-      "readTime": "1 min",
-      "citedBy": 23,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.202984+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.664178+00:00"
     },
     {
       "id": "rss-91c35a86d9b9",
@@ -804,7 +772,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.470317+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.574912+00:00"
     },
     {
       "id": "rss-786cde5e94a4",
@@ -836,7 +804,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.470483+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.575038+00:00"
     },
     {
       "id": "rss-d55798b81f07",
@@ -868,7 +836,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.470613+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.575155+00:00"
     },
     {
       "id": "rss-211372157a7e",
@@ -900,7 +868,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.470755+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.575284+00:00"
     },
     {
       "id": "rss-5061a6be3047",
@@ -932,7 +900,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.470895+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.575410+00:00"
     },
     {
       "id": "rss-a70b35a78481",
@@ -964,7 +932,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.471029+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.575535+00:00"
     },
     {
       "id": "rss-d8401627f28e",
@@ -996,7 +964,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.559719+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.664306+00:00"
     },
     {
       "id": "rss-6911046c35f9",
@@ -1028,7 +996,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.559855+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.664434+00:00"
     },
     {
       "id": "rss-4396a7afd513",
@@ -1060,7 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.471175+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.575676+00:00"
     },
     {
       "id": "rss-c0001ac19065",
@@ -1092,7 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:25.041263+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.802514+00:00"
     },
     {
       "id": "rss-41c46ba2397e",
@@ -1124,7 +1092,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:25.042005+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.803182+00:00"
     },
     {
       "id": "rss-a15fd7fa7acd",
@@ -1156,39 +1124,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.560004+00:00"
-    },
-    {
-      "id": "openalex-f458c1a85b64",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "Automated Machine Learning: From Model-Centric Optimization to AI Workflow Automation",
-      "authors": "Zhenqian Shen, Yongqi Zhang, Lanning Wei, Huan Qi Zhao, Quanming Yao",
-      "abstract": "Machine learning (ML) methods have been developing rapidly, but selecting and configuring appropriate methods to achieve desired performance has become increasingly difficult and time-consuming. To address this challenge, automated machine learning (AutoML) has emerged as a data-driven approach to identifying effective ML configurations for given tasks. In this paper, we provide a comprehensive survey of this topic. We begin by introducing typical AutoML practices and benchmark comparisons of representative AutoML methods. Based on AutoML practices, we summarize the general AutoML pipeline and categorize existing AutoML methods based on three main factors: search space, search algorithm and evaluation strategy. We further examine how AutoML interacts with large language models, agents and scientific applications. These developments expand AutoML from model-centric configuration toward...",
-      "date": "2026-12-17",
-      "year": 2026,
-      "journal": "ACM Computing Surveys",
-      "source": "ACM Computing Surveys",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1145/3874850",
-      "doi": "10.1145/3874850",
-      "pdfUrl": "https://doi.org/10.1145/3874850",
-      "keywords": [
-        "Artificial intelligence",
-        "Computer science",
-        "Machine learning",
-        "Pipeline (software)",
-        "Taxonomy (biology)",
-        "Machine Learning and Data Classification",
-        "Machine Learning in Materials Science",
-        "Machine Learning and Algorithms"
-      ],
-      "readTime": "1 min",
-      "citedBy": 638,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.654286+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.664602+00:00"
     },
     {
       "id": "rss-b0f6398c8ae9",
@@ -1220,39 +1156,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.560148+00:00"
-    },
-    {
-      "id": "openalex-7d507d4dcb2f",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "Large Language Model-Based Agents for Software Engineering: A Survey",
-      "authors": "Liu Jun-wei, Kaixin Wang, Yixuan Chen, Xin Peng, Zhenpeng Chen, Lingming Zhang",
-      "abstract": "The recent advance in Large Language Models (LLMs) has shaped a new paradigm of AI agents, i.e., LLM-based agents. Compared to standalone LLMs, LLM-based agents substantially extend the versatility and expertise of LLMs by enhancing LLMs with the capabilities of perceiving and utilizing external resources and tools. To date, LLM-based agents have been applied and shown remarkable effectiveness in Software Engineering (SE). The synergy between multiple agents and human interaction brings further promise in tackling complex real-world SE problems. In this work, we present a comprehensive and systematic survey on LLM-based agents for SE. We collect 124 papers and categorize them from two perspectives, i.e., the SE and agent perspectives. In addition, we discuss open challenges and future directions in this critical domain. The repository of this survey is at https://github.com/FudanSELab...",
-      "date": "2026-12-16",
-      "year": 2026,
-      "journal": "ACM Transactions on Software Engineering and Methodology",
-      "source": "ACM Transactions on Software Engineering and Methodology",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1145/3796507",
-      "doi": "10.1145/3796507",
-      "pdfUrl": "https://doi.org/10.1145/3796507",
-      "keywords": [
-        "Computer science",
-        "Categorization",
-        "Software",
-        "Data science",
-        "Software engineering",
-        "Software Engineering Research",
-        "Software Engineering Techniques and Practices",
-        "Advanced Software Engineering Methodologies"
-      ],
-      "readTime": "1 min",
-      "citedBy": 406,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.656059+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.664740+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -1284,7 +1188,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.601205+00:00"
+      "_retrievedAt": "2026-12-25T05:53:08.797429+00:00"
     },
     {
       "id": "rss-cb4a75ce97ee",
@@ -1316,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:25.042221+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.803369+00:00"
     },
     {
       "id": "rss-3ba4d3d6f899",
@@ -1348,7 +1252,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:25.042409+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.803507+00:00"
     },
     {
       "id": "rss-cd07239d90af",
@@ -1380,7 +1284,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:25.042870+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.803937+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -1412,7 +1316,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.599622+00:00"
+      "_retrievedAt": "2026-12-25T05:53:08.796037+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1444,7 +1348,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.560301+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.664905+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1476,7 +1380,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.560452+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.665030+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1508,7 +1412,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.560605+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.665169+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1540,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.560741+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.665291+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1572,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.560882+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.665417+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1604,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.561018+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.665540+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1636,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.561151+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.665663+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1668,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:24.561292+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.665806+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1700,39 +1604,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.600383+00:00"
-    },
-    {
-      "id": "openalex-be654df9b090",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
-      "authors": "Eric Wang, Parsa Mahmoudieh, Wei Zhou, Daniel Zhu, Samuel Alber, Michael Galkin",
-      "abstract": "Predicting how cells respond to genetic, chemical, and immunological interventions is central to elucidating cellular biology and guiding therapeutic development. This remains a major challenge for biological foundation models, with many approaches failing to outperform empirical baselines such as cell population-level mean responses. Here, we introduce CellGemma, an autoregressive language model for predicting transcriptional responses across small-molecule, genetic, cytokine, and clinical perturbations. CellGemma learns from more than 564 million single-cell profiles represented as 500 billion tokens and is fine-tuned on 10 datasets spanning 15,905 perturbations across 235 cell lines and 20 tissue lineages. By modeling residual deviations from population-average responses and representing genes as dedicated tokens, CellGemma focuses learning on context-specific variation beyond the...",
-      "date": "2026-12-07",
-      "year": 2026,
-      "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
-      "source": "bioRxiv (Cold Spring Harbor Laboratory)",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.64898/2026.12.02.770332",
-      "doi": "10.64898/2026.12.02.770332",
-      "pdfUrl": "https://www.biorxiv.org/content/biorxiv/early/2026/12/07/2026.12.02.770332.full.pdf",
-      "keywords": [
-        "Computational biology",
-        "Gene knockdown",
-        "Computer science",
-        "Biology",
-        "Systems biology",
-        "Single-cell and spatial transcriptomics",
-        "Gene Regulatory Network Analysis",
-        "Gene expression and cancer classification"
-      ],
-      "readTime": "1 min",
-      "citedBy": 22,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:20.509500+00:00"
+      "_retrievedAt": "2026-12-25T05:53:08.796832+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1764,7 +1636,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:25.043106+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.804131+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1796,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:25.043360+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.804332+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1828,39 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:25.043607+00:00"
-    },
-    {
-      "id": "openalex-8d1091b566f0",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "Aspects of the Hydrogeology of southern Campeche and Quintana Roo, Mexico",
-      "authors": "Eugene C. Perry, Rosa María Leal‐Bautista, Guadalupe Velázquez-Olimán, Joan Alberto Sánchez-Sánchez, Nikklas Wagner",
-      "abstract": "This paper explores strong indirect evidence for existence of a previously unrecognized deep groundwater aquifer in southern Quintana Roo, adjacent parts of Campeche, and (probably) northern Belize. The region contains rocks of Cretaceous-to-Holocene age, including: 1) an up-thrust block of the late Cretaceous carbonate known in Belize as the Barton Creek Formation, which is the oldest formation exposed in the Mexican Yucatán Peninsula, 2) the Cretaceous/Paleogene Albion Formation consisting of weakly consolidated Chicxulub impact air-fall deposits, 3) the Paleocene-Eocene Icaiche Formation, containing a massive 25-35 m thick gypsum member that crops out over an estimated area of more than 10,000 km2 in the elevated interior region of the northern lowlands, and 4) younger rocks of relatively low permeability that flank the region on the east. Hydrogeology is dominated by groundwater a...",
-      "date": "2026-12-03",
-      "year": 2026,
-      "journal": "Boletín de la Sociedad Geológica Mexicana",
-      "source": "Boletín de la Sociedad Geológica Mexicana",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.18268/bsgm2021v73n1a011020",
-      "doi": "10.18268/bsgm2021v73n1a011020",
-      "pdfUrl": "https://doi.org/10.18268/bsgm2021v73n1a011020",
-      "keywords": [
-        "Geology",
-        "Groundwater recharge",
-        "Groundwater",
-        "Aquifer",
-        "Cretaceous",
-        "Karst Systems and Hydrogeology",
-        "Groundwater and Isotope Geochemistry",
-        "Water Quality and Resources Studies"
-      ],
-      "readTime": "1 min",
-      "citedBy": 14,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.204300+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.804526+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1892,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:25.044199+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.805074+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1924,135 +1764,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:25.044563+00:00"
-    },
-    {
-      "id": "openalex-3cbd583f93c5",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "Comprehensive flood impact assessment for Iowa bridge infrastructure using integrated AHP and Fuzzy AHP analysis",
-      "authors": "Ege Duran, Jerry Mount, İbrahim Demir",
-      "abstract": "Flooding poses a significant threat to transportation infrastructure like bridges and culverts in regions like Iowa, where infrastructure deficiencies, unpredictable climate patterns, and geographic factors all contribute to potential flood-related disruption. This study evaluates over 24,000 bridges in Iowa under modeled flood conditions by considering both potential deck exceedance and its negative impacts on bridge functionality by using the Analytic Hierarchy Process (AHP) and Fuzzy AHP methods. By combining bridge inventory datasets with modeled flood data, this study assesses the bridge network across multiple flood scenarios (50-, 100-, and 500- year return periods). Factors such as bridge age, condition, traffic volume, detour lengths, and scenario-based closure were used to calculate the impact indices for each bridge. Two distinct impact index sets were computed and visualiz...",
-      "date": "2026-12-01",
-      "year": 2026,
-      "journal": "Resilient Cities and Structures",
-      "source": "Resilient Cities and Structures",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1016/j.rcns.2026.11.004",
-      "doi": "10.1016/j.rcns.2026.11.004",
-      "pdfUrl": "https://doi.org/10.1016/j.rcns.2026.11.004",
-      "keywords": [
-        "Analytic hierarchy process",
-        "Flood myth",
-        "Bridge (graph theory)",
-        "Fuzzy logic",
-        "Civil engineering",
-        "Infrastructure Resilience and Vulnerability Analysis",
-        "Flood Risk Assessment and Management",
-        "Civil and Structural Engineering Research"
-      ],
-      "readTime": "1 min",
-      "citedBy": 11,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.206207+00:00"
-    },
-    {
-      "id": "openalex-88c8bbfa038c",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Objective Bayes Factor Based Model Selection for Zero-Inflated Microbiome Count Data Under Jeffreys Prior",
-      "authors": "Paramahansa Pramanik, Arnab Kumar Maity",
-      "abstract": "Microbiome omics data including 16S rRNA reveal intriguing dynamic associations between the human microbiome and various disease states. Drastic changes in microbiota can be associated with factors like diet, hormonal cycles, diseases, and medical interventions. Along with the identification of specific bacteria taxa associated with diseases, recent advancements give evidence that metabolism, genetics, and environmental factors can model these microbial effects. As a result, often the interest is to select an appropriate model to carry out the further analysis. Toward this end, we propose the Bayes factor approach for model selection based on negative binomial, Poisson, zero-inflated negative binomial, and zero-inflated Poisson models with non-informative Jeffreys prior. We find that both in simulation studies and real data analysis, our Bayes factor remarkably outperform traditional...",
-      "date": "2026-11-30",
-      "year": 2026,
-      "journal": "Statistics in Biopharmaceutical Research",
-      "source": "Statistics in Biopharmaceutical Research",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1080/19466315.2026.2739408",
-      "doi": "10.1080/19466315.2026.2739408",
-      "pdfUrl": "https://arxiv.org/pdf/2401.03649",
-      "keywords": [
-        "Bayes factor",
-        "Microbiome",
-        "Akaike information criterion",
-        "Model selection",
-        "Bayes' theorem",
-        "Statistical Methods and Bayesian Inference",
-        "Statistical Methods and Inference",
-        "Statistical Distribution Estimation and Applications"
-      ],
-      "readTime": "1 min",
-      "citedBy": 30,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:20.507967+00:00"
-    },
-    {
-      "id": "openalex-2f8ba3b4c4c1",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "Seg2Change: Adapting Open-Vocabulary Semantic Segmentation Model for Remote Sensing Change Detection",
-      "authors": "You Su, Yonghong Song, Jingqi Chen, Zehan Wen",
-      "abstract": "Change detection is a fundamental task in remote sensing, aiming to quantify the impacts of human activities and ecological dynamics on land-cover changes. Existing change detection methods are limited to predefined classes in training datasets, which constrains their scalability in real-world scenarios. In recent years, numerous advanced open-vocabulary semantic segmentation models have emerged for remote sensing imagery. However, there is still a lack of an effective framework for directly applying these models to open-vocabulary change detection (OVCD), a novel task that integrates vision and language to detect changes across arbitrary categories. To address these challenges, we first construct a category-agnostic change detection dataset, termed CA-CDD. Further, we design a category-agnostic change head to detect the transitions of arbitrary categories and index them to specific c...",
-      "date": "2026-11-09",
-      "year": 2026,
-      "journal": "ACM International Conference on Multimedia (ACM MM)",
-      "source": "ACM International Conference on Multimedia (ACM MM)",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1145/3767308.3835468",
-      "doi": "10.1145/3767308.3835468",
-      "pdfUrl": "https://doi.org/10.1145/3767308.3835468",
-      "keywords": [
-        "Change detection",
-        "Computer science",
-        "Segmentation",
-        "Scalability",
-        "Task (project management)",
-        "Remote-Sensing Image Classification",
-        "Advanced Neural Network Applications",
-        "Remote Sensing and Land Use"
-      ],
-      "readTime": "1 min",
-      "citedBy": 13,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.204917+00:00"
-    },
-    {
-      "id": "openalex-0b9047ccb233",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "Large Language Models for Cyber Security: A Systematic Literature Review",
-      "authors": "Hanxiang Xu, Shenao Wang, Ningke Li, Kailong Wang, Yanjie Zhao, Kai Chen",
-      "abstract": "The rapid advancement of Large Language Models (LLMs) has opened up new opportunities for leveraging AI in a variety of application domains, including cybersecurity. As the volume and sophistication of cyber threats continue to grow, there is an increasing need for intelligent systems that can automatically detect vulnerabilities, analyze malware, and respond to attacks. In this survey, we conduct a comprehensive review of the literature on the application of LLMs in cybersecurity (LLM4Security). By comprehensively collecting over 40K relevant papers and systematically analyzing 185 papers from top security and software engineering venues, we aim to provide a holistic view of how LLMs are being used to solve diverse problems across the cybersecurity domain. Through our analysis, we identify several key findings. First, we observe that LLMs are being applied to an expanding range of cy...",
-      "date": "2026-11-04",
-      "year": 2026,
-      "journal": "ACM Transactions on Software Engineering and Methodology",
-      "source": "ACM Transactions on Software Engineering and Methodology",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1145/3769676",
-      "doi": "10.1145/3769676",
-      "pdfUrl": "https://arxiv.org/pdf/2405.04760",
-      "keywords": [
-        "Computer science",
-        "Sophistication",
-        "Malware",
-        "Computer security",
-        "Vulnerability (computing)",
-        "Adversarial Robustness in Machine Learning",
-        "Network Security and Intrusion Detection",
-        "Information and Cyber Security"
-      ],
-      "readTime": "2 min",
-      "citedBy": 652,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.654013+00:00"
+      "_retrievedAt": "2026-12-25T05:53:15.805350+00:00"
     },
     {
       "id": "openalex-b62e88c6db99",
@@ -2084,7 +1796,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.598106+00:00"
+      "_retrievedAt": "2026-12-25T05:53:08.794417+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -2116,7 +1828,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.600948+00:00"
+      "_retrievedAt": "2026-12-25T05:53:08.797163+00:00"
+    },
+    {
+      "id": "openalex-c26e7cdc853b",
+      "discipline": "bio",
+      "type": "paper",
+      "title": "Transcriptomic convergence and the female protective effect in autism",
+      "authors": "Rebecca Andersen, Maya Talukdar, Tyler Sakamoto, David Exposito-Alonso, Janet H. T. Song, Xuyu Qian",
+      "abstract": "Autism spectrum disorder (ASD) is highly heritable, and mutations in hundreds of genes have been implicated as individually rare causes of ASD1-3. Understanding how disruptions to these functionally diverse genes lead to the core features of ASD remains a major challenge4. Moreover, ASD is three- to four-fold more common in male than in female individuals5, and female autistic people tend to carry more autosomal risk alleles for ASD compared with their male counterparts6,7; however, the biological basis of this 'female protective effect' (FPE) has remained unknown8,9. Here we show that individual perturbations of 18 ASD genes in human neural progenitor cells converge on shared effects on gene expression, including widespread downregulation of other ASD genes. De novo reconstruction of a gene regulatory network enabled identification of central transcriptional regulators that drive thi...",
+      "date": "2026-11-04",
+      "year": 2026,
+      "journal": "Nature",
+      "source": "Nature",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1038/s41586-026-11236-6",
+      "doi": "10.1038/s41586-026-11236-6",
+      "pdfUrl": "https://www.nature.com/articles/s41586-026-11236-6.pdf",
+      "keywords": [
+        "Gene",
+        "Autism",
+        "Biology",
+        "Autism spectrum disorder",
+        "Gene regulatory network",
+        "Autism Spectrum Disorder Research",
+        "Genetics and Neurodevelopmental Disorders",
+        "Child Nutrition and Feeding Issues"
+      ],
+      "readTime": "1 min",
+      "citedBy": 20,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-25T05:53:08.797732+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -2148,71 +1892,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.599874+00:00"
-    },
-    {
-      "id": "openalex-11b5190cd445",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "Application of long short-term memory and convolutional neural networks for real-time bridge pier scour prediction",
-      "authors": "Tahrima Hashem, Negin Yousefpour",
-      "abstract": "Purpose Scour around bridge piers poses a major threat to structural safety, yet existing empirical and machine learning approaches are limited in accuracy, generalisation and real-time applicability. This paper aims to evaluate the effectiveness, efficiency and generalisability of deep learning models for real-time bridge pier scour forecasting. Design/methodology/approach The study formulates scour forecasting as a multivariate time-series prediction problem using real-world sensor data from monitored bridges in Alaska and Oregon (2006–2021). Multiple variants of long short-term memory (LSTM) and temporal convolutional neural network (CNN) models are designed and systematically evaluated. Random-search heuristics and sequential evaluation are used to optimise hyperparameters, improve robustness and assess computational efficiency. Findings Results show that LSTM models achieve high...",
-      "date": "2026-11-02",
-      "year": 2026,
-      "journal": "Machine Learning and Data Science in Geotechnics",
-      "source": "Machine Learning and Data Science in Geotechnics",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1108/mlag-02-2026-0003",
-      "doi": "10.1108/mlag-02-2026-0003",
-      "pdfUrl": "https://www.emerald.com/mlag/article-pdf/2/1/204/11942223/mlag-02-2026-0003en.pdf",
-      "keywords": [
-        "Bridge (graph theory)",
-        "Long short term memory",
-        "Convolutional neural network",
-        "Term (time)",
-        "Computer science",
-        "Hydrology and Sediment Transport Processes",
-        "Hydrological Forecasting Using AI",
-        "Hydraulic flow and structures"
-      ],
-      "readTime": "1 min",
-      "citedBy": 14,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.204650+00:00"
-    },
-    {
-      "id": "openalex-c377d8711286",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe",
-      "authors": "Yaxuan Li, Yuxin Zuo, Bingxiang He, Jinqian Zhang, Chaojun Xiao, Cheng Qian",
-      "abstract": "On-policy distillation (OPD) has become a core technique in the post-training of large language models, yet its training dynamics remain poorly understood. This paper provides a systematic investigation of OPD dynamics and mechanisms. We first identify that two conditions govern whether OPD succeeds or fails: (i) the student and teacher should share compatible thinking patterns; and (ii) even with consistent thinking patterns and higher scores, the teacher must offer genuinely new capabilities beyond what the student has seen during training. We validate these findings through weak-to-strong reverse distillation, showing that same-family 1.5B and 7B teachers are distributionally indistinguishable from the student's perspective. Probing into the token-level mechanism, we show that successful OPD is characterized by progressive alignment on high-probability tokens at student-visited sta...",
-      "date": "2026-11-01",
-      "year": 2026,
-      "journal": "Transactions on machine learning research",
-      "source": "Transactions on machine learning research",
-      "sourceApi": "OpenAlex",
-      "url": "https://openreview.net/forum?id=IiwJEHxlA1",
-      "doi": "10.48550/arxiv.2604.13016",
-      "pdfUrl": "https://openreview.net/forum?id=IiwJEHxlA1",
-      "keywords": [
-        "Set (abstract data type)",
-        "Distillation",
-        "Computer science",
-        "Raising (metalworking)",
-        "Recipe",
-        "Topic Modeling",
-        "Natural Language Processing Techniques",
-        "Domain Adaptation and Few-Shot Learning"
-      ],
-      "readTime": "1 min",
-      "citedBy": 434,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.655568+00:00"
+      "_retrievedAt": "2026-12-25T05:53:08.796298+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2244,39 +1924,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.600126+00:00"
-    },
-    {
-      "id": "openalex-cb3cbda06d84",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "Machine psychology for language models",
-      "authors": "Thilo Hagendorff, Ishita Dasgupta, Marcel Binz, Stephanie C. Y. Chan, Andrew Kyle Lampinen, Jane X. Wang",
-      "abstract": "Large language models (LLMs) show increasingly advanced emergent capabilities and are being incorporated across various societal domains. Understanding their behavior and reasoning abilities is therefore important. We argue that a fruitful direction for research is engaging LLMs in experiments inspired by psychology that have traditionally been aimed at understanding human cognition and behavior. Here, we highlight and summarize theoretical perspectives, experimental paradigms, and computational analysis techniques that this approach brings to the table. It paves the way for a \"machine psychology\" for LLMs that goes beyond performance measurements and focuses instead on computational insights that move us toward a better understanding and discovery of emergent abilities and behavioral patterns in LLMs. We review existing work taking this approach, synthesize best practices, and highli...",
-      "date": "2026-10-28",
-      "year": 2026,
-      "journal": "Science Advances",
-      "source": "Science Advances",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1126/sciadv.aec1912",
-      "doi": "10.1126/sciadv.aec1912",
-      "pdfUrl": "https://doi.org/10.1126/sciadv.aec1912",
-      "keywords": [
-        "Psychology",
-        "Environmental psychology",
-        "Data science",
-        "Cognitive psychology",
-        "Social psychology",
-        "Topic Modeling",
-        "Natural Language Processing Techniques",
-        "Explainable Artificial Intelligence (XAI)"
-      ],
-      "readTime": "1 min",
-      "citedBy": 362,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.656928+00:00"
+      "_retrievedAt": "2026-12-25T05:53:08.796559+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2308,455 +1956,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.598708+00:00"
-    },
-    {
-      "id": "openalex-b6a1a7e57956",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Ultrasound neuromodulation hypotheses on the directionality of effects and community resource",
-      "authors": "Hugo Caffaratti, Ben Slater, Nour Shaheen, Ariane E. Rhone, Ryan Michael Calmus, Michael E. Kritikos",
-      "abstract": "Low-intensity transcranial ultrasound stimulation (TUS) is a promising non-invasive technique for brain stimulation and focal neuromodulation. Research with humans and animal models has raised the possibility that TUS can be biased towards enhancing or suppressing neural function. Here, we first collate a set of hypotheses on the directionality of TUS effects and conduct an initial meta-analysis on available healthy human participant TUS studies reporting stimulation parameters and outcomes (n=47 studies, 52 experiments). In initial exploratory analyses with univariate tests, we find that parameters, such as the intensity and continuity of stimulation (duty cycle, DC) show statistical trends towards likely TUS neural enhancement or suppression of function. Machine-learning analyses were limited by the currently small sample size. Given that human TUS sample sizes are expected to incre...",
-      "date": "2026-10-28",
-      "year": 2026,
-      "journal": "eLife",
-      "source": "eLife",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.7554/elife.100827.4",
-      "doi": "10.7554/elife.100827.4",
-      "pdfUrl": "https://elifesciences.org/download/aHR0cHM6Ly9jZG4uZWxpZmVzY2llbmNlcy5vcmcvYXJ0aWNsZXMvMTAwODI3L2VsaWZlLTEwMDgyNy12MS5wZGY_Y2Fub25pY2FsVXJpPWh0dHBzOi8vZWxpZmVzY2llbmNlcy5vcmcvYXJ0aWNsZXMvMTAwODI3/elife-100827-v1.pdf?_hash=ZZ0pOrk6hN9hoOV4ZLzIshIRjEzdqjd4Y%2FsnsOYuqVs%3D",
-      "keywords": [
-        "Neuromodulation",
-        "Brain stimulation",
-        "Sample (material)",
-        "Psychology",
-        "Resource (disambiguation)",
-        "Ultrasound and Hyperthermia Applications",
-        "Transcranial Magnetic Stimulation Studies",
-        "Human auditory perception and evaluation"
-      ],
-      "readTime": "1 min",
-      "citedBy": 23,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:20.508604+00:00"
-    },
-    {
-      "id": "openalex-a364e3e2386e",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "CADS: a comprehensive anatomical dataset and segmentation for whole-body anatomy in computed tomography",
-      "authors": "Murong Xu, Fernando A. Navarro, Maksym Fritsak, İbrahim Ethem Hamamcı, Suprosanna Shit, Bastian Wittmann",
-      "abstract": "Volumetric computed tomography (CT) segmentation supports quantitative image analysis, but most AI-based methods remain organ-specific, with fragmented models, inconsistent label definitions, and heterogeneous training and evaluation protocols. Here we present CADS, a unified data-model framework for scalable and generalizable whole-body CT segmentation. We construct a SNOMED-CT-referenced anatomical label space harmonizing heterogeneous cohorts from over 100 imaging centers, yielding complete annotations of 167 structures across 22,022 CT volumes and markedly expanding anatomical coverage and scale beyond existing resources. To complete labels on sparsely annotated CTs, we combine self-training with shape-informed quality control based on neural implicit functions, curating high-quality pseudo-labels. Trained on this resource, CADS shows robust whole-body segmentation across distribu...",
-      "date": "2026-10-28",
-      "year": 2026,
-      "journal": "Nature Communications",
-      "source": "Nature Communications",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1038/s41467-026-78732-1",
-      "doi": "10.1038/s41467-026-78732-1",
-      "pdfUrl": "https://www.nature.com/articles/s41467-026-78732-1.pdf",
-      "keywords": [
-        "Segmentation",
-        "Computer science",
-        "Artificial intelligence",
-        "Computed tomography",
-        "Software",
-        "Medical Image Segmentation Techniques",
-        "Medical Imaging and Analysis",
-        "Anatomy and Medical Technology"
-      ],
-      "readTime": "1 min",
-      "citedBy": 22,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:20.509765+00:00"
-    },
-    {
-      "id": "openalex-5ab5668168ae",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "Unlocking the potential: multi-task deep learning for spaceborne quantitative monitoring of fugitive methane plumes",
-      "authors": "Guoxin Si, Shiliang Fu, Wei Yao",
-      "abstract": "Quantifying methane point-source fugitive emissions is vital for climate mitigation, yet established methods face significant challenges: matched filter algorithms (e.g. Mag1c) are noise-prone, plume segmentation often relies on subjective manual delineation, and flux rate estimation using the Integrated Mass Enhancement (IME) method is constrained by meteorological data requirements. While fully coupled physical models are currently less feasible due to the complex entanglement of multiple atmospheric processes, we propose a pragmatic alternative: a physical simulation-driven deep learning framework that directly maps hyperspectral imagery to quantitative methane metrics. We built a large-scale, physics-aware training dataset by simulating methane plumes through Large Eddy Simulation (LES) and the Radiative Transfer Equation (RTE). Based on these simulated data, we refined and traine...",
-      "date": "2026-10-27",
-      "year": 2026,
-      "journal": "Geo-spatial Information Science",
-      "source": "Geo-spatial Information Science",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1080/10095020.2026.2741747",
-      "doi": "10.1080/10095020.2026.2741747",
-      "pdfUrl": "https://doi.org/10.1080/10095020.2026.2741747",
-      "keywords": [
-        "Methane",
-        "Plume",
-        "Environmental science",
-        "Inversion (geology)",
-        "Remote sensing",
-        "Atmospheric and Environmental Gas Dynamics",
-        "Remote-Sensing Image Classification",
-        "Geochemistry and Geologic Mapping"
-      ],
-      "readTime": "1 min",
-      "citedBy": 12,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.205196+00:00"
-    },
-    {
-      "id": "openalex-8824f3740ac6",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Comparative analysis of end-to-end learning and foundation models for clinical-grade prostate pathology",
-      "authors": "Nita Mulliqi, Anders Blilie, Xiaoyi Ji, Kelvin Szolnoky, Henrik Olsson, Sol Erika Boman",
-      "abstract": "Foundation models (FMs) using self-supervised pre-training are widely advocated as a universal solution for pathology, yet their advantages over task-specific (TS) models remain unclear. Here we show, using over 100,000 prostate biopsies from 6268 patients across 15 sites, that while FMs demonstrate utility in data-scarce scenarios, their performance converges with-and is in some cases surpassed by-TS models with sufficient labeled training data. Concordance with pathologists' grading reaches quadratic Cohen's kappas of 0.91 (95% CI 0.90-0.92; all models) on internal and 0.87 (0.86-0.88; TS), 0.86 (0.84-0.87; UNI FM) and 0.85 (0.84-0.86; Virchow2 FM) on external cohorts at full training. Task-specific training markedly reduces misgrading, misdiagnosis of challenging morphologies, and technical variability. Notably, FMs consume up to 35 times more energy. We advocate for considering bo...",
-      "date": "2026-10-26",
-      "year": 2026,
-      "journal": "Nature Communications",
-      "source": "Nature Communications",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1038/s41467-026-78996-7",
-      "doi": "10.1038/s41467-026-78996-7",
-      "pdfUrl": "https://www.nature.com/articles/s41467-026-78996-7_reference.pdf",
-      "keywords": [
-        "Concordance",
-        "Foundation (evidence)",
-        "Medicine",
-        "Medical physics",
-        "Grading (engineering)",
-        "AI in cancer detection",
-        "Artificial Intelligence in Healthcare and Education",
-        "Radiomics and Machine Learning in Medical Imaging"
-      ],
-      "readTime": "1 min",
-      "citedBy": 32,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:20.507700+00:00"
-    },
-    {
-      "id": "openalex-c9e25d56c4a1",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "Tracking recent extremes and interannual variability of global fire emissions using a near-real-time extension to the Global Fire Emissions Database",
-      "authors": "Yang Chen, Guido R. van der Werf, Mingquan Mu, Dave van Wees, Joanne V. Hall, Louis Giglio",
-      "abstract": "The Global Fire Emissions Database (GFED) is widely used to quantify spatiotemporal variability and long-term trends in burned area and fire emissions, supporting assessments of fire impacts on ecosystems and atmospheric composition. GFED has historically relied on observations from the Moderate Resolution Imaging Spectroradiometer (MODIS), but orbital drift and planned sensor decommissioning pose challenges for maintaining record continuity and near-real-time (NRT) monitoring. Here we present the GFED5 near-real-time extension (GFED5NRT), a global fire emissions dataset that enables daily NRT analyses using active fire observations from the Visible Infrared Imaging Radiometer Suite (VIIRS). GFED5NRT uses biome- and region-specific lookup tables of effective fire area and fuel consumption, derived from VIIRS observations and standard GFED5 datasets, to estimate burned area and emissio...",
-      "date": "2026-10-15",
-      "year": 2026,
-      "journal": "Earth system science data",
-      "source": "Earth system science data",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.5194/essd-18-7535-2026",
-      "doi": "10.5194/essd-18-7535-2026",
-      "pdfUrl": "https://essd.copernicus.org/articles/18/7535/2026/essd-18-7535-2026.pdf",
-      "keywords": [
-        "Visible Infrared Imaging Radiometer Suite",
-        "Environmental science",
-        "Moderate-resolution imaging spectroradiometer",
-        "Meteorology",
-        "Remote sensing",
-        "Fire effects on ecosystems",
-        "Atmospheric aerosols and clouds",
-        "Atmospheric chemistry and aerosols"
-      ],
-      "readTime": "1 min",
-      "citedBy": 12,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.205507+00:00"
-    },
-    {
-      "id": "openalex-c40eb4a2963d",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "A Survey on Archetypal Analysis",
-      "authors": "Aleix Alcacer, Irene Epifanio, Sebastian Mair, Morten Mørup",
-      "abstract": "Archetypal analysis (AA) was originally proposed in 1994 by Adele Cutler and Leo Breiman as a computational procedure for extracting distinct aspects, so-called archetypes, from observations, with each observational record approximated as a mixture (i.e., convex combination) of these archetypes. AA thereby provides straightforward, interpretable, and explainable representations for feature extraction and dimensionality reduction, facilitating the understanding of the structure of high-dimensional data and enabling wide applications across the sciences. However, AA also faces challenges, particularly as the associated optimization problem is nonconvex. This is the first survey that provides researchers and data mining practitioners with an overview of the methodologies and opportunities that AA offers, surveying the many applications of AA across disparate fields of science, as well as...",
-      "date": "2026-10-02",
-      "year": 2026,
-      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "source": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1109/tpami.2026.3740133",
-      "doi": "10.1109/tpami.2026.3740133",
-      "pdfUrl": "https://doi.org/10.1109/tpami.2026.3740133",
-      "keywords": [
-        "Computer science",
-        "Curse of dimensionality",
-        "Data science",
-        "Field (mathematics)",
-        "Feature (linguistics)",
-        "Advanced Clustering Algorithms Research",
-        "Bayesian Methods and Mixture Models",
-        "Face and Expression Recognition"
-      ],
-      "readTime": "1 min",
-      "citedBy": 29,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.202443+00:00"
-    },
-    {
-      "id": "openalex-84e3fa65288d",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "An open vision-language model for diverse medical applications",
-      "authors": "Andrew B. Sellergren, Sahar Kazemzadeh, Fereshteh Mahvar, Atilla P. Kiraly, Madeleine Traverse, Timo Kohlberger",
-      "abstract": "Artificial intelligence has high potential for impact in healthcare applications, but its training and deployment are challenging due to diverse data, a complex spectrum of possible tasks and important privacy needs. High-performing foundation models that enable data-efficient fine-tuning for diverse downstream tasks can meaningfully accelerate development in this domain. We introduce MedGemma, a collection of medical vision-language foundation models based on Gemma 3. MedGemma demonstrates advanced medical understanding and reasoning across images and text and multiple medical imaging domains, exceeding the performance of similarly sized generative models while maintaining the general capabilities of the Gemma base models. For out-of-distribution tasks, MedGemma achieves improvements of 2.6-10% in medical image question answering, 15.5-18.1% in chest X-ray finding classification and...",
-      "date": "2026-10-01",
-      "year": 2026,
-      "journal": "Nature Medicine",
-      "source": "Nature Medicine",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1038/s41591-026-04626-w",
-      "doi": "10.1038/s41591-026-04626-w",
-      "pdfUrl": "https://www.nature.com/articles/s41591-026-04626-w.pdf",
-      "keywords": [
-        "Computer science",
-        "Artificial intelligence",
-        "Software deployment",
-        "Foundation (evidence)",
-        "Data science",
-        "Multimodal Machine Learning Applications",
-        "Artificial Intelligence in Healthcare and Education",
-        "Domain Adaptation and Few-Shot Learning"
-      ],
-      "readTime": "1 min",
-      "citedBy": 1294,
-      "qualityScore": 88.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.652837+00:00"
-    },
-    {
-      "id": "openalex-6922debe8e46",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "Alaska North Slope HYDRATE 02 Geo Data Well (GDW) Downhole Logging, Pressure Coring, and Completion Operations and Data",
-      "authors": "Timothy S. Collett, Scott Marsteller, Ray M. Boswell, William F. Waite, Stephen C. Phillips, John W. Pohlman",
-      "abstract": "The “Collaborative Gas Hydrate R&D Project in Alaska,” led by the Japan Organization for Metals and Energy Security (JOGMEC), the U.S. Department of Energy (DOE), and the U.S. Geological Survey, aims to examine and assess gas hydrate reservoir systems, their production behavior, potential environmental impacts, and extraction methodologies. The existing oil and gas infrastructure on the Alaska North Slope (ANS) has enabled long-term field studies and helped pave the way for evaluating Alaska’s gas hydrate production characteristics. In February 2023, a significant milestone was reached in Alaska’s history of gas hydrate-related energy studies with the establishment of a gas hydrate production test site in the Prudhoe Bay Unit (PBU) (an industry operational area). The pressure drawdown tests at this site started on October 24, 2023, and were completed on July 30, 2024. This endeavor fo...",
-      "date": "2026-10-01",
-      "year": 2026,
-      "journal": "Energy & Fuels",
-      "source": "Energy & Fuels",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1021/acs.energyfuels.6c00867",
-      "doi": "10.1021/acs.energyfuels.6c00867",
-      "pdfUrl": "https://pubs.acs.org/enfuem/article-pdf/doi/10.1021/acs.energyfuels.6c00867/68729660/acs.energyfuels.6c00867.pdf",
-      "keywords": [
-        "Coring",
-        "Drilling",
-        "Geology",
-        "Clathrate hydrate",
-        "Petroleum engineering",
-        "Methane Hydrates and Related Phenomena",
-        "Hydrocarbon exploration and reservoir analysis",
-        "Offshore Engineering and Technologies"
-      ],
-      "readTime": "1 min",
-      "citedBy": 15,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.203933+00:00"
-    },
-    {
-      "id": "openalex-498f632ef884",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models",
-      "authors": "Siyan Zhao, Zhihui Xie, Mengchen Liu, Jing Huang, Guan Pang, Feiyu Chen",
-      "abstract": "Knowledge distillation improves large language model (LLM) reasoning by compressing the knowledge of a teacher LLM to train smaller LLMs. On-policy distillation advances this approach by having the student sample its own trajectories while a teacher LLM provides dense token-level supervision, addressing the distribution mismatch between training and inference in off-policy distillation methods. However, on-policy distillation typically requires a separate, often larger, teacher LLM and does not explicitly leverage ground-truth solutions available in reasoning datasets. Inspired by the intuition that a sufficiently capable LLM can rationalize external privileged reasoning traces and teach its weaker self, we introduce On-Policy Self-Distillation (OPSD), a learning algorithm where a single LLM acts as both teacher and student with different contexts. The teacher policy conditions on pri...",
-      "date": "2026-09-29",
-      "year": 2026,
-      "journal": "International Conference on Machine Learning",
-      "source": "International Conference on Machine Learning",
-      "sourceApi": "OpenAlex",
-      "url": "https://proceedings.mlr.press/v306/zhao26be.html",
-      "doi": "10.48550/arxiv.2601.18734",
-      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26be/zhao26be.pdf",
-      "keywords": [
-        "Leverage (statistics)",
-        "Computer science",
-        "Distillation",
-        "Inference",
-        "Artificial intelligence",
-        "Topic Modeling",
-        "Natural Language Processing Techniques",
-        "Domain Adaptation and Few-Shot Learning"
-      ],
-      "readTime": "1 min",
-      "citedBy": 880,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.653166+00:00"
-    },
-    {
-      "id": "openalex-b66f3320b823",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "Reinforcement Learning via Self-Distillation",
-      "authors": "Jonas Hübotter, Frederike Lübeck, Lejs Behric, Anton Baumann, Marco Bagatella, Daniel Marta",
-      "abstract": "Large language models are increasingly post-trained with reinforcement learning in verifiable domains such as code and math. Yet, current methods for reinforcement learning with verifiable rewards (RLVR) learn only from a scalar outcome reward per attempt, creating a severe credit-assignment bottleneck. Many verifiable environments actually provide rich textual feedback, such as runtime errors or judge evaluations, that explain why an attempt failed. We formalize this setting as reinforcement learning with rich feedback and introduce Self-Distillation Policy Optimization (SDPO), which converts tokenized feedback into a dense learning signal without any external teacher or explicit reward model. SDPO treats the current model conditioned on feedback as a self-teacher and distills its feedback-informed next-token predictions back into the policy. In this way, SDPO leverages the model's a...",
-      "date": "2026-09-29",
-      "year": 2026,
-      "journal": "International Conference on Machine Learning",
-      "source": "International Conference on Machine Learning",
-      "sourceApi": "OpenAlex",
-      "url": "https://proceedings.mlr.press/v306/hubotter26a.html",
-      "doi": "10.48550/arxiv.2601.20802",
-      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/hubotter26a/hubotter26a.pdf",
-      "keywords": [
-        "Reinforcement learning",
-        "Verifiable secret sharing",
-        "Computer science",
-        "Machine learning",
-        "Artificial intelligence",
-        "Reinforcement Learning in Robotics",
-        "Topic Modeling",
-        "Software Engineering Research"
-      ],
-      "readTime": "1 min",
-      "citedBy": 597,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.654619+00:00"
-    },
-    {
-      "id": "openalex-7b34ae166f70",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "Self-Distillation Enables Continual Learning",
-      "authors": "Idan Shenfeld, Mehul Damani, Jonas Hübotter, Pulkit Agrawal",
-      "abstract": "Continual learning, enabling models to acquire new skills and knowledge without degrading existing capabilities, remains a fundamental challenge for foundation models. While on-policy reinforcement learning can reduce forgetting, it requires explicit reward functions that are often unavailable. Learning from expert demonstrations, the primary alternative, is dominated by supervised fine-tuning (SFT), which is inherently off-policy. We introduce Self-Distillation Fine-Tuning (SDFT), a simple method that enables on-policy learning directly from demonstrations. SDFT leverages in-context learning by using a demonstration-conditioned model as its own teacher, generating on-policy training signals that preserve prior capabilities while acquiring new skills. Across skill learning and knowledge acquisition tasks, SDFT consistently outperforms SFT, achieving higher new-task accuracy while subs...",
-      "date": "2026-09-29",
-      "year": 2026,
-      "journal": "International Conference on Machine Learning",
-      "source": "International Conference on Machine Learning",
-      "sourceApi": "OpenAlex",
-      "url": "https://proceedings.mlr.press/v306/shenfeld26a.html",
-      "doi": "10.48550/arxiv.2601.19897",
-      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/shenfeld26a/shenfeld26a.pdf",
-      "keywords": [
-        "Computer science",
-        "Reinforcement learning",
-        "Artificial intelligence",
-        "Path (computing)",
-        "Machine learning",
-        "Domain Adaptation and Few-Shot Learning",
-        "Reinforcement Learning in Robotics",
-        "Topic Modeling"
-      ],
-      "readTime": "1 min",
-      "citedBy": 431,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.655820+00:00"
-    },
-    {
-      "id": "openalex-e0ef974b405d",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "Chain-of-Thought Reasoning In The Wild Is Not Always Faithful",
-      "authors": "Iván Arcuschin, Jett Janiak, Robert Krzyzanowski, Senthooran Rajamanoharan, Neel Nanda, Arthur Conmy",
-      "abstract": "Recent studies indicate that when faced with explicit biases in prompts, models often omit mentioning these biases in their Chain-of-Thought (CoT) output, revealing that verbalized reasoning can give an incorrect picture of how models arrive at conclusions (unfaithfulness). In this work, we show that unfaithful CoT also occurs on naturally worded, non-adversarial prompts without adding artificial biases or editing model outputs. We find that when separately presented with the questions \"Is X bigger than Y?\" and \"Is Y bigger than X?\", models sometimes produce superficially coherent arguments to justify systematically answering Yes to both or No to both, despite the contradiction. We present preliminary evidence that this is due to models' implicit biases towards Yes or No, labeling this Implicit Post-Hoc Rationalization. Our results reveal rates up to 13% for production models, and whi...",
-      "date": "2026-09-29",
-      "year": 2026,
-      "journal": "International Conference on Machine Learning",
-      "source": "International Conference on Machine Learning",
-      "sourceApi": "OpenAlex",
-      "url": "https://proceedings.mlr.press/v306/arcuschin26b.html",
-      "doi": "10.48550/arxiv.2503.08679",
-      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/arcuschin26b/arcuschin26b.pdf",
-      "keywords": [
-        "Rationalization (economics)",
-        "Cognitive psychology",
-        "Epistemology",
-        "Cognitive science",
-        "Artificial intelligence",
-        "Explainable Artificial Intelligence (XAI)",
-        "Topic Modeling",
-        "Ethics and Social Impacts of AI"
-      ],
-      "readTime": "1 min",
-      "citedBy": 377,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.656347+00:00"
-    },
-    {
-      "id": "openalex-a599a7711a7a",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation",
-      "authors": "Max Fu, Justin Yu, Karim El-Refai, Ethan Kou, Haoru Xue, Huang Huang",
-      "abstract": "\"Code-as-Policy\" considers how executable code can complement data-intensive Vision-Language-Action (VLA) methods, yet their effectiveness as autonomous controllers for embodied manipulation remains underexplored. We present CaP-X, an open-access framework for systematically studying Code-as-Policy agents in robot manipulation. At its core is CaP-Gym, an interactive environment in which agents control robots by synthesizing and executing programs that compose perception and control primitives. Building on this foundation, CaP-Bench evaluates frontier language and vision-language models across varying levels of abstraction, interaction, and perceptual grounding. Across 12 models, CaP-Bench reveals a consistent trend: performance improves with human-crafted abstractions but degrades as these priors are removed, exposing a dependence on designer scaffolding. At the same time, we observe...",
-      "date": "2026-09-29",
-      "year": 2026,
-      "journal": "International Conference on Machine Learning",
-      "source": "International Conference on Machine Learning",
-      "sourceApi": "OpenAlex",
-      "url": "https://proceedings.mlr.press/v306/fu26u.html",
-      "doi": "10.48550/arxiv.2603.22435",
-      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/fu26u/fu26u.pdf",
-      "keywords": [
-        "Computer science",
-        "Robot",
-        "Executable",
-        "Embodied cognition",
-        "Robustness (evolution)",
-        "Robot Manipulation and Learning",
-        "Reinforcement Learning in Robotics",
-        "AI-based Problem Solving and Planning"
-      ],
-      "readTime": "1 min",
-      "citedBy": 367,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.656664+00:00"
-    },
-    {
-      "id": "openalex-61f534b0474a",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "TabICLv2: A better, faster, scalable, and open tabular foundation model",
-      "authors": "Jingang Qu, David Holzmüller, Gael P. Varoquaux, Marine Le Morvan",
-      "abstract": "Tabular foundation models, such as TabPFNv2 and TabICL, have recently dethroned gradient-boosted trees at the top of predictive benchmarks, demonstrating the value of in-context learning for tabular data. We introduce TabICLv2, a new state-of-the-art foundation model for regression and classification built on three pillars: (1) a novel synthetic data generation engine designed for high pretraining diversity; (2) various architectural innovations, including a new scalable softmax in attention improving generalization to larger datasets without prohibitive long-sequence pretraining; and (3) optimized pretraining protocols, notably replacing AdamW with the Muon optimizer. On the TabArena and TALENT benchmarks, TabICLv2 without any tuning surpasses the performance of the current state of the art, RealTabPFN-2.5 (hyperparameter-tuned, ensembled, and fine-tuned on real data). With only mode...",
-      "date": "2026-09-29",
-      "year": 2026,
-      "journal": "International Conference on Machine Learning",
-      "source": "International Conference on Machine Learning",
-      "sourceApi": "OpenAlex",
-      "url": "https://proceedings.mlr.press/v306/qu26a.html",
-      "doi": "10.48550/arxiv.2602.11139",
-      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/qu26a/qu26a.pdf",
-      "keywords": [
-        "Softmax function",
-        "Computer science",
-        "Artificial intelligence",
-        "Code (set theory)",
-        "Commit",
-        "Machine Learning and Data Classification",
-        "Domain Adaptation and Few-Shot Learning",
-        "Neural Networks and Applications"
-      ],
-      "readTime": "1 min",
-      "citedBy": 340,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.657191+00:00"
+      "_retrievedAt": "2026-12-25T05:53:08.795077+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2788,71 +1988,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.599029+00:00"
-    },
-    {
-      "id": "openalex-1331590492a4",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "Towards Urban General Intelligence: A Review and Outlook of Urban Foundation Models",
-      "authors": "Weijia Zhang, Jindong Han, Zhao Xu, Hang Ni, Tengfei Lyu, Hao Liu",
-      "abstract": "The integration of machine learning techniques has become a cornerstone in the development of intelligent urban services, significantly contributing to the enhancement of urban efficiency, sustainability, and overall livability. Recent advancements in foundational models, such as ChatGPT, have introduced a paradigm shift within the fields of machine learning and AI. These models, with their exceptional capacity for contextual comprehension, problem-solving, and task adaptability, present a transformative opportunity to reshape the future of smart cities and drive progress toward Urban General Intelligence (UGI). Despite increasing attention to Urban Foundation Models (UFMs), this rapidly evolving field faces critical challenges, including the lack of clear definitions, systematic reviews, and universalizable solutions. To address these issues, this article first introduces the definit...",
-      "date": "2026-09-29",
-      "year": 2026,
-      "journal": "ACM Transactions on Intelligent Systems and Technology",
-      "source": "ACM Transactions on Intelligent Systems and Technology",
-      "sourceApi": "OpenAlex",
-      "url": "https://dl.acm.org/doi/10.1145/3821528",
-      "doi": "10.1145/3821528",
-      "pdfUrl": "https://dl.acm.org/doi/10.1145/3821528",
-      "keywords": [
-        "Foundation (evidence)",
-        "Management science",
-        "Engineering ethics",
-        "Regional science",
-        "Political science",
-        "Smart Cities and Technologies",
-        "Artificial Intelligence Applications",
-        "AI and Big Data Applications"
-      ],
-      "readTime": "1 min",
-      "citedBy": 64,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.201611+00:00"
-    },
-    {
-      "id": "openalex-6a1f2ec1945a",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "Benchmarking Physics-Informed Time-Series Models for Operational Global Station Weather Forecasting",
-      "authors": "Tao Han, Zhibin Wen, Zhenghao Chen, Wanghan Xu, Guo, Song, Lei Bai",
-      "abstract": "The development of Time-Series Forecasting (TSF) models is often constrained by the lack of comprehensive datasets, especially in Global Station Weather Forecasting (GSWF), where existing datasets are small, temporally short, and spatially sparse. To address this, we introduce WEATHER-5K, a large-scale observational weather dataset that better reflects real-world conditions, supporting improved model training and evaluation. While recent TSF methods perform well on benchmarks, they lag behind operational Numerical Weather Prediction systems in capturing complex weather dynamics and extreme events. We propose PhysicsFormer, a physics-informed forecasting model combining a dynamic core with a Transformer residual to predict future weather states. Physical consistency is enforced via pressure-wind alignment and energy-aware smoothness losses, ensuring plausible dynamics while capturing c...",
-      "date": "2026-09-29",
-      "year": 2026,
-      "journal": "International Conference on Machine Learning",
-      "source": "International Conference on Machine Learning",
-      "sourceApi": "OpenAlex",
-      "url": "https://proceedings.mlr.press/v306/han26v.html",
-      "doi": "10.48550/arxiv.2406.14399",
-      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/han26v/han26v.pdf",
-      "keywords": [
-        "Benchmark (surveying)",
-        "Scale (ratio)",
-        "Meteorology",
-        "Time series",
-        "Series (stratigraphy)",
-        "Meteorological Phenomena and Simulations",
-        "Model Reduction and Neural Networks",
-        "Traffic Prediction and Management Techniques"
-      ],
-      "readTime": "1 min",
-      "citedBy": 33,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.202190+00:00"
+      "_retrievedAt": "2026-12-25T05:53:08.795419+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2884,103 +2020,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.597481+00:00"
-    },
-    {
-      "id": "openalex-181683777d7b",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Inherent Bias in Electronic Health Records: A Scoping Review of Sources of Bias",
-      "authors": "Oriel Perets, Emanuela Stagno, Eyal Ben Yehuda, Megan C. McNichol, Leo Anthony Celi, Nadav Rappoport",
-      "abstract": "Objectives Biases inherent in Electronic Health Records (EHRs), which are often used as a data source to train medical AI models, may significantly exacerbate health inequities and challenge the adoption of ethical and responsible AI in healthcare. Biases arise from multiple sources, some of which are not as documented in the literature (e.g., bias in medical devices measurement). Biases are encoded in how the data has been collected and labeled, by implicit and unconscious biases of clinicians, or by the tools used for data processing. These biases and their encoding in healthcare records can potentially undermine the reliability of such data and bias clinical judgments and medical outcomes. Moreover, when healthcare records are used to build data-driven solutions, the biases can be further exacerbated, resulting in systems that can perpetuate biases and induce healthcare disparities...",
-      "date": "2026-09-28",
-      "year": 2026,
-      "journal": "ACM Transactions on Intelligent Systems and Technology",
-      "source": "ACM Transactions on Intelligent Systems and Technology",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1145/3757924",
-      "doi": "10.1145/3757924",
-      "pdfUrl": "https://dl.acm.org/doi/pdf/10.1145/3757924",
-      "keywords": [
-        "Computer science",
-        "Health records",
-        "Data science",
-        "Electronic health record",
-        "Information retrieval",
-        "Ethics and Social Impacts of AI",
-        "Artificial Intelligence in Healthcare and Education",
-        "Electronic Health Records Systems"
-      ],
-      "readTime": "3 min",
-      "citedBy": 79,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:20.506820+00:00"
-    },
-    {
-      "id": "openalex-1ebcb56d41d3",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Performance of a multi-cancer early detection test in the randomized controlled NHS-Galleri trial",
-      "authors": "Richard D Neal, Saoirse Olivia Dolly, Peter W.M. Johnson, Helen Jones, Sir Harpal Kumar, Lennard Y. W. Lee",
-      "abstract": "The NHS-Galleri trial was a randomized controlled trial evaluating a multi-cancer early detection (MCED) test added to usual care. We reported elsewhere that the primary endpoint of a reduction in the incidence of stage III/IV cancer diagnoses in the intervention arm versus control arm was not met. Here we report prespecified secondary test performance endpoints among evaluable intervention arm participants across three annual screening rounds. These analyses were descriptive; there was no hypothesis testing. Participants aged 50-77 years (N = 142,250) were randomized 1:1 into intervention (MCED) or control arms. Intervention arm participants with positive MCED results were referred to National Health Service (NHS) standard-of-care pathways for diagnostic workup, with referrals informed by the predicted cancer signal origin (CSO). Positive test results were returned for 722 of 70,325...",
-      "date": "2026-09-22",
-      "year": 2026,
-      "journal": "Nature Medicine",
-      "source": "Nature Medicine",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1038/s41591-026-04652-8",
-      "doi": "10.1038/s41591-026-04652-8",
-      "pdfUrl": "https://www.nature.com/articles/s41591-026-04652-8.pdf",
-      "keywords": [
-        "Medicine",
-        "Randomized controlled trial",
-        "Test (biology)",
-        "Population",
-        "Clinical endpoint",
-        "Global Cancer Incidence and Screening",
-        "Colorectal Cancer Screening and Detection",
-        "Lung Cancer Diagnosis and Treatment"
-      ],
-      "readTime": "1 min",
-      "citedBy": 23,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:20.508917+00:00"
-    },
-    {
-      "id": "openalex-3dd652be759c",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Calibrated Decisions at Scale: Converting Police Crash Narratives into Probabilistic Crash Variables with a System One Model (Jev)",
-      "authors": "Amir Rafe, Subasish Das",
-      "abstract": "Crash datasets that carry an investigator narrative hold information the coded fields omit. Coding those narratives at scale has been blocked by three obstacles. Frontier large language models are costly at that scale, their generated text cannot be verified, and no rule says how much output a human must check. This paper formulates narrative coding as gated, typed decisions answered by Jev, a System One model that returns probabilities over analyst-defined options and generates no text. A screen covered 499,500 Texas narratives and 195,857 were coded with a 27-question schema. Cost is governed by schema size rather than narrative length. The probabilities are audited against coded fields and against 2,416 blinded human judgments drawn under a stated sampling design. Two frontier large language models are benchmarked on the same records. Against human labels the typed model attains an...",
-      "date": "2026-09-21",
-      "year": 2026,
-      "journal": "arXiv",
-      "source": "arXiv",
-      "sourceApi": "OpenAlex",
-      "url": "https://arxiv.org/abs/2609.24052",
-      "doi": "10.48550/arxiv.2609.24052",
-      "pdfUrl": "https://arxiv.org/pdf/2609.24052",
-      "keywords": [
-        "Narrative",
-        "Crash",
-        "Computer science",
-        "Language model",
-        "Probabilistic logic",
-        "Traffic and Road Safety",
-        "Artificial Intelligence in Law",
-        "Computational and Text Analysis Methods"
-      ],
-      "readTime": "1 min",
-      "citedBy": 22,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:20.510065+00:00"
+      "_retrievedAt": "2026-12-25T05:53:08.793741+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -3012,71 +2052,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.599378+00:00"
-    },
-    {
-      "id": "openalex-4b0e33566f22",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "The Virtual Biotech: A multi-agent AI framework for therapeutic discovery and development",
-      "authors": "Harrison G. Zhang, Peter Eckmann, Jiacheng Miao, Andrew B. Mahon, James Y. Zou",
-      "abstract": "Drug development requires evidence integration across biological scales and modalities, but relevant tools are fragmented. We introduce the Virtual Biotech, an organization of artificial intelligence (AI) agents modeled on a drug-development company, with agentic divisions spanning target discovery, safety assessment, modality selection, and clinical development. We demonstrate its utility at three drug-development decision points. First, more than 37,000 agents annotated outcomes from 55,984 trials and found that drugs targeting cell type-specific genes were 48% more likely to reach market with 32% fewer adverse events. Second, it integrated multimodal evidence to propose a therapeutic strategy in lung cancer. Third, it analyzed a terminated ulcerative colitis trial and inferred potential mechanisms of failure. These results demonstrate that human-guided multi-agent systems can condu...",
-      "date": "2026-09-17",
-      "year": 2026,
-      "journal": "Science",
-      "source": "Science",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1126/science.aeg6779",
-      "doi": "10.1126/science.aeg6779",
-      "pdfUrl": "https://doi.org/10.64898/2026.02.23.707551",
-      "keywords": [
-        "Computer science",
-        "Artificial intelligence",
-        "Clinical trial",
-        "Drug development",
-        "Modality (human–computer interaction)",
-        "Computational Drug Discovery Methods",
-        "Artificial Intelligence in Healthcare and Education",
-        "Biomedical Text Mining and Ontologies"
-      ],
-      "readTime": "1 min",
-      "citedBy": 42,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:20.507456+00:00"
-    },
-    {
-      "id": "openalex-e5cdcbb9f282",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "HydroSuite-AI: a web-based LLM environment for hydrological code generation and execution for the hydrosuite open-source ecosystem",
-      "authors": "Vinay Pursnani, Carlos Erazo Ramirez, Yusuf Sermet, İbrahim Demir",
-      "abstract": "Researchers in hydrology face technical barriers from complex models, evolving libraries, and fragmented documentation. We present HydroSuite-AI, an LLM-based assistant that integrates the open-source web hydrologic libraries HydroLang, HydroCompute, and HydroRTC for code generation, factual guidance, and in-browser execution of hydrological workflows. The system uses a Planner-Worker-Synthesizer architecture with retrieval-augmented generation (RAG) over library documentation and validates outputs in a client-side virtualized execution environment. We evaluate HydroSuite-AI through (i) a cross-library case study, (ii) a controlled benchmark measuring the assistant’s ability to retrieve and execute library functions across 60 domain-specific tasks under different LLM backends, and (iii) deployment as a code assistant in the WaterSoftHack 2024 workshop. Across the benchmark tasks, Hydr...",
-      "date": "2026-09-17",
-      "year": 2026,
-      "journal": "Earth Science Informatics",
-      "source": "Earth Science Informatics",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1007/s12145-026-02222-7",
-      "doi": "10.1007/s12145-026-02222-7",
-      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s12145-026-02222-7.pdf",
-      "keywords": [
-        "Computer science",
-        "Benchmark (surveying)",
-        "Software deployment",
-        "Interoperability",
-        "Documentation",
-        "Environmental Monitoring and Data Management",
-        "Hydrological Forecasting Using AI",
-        "Software Engineering Research"
-      ],
-      "readTime": "1 min",
-      "citedBy": 26,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.202735+00:00"
+      "_retrievedAt": "2026-12-25T05:53:08.795787+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -3108,103 +2084,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.597170+00:00"
-    },
-    {
-      "id": "openalex-014e44b613fc",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "Mass balance of the Greenland and Antarctic ice sheets from the 1970s to 2023",
-      "authors": "Inès Otosaka, Andrew P. Shepherd, Charles Amory, Martin Horwath, Erik R. Ivins, Michalea D. King",
-      "abstract": "The Greenland and Antarctic ice sheets are major drivers of global mean sea level rise and are predicted to continue to do so in the future. However, they also represent the largest source of uncertainty in projections of future sea level rise making robust estimates of observed ice sheet mass changes critical. Here, we compare and combine 42 independent estimates of ice sheet mass balance derived from satellite observations of temporal changes in ice sheet flow, volume, and gravitational attraction to determine the ice sheet mass balance from 1972 (Greenland) and 1979 (Antarctica) until 2023. We then use regional climate models to partition the total mass balance into contributions associated with surface mass balance and ice dynamical imbalance. The ice sheets lost 11,309 ± 565 billion tonnes of ice between 1979 and 2023, with glacier dynamical imbalance driving 84% of the ice loss...",
-      "date": "2026-09-16",
-      "year": 2026,
-      "journal": "Scientific Data",
-      "source": "Scientific Data",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1038/s41597-026-08088-0",
-      "doi": "10.1038/s41597-026-08088-0",
-      "pdfUrl": "https://www.nature.com/articles/s41597-026-08088-0.pdf",
-      "keywords": [
-        "Ice sheet",
-        "Cryosphere",
-        "Greenland ice sheet",
-        "Antarctic ice sheet",
-        "Ice-sheet model",
-        "Cryospheric studies and observations",
-        "Geophysics and Gravity Measurements",
-        "Geology and Paleoclimatology Research"
-      ],
-      "readTime": "1 min",
-      "citedBy": 36,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.201915+00:00"
-    },
-    {
-      "id": "openalex-0b799e38faca",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "GloSVeT: a global 0.05° monthly mean surface soil and vegetation component temperature dataset (2003–2023)",
-      "authors": "Xiangyang Liu, Zhao-Liang Li, Chen Ru, Si‐Bo Duan, Pei Leng",
-      "abstract": "Current satellite-derived land surface temperature (LST) products represent a mixed radiative signal that integrates soil and vegetation contributions, obscuring the physical mechanisms controlling surface energy partitioning and ecosystem functioning. To overcome this limitation, this study developed the Global Soil and Vegetation Temperature dataset (GloSVeT), the first global product that simultaneously provides surface soil and vegetation component temperatures at 0.05° spatial resolution for the period 2003–2023. GloSVeT was generated using the multisource data fusion-based global surface soil and vegetation temperature retrieval (FuSVeT) method, which integrates multi-temporal MODIS observations with ERA5-Land reanalysis to improve spatial completeness, retrieval accuracy, and computational efficiency. Its performance was extensively assessed through a comprehensive evaluation f...",
-      "date": "2026-09-16",
-      "year": 2026,
-      "journal": "Earth system science data",
-      "source": "Earth system science data",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.5194/essd-18-6885-2026",
-      "doi": "10.5194/essd-18-6885-2026",
-      "pdfUrl": "https://doi.org/10.5194/essd-18-6885-2026",
-      "keywords": [
-        "Environmental science",
-        "Vegetation (pathology)",
-        "Component (thermodynamics)",
-        "Scale (ratio)",
-        "Remote sensing",
-        "Soil Moisture and Remote Sensing",
-        "Remote Sensing in Agriculture",
-        "Urban Heat Island Mitigation"
-      ],
-      "readTime": "1 min",
-      "citedBy": 12,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.205896+00:00"
-    },
-    {
-      "id": "openalex-8391e68a705c",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Ensemble learning of pathology foundation models for precision oncology",
-      "authors": "Xiangde Luo, Xiyue Wang, Feyisope R. Eweje, Xiaoming Zhang, Juan Luis Gomez Marti, Sarah Cascarino",
-      "abstract": "Histopathology is essential for cancer diagnosis and treatment selection, and pathology foundation models learn visual representations from whole-slide images (WSIs). However, existing foundation models are trained on disparate datasets with varying strategies, leading to inconsistent performance and limited generalizability. Here, we introduce ELF (Ensemble Learning of Foundation models), which integrates five pretrained pathology foundation models into unified slide-level representations. Trained on 53,699 WSIs spanning 20 anatomical sites, ELF leverages ensemble learning to capture complementary information across models. ELF's slide-level architecture is designed for data-efficient downstream evaluation, including settings with limited data such as therapeutic response prediction. We evaluate ELF for disease classification and biomarker detection, as well as anticancer and immunot...",
-      "date": "2026-09-10",
-      "year": 2026,
-      "journal": "Cancer Cell",
-      "source": "Cancer Cell",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1016/j.ccell.2026.08.008",
-      "doi": "10.1016/j.ccell.2026.08.008",
-      "pdfUrl": "https://www.sciencedirect.com/science/article/pii/S1535610826003855/pdf",
-      "keywords": [
-        "Foundation (evidence)",
-        "Ensemble learning",
-        "Computer science",
-        "Artificial intelligence",
-        "Digital pathology",
-        "AI in cancer detection",
-        "Radiomics and Machine Learning in Medical Imaging",
-        "Artificial Intelligence in Healthcare and Education"
-      ],
-      "readTime": "1 min",
-      "citedBy": 23,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:20.509168+00:00"
+      "_retrievedAt": "2026-12-25T05:53:08.793339+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3236,71 +2116,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.598397+00:00"
-    },
-    {
-      "id": "openalex-7d5ef3fc71a6",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "Lingshu: Generalist Foundation Model for Unified Multimodal Medical Understanding and Reasoning",
-      "authors": "Weiwen Xu, Hou Pong Chan, Long Li, Mahani Aljunied, Ruifeng Yuan, Jianyu Wang",
-      "abstract": "Multimodal Large Language Models (MLLMs) excel at understanding generic visual content, such as landscapes, objects, and events, thanks to extensive datasets and advanced training regimes. However, their effectiveness in medical applications remains limited due to the inherent discrepancies between data and tasks in medical scenarios and those in the general domain. Existing medical MLLMs face the following critical deficiencies: 1) inadequate coverage of medical knowledge beyond imaging; 2) elevated propensity for hallucinations due to suboptimal data curation; and 3) limited reasoning capacity tailored to complex medical tasks. To address these challenges, we first propose a comprehensive data-curation procedure that 1) efficiently acquires rich medical knowledge data not only from medical imaging but also from extensive medical texts and general domain data; and 2) synthesizes high...",
-      "date": "2026-09-02",
-      "year": 2026,
-      "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "source": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1109/tpami.2026.3730310",
-      "doi": "10.1109/tpami.2026.3730310",
-      "pdfUrl": "https://arxiv.org/pdf/2506.07044",
-      "keywords": [
-        "Foundation (evidence)",
-        "Computer science",
-        "Artificial intelligence",
-        "Generalist and specialist species",
-        "Cognitive science",
-        "Multimodal Machine Learning Applications",
-        "Artificial Intelligence in Healthcare and Education",
-        "Domain Adaptation and Few-Shot Learning"
-      ],
-      "readTime": "1 min",
-      "citedBy": 440,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.655262+00:00"
-    },
-    {
-      "id": "openalex-518b9bf6cea9",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "PPI++: Efficient prediction-powered inference",
-      "authors": "Anastasios Nikolas Angelopoulos, John C. Duchi, Tijana Zrnic",
-      "abstract": "We present PPI++: a computationally lightweight methodology for estimation and inference based on a small labeled dataset and a typically much larger dataset of machine-learning predictions. The methods automatically adapt to the quality of available predictions, yielding easy-to-compute confidence sets—for parameters of any dimensionality—that always improve on classical intervals using only the labeled data. PPI++ builds on prediction-powered inference (PPI), which targets the same problem setting, improving its computational and statistical efficiency. Real and synthetic experiments demonstrate the benefits of the proposed adaptations.",
-      "date": "2026-09-01",
-      "year": 2026,
-      "journal": "The Annals of Applied Statistics",
-      "source": "The Annals of Applied Statistics",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1214/26-aoas2215",
-      "doi": "10.1214/26-aoas2215",
-      "pdfUrl": "https://arxiv.org/pdf/2311.01453",
-      "keywords": [
-        "Inference",
-        "Computer science",
-        "Curse of dimensionality",
-        "Machine learning",
-        "Artificial intelligence",
-        "Statistical Methods and Inference",
-        "Machine Learning and Data Classification",
-        "Probability and Statistical Research"
-      ],
-      "readTime": "1 min",
-      "citedBy": 301,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.657419+00:00"
+      "_retrievedAt": "2026-12-25T05:53:08.794716+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3332,199 +2148,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.596836+00:00"
-    },
-    {
-      "id": "openalex-beb74fbd6dd4",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Concerted changes in the pediatric single-cell intestinal ecosystem before and after anti-TNF blockade",
-      "authors": "Hengqi Betty Zheng, Benjamin A. Doran, Kyle Kimler, Alison Yu, Victor Tkachev, Veronika Niederlová",
-      "abstract": "Crohn's disease is an inflammatory bowel disease (IBD) commonly treated through anti-TNF blockade. However, most patients still relapse and inevitably progress. Comprehensive single-cell RNA-sequencing (scRNA-seq) atlases have largely sampled patients with established treatment-refractory IBD, limiting our understanding of which cell types, subsets, and states at diagnosis anticipate disease severity and response to treatment. Here, through combining clinical, flow cytometry, histology, and scRNA-seq methods, we profile diagnostic human biopsies from the terminal ileum of treatment-naive pediatric patients with Crohn's disease (pediCD; n = 14), matched repeat biopsies (pediCD-treated; n = 8) and from non-inflamed pediatric controls with functional gastrointestinal disorders (FGIDs; n = 13). To resolve and annotate epithelial, stromal, and immune cell states among the 201,883 baseline...",
-      "date": "2026-09-01",
-      "year": 2026,
-      "journal": "eLife",
-      "source": "eLife",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.7554/elife.91792.3",
-      "doi": "10.7554/elife.91792.3",
-      "pdfUrl": "https://elifesciences.org/download/aHR0cHM6Ly9jZG4uZWxpZmVzY2llbmNlcy5vcmcvYXJ0aWNsZXMvOTE3OTIvZWxpZmUtOTE3OTItdjEucGRmP2Nhbm9uaWNhbFVyaT1odHRwczovL2VsaWZlc2NpZW5jZXMub3JnL2FydGljbGVzLzkxNzky/elife-91792-v1.pdf?_hash=II34hMBTDNRTFE0vknwR88YH1aYn1wWZHHOBSIa37N0%3D",
-      "keywords": [
-        "Irritable bowel syndrome",
-        "Flow cytometry",
-        "Disease",
-        "Paneth cell",
-        "Cell",
-        "Inflammatory Bowel Disease",
-        "Single-cell and spatial transcriptomics",
-        "Gut microbiota and health"
-      ],
-      "readTime": "1 min",
-      "citedBy": 26,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:20.508303+00:00"
-    },
-    {
-      "id": "openalex-021b339d4b20",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "From graphs to qubits: a critical review of quantum graph neural networks",
-      "authors": "Andrea Ceschini, Francesco Mauro, Francesca De Falco, Alessandro Sebastianelli, Alessio Verdone, Antonello Rosato",
-      "abstract": "Quantum Graph Neural Networks represent a novel fusion of quantum computing and Graph Neural Networks, aimed at overcoming the computational and scalability challenges inherent in classical models that are powerful tools for analyzing data with complex relational structures but suffer from limitations such as high computational complexity and over-smoothing in large-scale applications. Quantum computing, leveraging principles like superposition and entanglement, offers a pathway to enhanced computational capabilities. This paper critically reviews the state-of-the-art in Quantum Graph Neural Networks, exploring various architectures. We discuss their applications across diverse fields such as high-energy physics, molecular chemistry, finance and earth sciences, highlighting the potential for quantum advantage. Additionally, we address the significant challenges faced by Quantum Graph...",
-      "date": "2026-09-01",
-      "year": 2026,
-      "journal": "Neural Computing and Applications",
-      "source": "Neural Computing and Applications",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1007/s00521-026-12428-x",
-      "doi": "10.1007/s00521-026-12428-x",
-      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s00521-026-12428-x.pdf",
-      "keywords": [
-        "Qubit",
-        "Quantum",
-        "Artificial neural network",
-        "Computer science",
-        "Quantum mechanics",
-        "Quantum Computing Algorithms and Architecture",
-        "Quantum many-body systems",
-        "Advanced Graph Neural Networks"
-      ],
-      "readTime": "1 min",
-      "citedBy": 23,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.203238+00:00"
-    },
-    {
-      "id": "openalex-11499c8e3175",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "Toward an Improved Understanding of the Antarctic Coastal Zone and Its Contribution to Future Global Sea Level",
-      "authors": "Kenichi Matsuoka, Geir Moholdt, Jennifer F. Arthur, Julien A. Bodart, Xiangbin Cui, Fausto Ferraccioli",
-      "abstract": "Understanding the coastal zone of the Antarctic Ice Sheet (AIS), where it interacts with the Southern Ocean and warmer air masses, is crucial for predicting Antarctica's influence on the global climate and sea level. This region has multiple tipping mechanisms that could trigger large, rapid, and potentially irreversible changes in the AIS, the Southern Ocean and their global connections in the coming centuries. The AIS remains the largest source of uncertainty in future sea‐level projections. Bed topography beneath the ice shelves and the coastal ice sheet is not yet well documented, and is a major source of this uncertainty. This review assesses current knowledge of the coastal zone and highlights methods to investigate it, including aerogeophysical surveys, ground‐ and ship‐based measurements, satellite observations, and computer modeling. An ensemble analysis of published bed topo...",
-      "date": "2026-09-01",
-      "year": 2026,
-      "journal": "Reviews of Geophysics",
-      "source": "Reviews of Geophysics",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1029/2022rg000803",
-      "doi": "10.1029/2022rg000803",
-      "pdfUrl": "https://doi.org/10.1029/2022rg000803",
-      "keywords": [
-        "Oceanography",
-        "Antarctic ice sheet",
-        "Context (archaeology)",
-        "Ice sheet",
-        "Climate change",
-        "Cryospheric studies and observations",
-        "Polar Research and Ecology",
-        "Geology and Paleoclimatology Research"
-      ],
-      "readTime": "1 min",
-      "citedBy": 16,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:21.203559+00:00"
-    },
-    {
-      "id": "openalex-be864332263f",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Quantum–Photonic Topological Intelligence for Multiscale Biomedicine: Brain Networks, Biosignals, Spatial Multi-Omics and Autonomous Therapeutics",
-      "authors": "Murali Krishna Pasupuleti",
-      "abstract": "Biomedical intelligence increasingly depends on integrating data that are heterogeneous not only in format but also in biological scale: dynamic brain networks, high-frequency physiological signals, spatially resolved molecular measurements and treatment-response trajectories. This paper develops a unified conceptual and mathematical architecture—Quantum–Photonic Topological Intelligence for Multiscale Biomedicine (QPTI-MB)—for representing, fusing and governing these data without reducing clinically important structure to a single flat feature space. The proposed framework combines graph and simplicial representations, persistent topological descriptors, multimodal learning, hybrid quantum–photonic feature maps and constrained therapeutic optimization. The methodology is model-based. No patient-level dataset is supplied; therefore, the study uses an explicitly illustrative 0–10 numer...",
-      "date": "2026-08-29",
-      "year": 2026,
-      "journal": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
-      "source": "International Journal of Academic and Industrial Research Innovations(IJAIRI)",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.62311/nesx/rp3ag-30082026",
-      "doi": "10.62311/nesx/rp3ag-30082026",
-      "pdfUrl": "https://www.nationaleducationservices.org/file-download/1758288/Download Full-Text Research Paper PDF Pp 58-77-3.pdf",
-      "keywords": [
-        "Computer science",
-        "Artificial intelligence",
-        "Feature (linguistics)",
-        "Benchmark (surveying)",
-        "Biomedicine",
-        "Topological and Geometric Data Analysis",
-        "Artificial Intelligence in Healthcare and Education",
-        "Machine Learning in Healthcare"
-      ],
-      "readTime": "1 min",
-      "citedBy": 55,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:20.507199+00:00"
-    },
-    {
-      "id": "openalex-4e0ac9f277d3",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "Bayesian Workflow",
-      "authors": "Andrew E. Gelman, Aki Vehtari, Richard McElreath, Daniel Simpson, Charles C. Margossian, Yuling Yao",
-      "abstract": "Bayesian statistics and statistical practice have evolved over the years, driven by advancements in theory, methods, and computational tools. Bayesian Workflow explores the intricate workflows of applied Bayesian statistics, aiming to uncover the tacit knowledge often overlooked in published papers and textbooks. By systematizing the process of Bayesian model development, the book seeks to improve applied analyses and inspire future innovations in theory, methods, and software. It emphasizes the importance of iterative model building, model checking, computational troubleshooting, and simulated-data experimentation, offering a comprehensive perspective on statistical analysis. Through detailed examples and practical guidance, the book bridges the gap between theory and application, empowering practitioners and researchers to navigate the complexities of Bayesian inference. It is not a...",
-      "date": "2026-08-28",
-      "year": 2026,
-      "journal": "Chapman & Hall/CRC eBooks",
-      "source": "Chapman & Hall/CRC eBooks",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1201/9781003044024",
-      "doi": "10.1201/9781003044024",
-      "pdfUrl": "https://arxiv.org/pdf/2011.01808",
-      "keywords": [
-        "Computer science",
-        "Machine learning",
-        "Bayesian probability",
-        "Workflow",
-        "Python (programming language)",
-        "Statistical Methods and Bayesian Inference",
-        "Markov Chains and Monte Carlo Methods",
-        "Bayesian Modeling and Causal Inference"
-      ],
-      "readTime": "2 min",
-      "citedBy": 795,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.653602+00:00"
-    },
-    {
-      "id": "openalex-a3a6db878676",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Fifth Universal Definition of Myocardial Infarction (2026)",
-      "authors": "Nicholas L. Mills, Laura Kristin Newby, Sarah J. Zaman, Wael A. Almahmeed, Chiara Bucciarelli‐Ducci, Monica M Colvin",
-      "abstract": "1. Executive summary 4 2. Context 4 3. Objective 5 4. What is new 5 5. Definition of myocardial infarction 5 6. Acute and chronic myocardial injury 7 6.1. Acute myocardial injury 8 6.2. Chronic myocardial injury 8 7. Classification of myocardial infarction 9 7.1. Approaches to the classification of myocardial infarction 9 7.1.1. Classification based on aetiology 9 7.1.2. Classification based on the electrocardiogram 10 7.2. Clinical classification of myocardial infarction 10 7.2.1. Primary myocardial infarction 10 7.2.2. Secondary myocardial infarction 13 7.2.3. Procedure-related myocardial infarction 16 8. Diagnosis of myocardial infarction following sudden death 19 9. Silent or unrecognized myocardial infarction 20 10. Unstable angina 20 11. Myocardial injury with non-obstructive coronary arteries 21 12. Symptoms of myocardial infarction 21 13. The electrocardiogram 21 14. Cardiac b...",
-      "date": "2026-08-28",
-      "year": 2026,
-      "journal": "Journal of the American College of Cardiology",
-      "source": "Journal of the American College of Cardiology",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1016/j.jacc.2026.07.025",
-      "doi": "10.1016/j.jacc.2026.07.025",
-      "pdfUrl": "https://academic.oup.com/eurheartj/advance-article-pdf/doi/10.1093/eurheartj/ehag101/70792021/ehag101.pdf",
-      "keywords": [
-        "Medicine",
-        "Myocardial infarction",
-        "Cardiology",
-        "Internal medicine",
-        "Task force",
-        "Acute Myocardial Infarction Research",
-        "Cardiac Imaging and Diagnostics",
-        "Cardiac Ischemia and Reperfusion"
-      ],
-      "readTime": "21 min",
-      "citedBy": 106,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:20.503113+00:00"
+      "_retrievedAt": "2026-12-25T05:53:08.792717+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3556,103 +2180,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.597733+00:00"
-    },
-    {
-      "id": "openalex-693e4ce4acb8",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "2026 ESC Guidelines on cardiac rehabilitation",
-      "authors": "Maria Bäck, Matthias Wilhelm, Thimo Marcin, Felipe Vilaça Cavallari Machado, Anna Sandberg, Sergio Buccheri",
-      "abstract": "1. Preamble 6 2. Introduction 9 2.1. Seeking solutions for the challenges of demographic transition 9 2.2. Scope and purpose 10 2.3. Stakeholder involvement 10 3. Patients’ perspectives on cardiac rehabilitation 11 3.1. Patient satisfaction and expectations of cardiac rehabilitation programme components 11 3.2. Patient-reported outcome measures 11 4. The rationale for cardiac rehabilitation: who benefits, what it achieves, and why it matters 14 4.1. From exercise-based to comprehensive cardiac rehabilitation 14 4.2. Effectiveness of cardiac rehabilitation and the emerging role of functioning and health-related quality of life as primary outcomes 14 4.2.1. Challenges of outcome assessments in cardiac rehabilitation 14 4.2.2. Relevant health outcomes for cardiac rehabilitation 15 4.2.3. The International Classification of Functioning, Disability and Health 15 4.3. Cost-effectiveness of...",
-      "date": "2026-08-28",
-      "year": 2026,
-      "journal": "European Heart Journal",
-      "source": "European Heart Journal",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1093/eurheartj/ehag099",
-      "doi": "10.1093/eurheartj/ehag099",
-      "pdfUrl": "https://academic.oup.com/eurheartj/advance-article-pdf/doi/10.1093/eurheartj/ehag099/70807454/ehag099.pdf",
-      "keywords": [
-        "Medicine",
-        "Rehabilitation",
-        "Quality of life (healthcare)",
-        "Physical therapy",
-        "Heart failure",
-        "Cardiac Health and Mental Health",
-        "Medical Practices and Rehabilitation",
-        "Cardiovascular and exercise physiology"
-      ],
-      "readTime": "19 min",
-      "citedBy": 93,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:20.506231+00:00"
-    },
-    {
-      "id": "openalex-6e7aa9ad6862",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "BeyondMimic: From motion tracking to versatile humanoid control via guided diffusion",
-      "authors": "Qiayuan Liao, Takara Everest Truong, Xiaoyu Huang, Yuman Gao, Guy Tevet, Koushil Sreenath",
-      "abstract": "The humanlike form of humanoid robots uniquely positions them to achieve the agility and versatility in motor skills that humans have. Learning from human demonstrations offers a scalable approach to acquiring these capabilities. However, prior works either produced unnatural motions or relied on motion-specific tuning to achieve satisfactory naturalness. Furthermore, these methods are often motion or goal specific, lacking the versatility to compose diverse skills, especially when solving unseen tasks. We present BeyondMimic, a framework that scales to diverse motions and carries the versatility to compose them seamlessly in tackling unseen downstream tasks. A compact motion tracking formulation enables mastery of a wide range of highly agile behaviors, including aerial cartwheels, spin kicks, flip kicks, and sprinting, with a single setup and shared hyperparameters, all while achiev...",
-      "date": "2026-08-26",
-      "year": 2026,
-      "journal": "Science Robotics",
-      "source": "Science Robotics",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1126/scirobotics.adx8924",
-      "doi": "10.1126/scirobotics.adx8924",
-      "pdfUrl": "https://arxiv.org/pdf/2508.08241",
-      "keywords": [
-        "Humanoid robot",
-        "Computer science",
-        "Artificial intelligence",
-        "Agile software development",
-        "Joystick",
-        "Human Motion and Animation",
-        "Reinforcement Learning in Robotics",
-        "Robot Manipulation and Learning"
-      ],
-      "readTime": "1 min",
-      "citedBy": 541,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:18.654930+00:00"
-    },
-    {
-      "id": "openalex-514dbfd7d5d8",
-      "discipline": "bio",
-      "type": "paper",
-      "title": "Developmental and MAPK-responsive transcription factors regulate distinct malignant cell states and associated genetic dependencies in pancreatic cancer",
-      "authors": "Pasquale Laise, Mikko M. Turunen, Álvaro Curiel‐García, Lorenzo Tomassoni, H. Carlo Maurer, Ela Elyada",
-      "abstract": "There is broad consensus that the malignant epithelial cells of human pancreatic ductal adenocarcinoma (PDA) comprise multiple, molecularly distinct states. Yet precise characterization of how these are regulated-including their mechanistic determinants, dependencies, plasticity and functional properties-remains elusive. Single-cell master regulator (MR) analysis of multiple PDA cohorts identified malignant cells in three co-existing, molecularly distinct developmental lineage states, with distinct histopathological morphologies and spatial architecture. These include a poorly differentiated lineage driven by epithelial-mesenchymal-transition-related MRs and two well-differentiated states driven by gastrointestinal epithelial development and pancreatic development MRs, respectively. Furthermore, each state comprises two epigenetically distinct substates with low versus high MAPK signa...",
-      "date": "2026-08-26",
-      "year": 2026,
-      "journal": "Nature Genetics",
-      "source": "Nature Genetics",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1038/s41588-026-02714-8",
-      "doi": "10.1038/s41588-026-02714-8",
-      "pdfUrl": "https://www.nature.com/articles/s41588-026-02714-8.pdf",
-      "keywords": [
-        "Biology",
-        "Pancreatic cancer",
-        "Ectopic expression",
-        "Transcription factor",
-        "Cancer research",
-        "Pancreatic and Hepatic Oncology Research",
-        "Single-cell and spatial transcriptomics",
-        "Cancer Genomics and Diagnostics"
-      ],
-      "readTime": "1 min",
-      "citedBy": 22,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-24T22:48:19.600636+00:00"
+      "_retrievedAt": "2026-12-25T05:53:08.794048+00:00"
     }
   ]
 };
