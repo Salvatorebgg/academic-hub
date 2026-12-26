@@ -1,5 +1,5 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-12-26T05:45:40.933756+00:00",
+  "generatedAt": "2026-12-26T12:54:50.293825+00:00",
   "total": 115,
   "sources": [
     "RSS",
@@ -36,7 +36,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.175356+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.381954+00:00"
     },
     {
       "id": "rss-c9bf4bd468e4",
@@ -68,7 +68,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.175569+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.382156+00:00"
     },
     {
       "id": "rss-19b399f6b521",
@@ -100,7 +100,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.175758+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.382347+00:00"
     },
     {
       "id": "rss-299d522e3921",
@@ -132,7 +132,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.175896+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.382487+00:00"
     },
     {
       "id": "rss-9669e1a284d9",
@@ -164,7 +164,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.176104+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.382685+00:00"
     },
     {
       "id": "rss-e321d9effb95",
@@ -196,7 +196,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.176239+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.382839+00:00"
     },
     {
       "id": "rss-8bc86c8a99bf",
@@ -228,7 +228,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.176379+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.382985+00:00"
     },
     {
       "id": "rss-1c7d2cdb7d2a",
@@ -260,7 +260,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.176541+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.383139+00:00"
     },
     {
       "id": "rss-9d5593403b6d",
@@ -292,7 +292,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.176686+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.383284+00:00"
     },
     {
       "id": "rss-aa773f73937c",
@@ -324,7 +324,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.176870+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.383473+00:00"
     },
     {
       "id": "rss-31b8e3e30467",
@@ -356,7 +356,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.177028+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.383637+00:00"
     },
     {
       "id": "rss-7c3cea0a9e7d",
@@ -388,7 +388,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.177211+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.383866+00:00"
     },
     {
       "id": "rss-c2895d63fefe",
@@ -420,7 +420,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.177384+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.384060+00:00"
     },
     {
       "id": "rss-04f045cfad05",
@@ -452,7 +452,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.177520+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.384205+00:00"
     },
     {
       "id": "rss-429339b11ae4",
@@ -484,7 +484,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.213590+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.463450+00:00"
     },
     {
       "id": "rss-8a749822d6a5",
@@ -516,7 +516,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.213763+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.463619+00:00"
     },
     {
       "id": "rss-080ad6cce1c5",
@@ -548,7 +548,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.213875+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.463731+00:00"
     },
     {
       "id": "rss-63d09d3d1ccd",
@@ -580,7 +580,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.213984+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.463880+00:00"
     },
     {
       "id": "rss-b7eccefe0063",
@@ -612,7 +612,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.281151+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.554041+00:00"
     },
     {
       "id": "rss-2305edc28e19",
@@ -644,7 +644,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.214100+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.464002+00:00"
     },
     {
       "id": "rss-7345904f066a",
@@ -676,7 +676,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.214213+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.464119+00:00"
     },
     {
       "id": "rss-b32e0a2958d3",
@@ -708,7 +708,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.214311+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.464219+00:00"
     },
     {
       "id": "rss-0127e90b7b89",
@@ -740,7 +740,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.214411+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.464322+00:00"
     },
     {
       "id": "rss-f2cfbcec9bc0",
@@ -772,7 +772,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.281280+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.554167+00:00"
     },
     {
       "id": "openalex-0c2092d51f84",
@@ -804,7 +804,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.913353+00:00"
+      "_retrievedAt": "2026-12-26T12:54:44.841813+00:00"
     },
     {
       "id": "rss-91c35a86d9b9",
@@ -836,7 +836,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.214513+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.464427+00:00"
     },
     {
       "id": "rss-786cde5e94a4",
@@ -868,7 +868,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.214630+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.464530+00:00"
     },
     {
       "id": "rss-d55798b81f07",
@@ -900,7 +900,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.214727+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.464627+00:00"
     },
     {
       "id": "rss-211372157a7e",
@@ -932,7 +932,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.214834+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.464739+00:00"
     },
     {
       "id": "rss-5061a6be3047",
@@ -964,7 +964,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.214936+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.464900+00:00"
     },
     {
       "id": "rss-a70b35a78481",
@@ -996,7 +996,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.215039+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.465012+00:00"
     },
     {
       "id": "rss-d8401627f28e",
@@ -1028,7 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.281386+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.554274+00:00"
     },
     {
       "id": "rss-6911046c35f9",
@@ -1060,7 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.281488+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.554378+00:00"
     },
     {
       "id": "rss-c0001ac19065",
@@ -1092,7 +1092,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.468004+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.835831+00:00"
     },
     {
       "id": "rss-41c46ba2397e",
@@ -1124,7 +1124,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.468522+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.836315+00:00"
     },
     {
       "id": "rss-a15fd7fa7acd",
@@ -1156,7 +1156,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.281651+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.554494+00:00"
     },
     {
       "id": "openalex-f458c1a85b64",
@@ -1188,7 +1188,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.227325+00:00"
+      "_retrievedAt": "2026-12-26T12:54:40.957770+00:00"
     },
     {
       "id": "rss-b0f6398c8ae9",
@@ -1220,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.281769+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.554604+00:00"
     },
     {
       "id": "openalex-7d507d4dcb2f",
@@ -1248,11 +1248,11 @@ window.LIVE_FEED_DATA = {
         "Advanced Software Engineering Methodologies"
       ],
       "readTime": "1 min",
-      "citedBy": 409,
+      "citedBy": 410,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.228473+00:00"
+      "_retrievedAt": "2026-12-26T12:54:40.958948+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -1284,7 +1284,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.307078+00:00"
+      "_retrievedAt": "2026-12-26T12:54:41.757363+00:00"
     },
     {
       "id": "rss-cb4a75ce97ee",
@@ -1316,7 +1316,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.468692+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.836450+00:00"
     },
     {
       "id": "rss-3ba4d3d6f899",
@@ -1348,7 +1348,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.468802+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.836553+00:00"
     },
     {
       "id": "rss-cd07239d90af",
@@ -1380,7 +1380,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.469127+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.836873+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -1412,7 +1412,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.305985+00:00"
+      "_retrievedAt": "2026-12-26T12:54:41.756049+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1444,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.281884+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.554716+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1476,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.281987+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.554862+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1508,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.282104+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.554983+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1540,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.282204+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.555085+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1572,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.282310+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.555192+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1604,7 +1604,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.282411+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.555292+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1636,7 +1636,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.282510+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.555390+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1668,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.282652+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.555494+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1700,7 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.306608+00:00"
+      "_retrievedAt": "2026-12-26T12:54:41.756661+00:00"
     },
     {
       "id": "openalex-be654df9b090",
@@ -1732,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.098194+00:00"
+      "_retrievedAt": "2026-12-26T12:54:42.749560+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1764,7 +1764,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.469280+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.837024+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1796,7 +1796,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.469445+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.837179+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1828,7 +1828,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.469621+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.837329+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1860,7 +1860,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.914485+00:00"
+      "_retrievedAt": "2026-12-26T12:54:44.842937+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1892,7 +1892,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.470055+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.837733+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1924,7 +1924,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:40.470277+00:00"
+      "_retrievedAt": "2026-12-26T12:54:49.837972+00:00"
     },
     {
       "id": "openalex-3cbd583f93c5",
@@ -1956,7 +1956,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.916095+00:00"
+      "_retrievedAt": "2026-12-26T12:54:44.844533+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -1988,7 +1988,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.096512+00:00"
+      "_retrievedAt": "2026-12-26T12:54:42.748068+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -2020,7 +2020,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.915005+00:00"
+      "_retrievedAt": "2026-12-26T12:54:44.843457+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -2048,11 +2048,11 @@ window.LIVE_FEED_DATA = {
         "Information and Cyber Security"
       ],
       "readTime": "2 min",
-      "citedBy": 655,
+      "citedBy": 657,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.227097+00:00"
+      "_retrievedAt": "2026-12-26T12:54:40.957526+00:00"
     },
     {
       "id": "openalex-b62e88c6db99",
@@ -2084,7 +2084,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.304755+00:00"
+      "_retrievedAt": "2026-12-26T12:54:41.754802+00:00"
+    },
+    {
+      "id": "openalex-c26e7cdc853b",
+      "discipline": "bio",
+      "type": "paper",
+      "title": "Transcriptomic convergence and the female protective effect in autism",
+      "authors": "Rebecca Andersen, Maya Talukdar, Tyler Sakamoto, David Exposito-Alonso, Janet H. T. Song, Xuyu Qian",
+      "abstract": "Autism spectrum disorder (ASD) is highly heritable, and mutations in hundreds of genes have been implicated as individually rare causes of ASD1-3. Understanding how disruptions to these functionally diverse genes lead to the core features of ASD remains a major challenge4. Moreover, ASD is three- to four-fold more common in male than in female individuals5, and female autistic people tend to carry more autosomal risk alleles for ASD compared with their male counterparts6,7; however, the biological basis of this 'female protective effect' (FPE) has remained unknown8,9. Here we show that individual perturbations of 18 ASD genes in human neural progenitor cells converge on shared effects on gene expression, including widespread downregulation of other ASD genes. De novo reconstruction of a gene regulatory network enabled identification of central transcriptional regulators that drive thi...",
+      "date": "2026-11-04",
+      "year": 2026,
+      "journal": "Nature",
+      "source": "Nature",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1038/s41586-026-11236-6",
+      "doi": "10.1038/s41586-026-11236-6",
+      "pdfUrl": "https://www.nature.com/articles/s41586-026-11236-6.pdf",
+      "keywords": [
+        "Gene",
+        "Autism",
+        "Biology",
+        "Autism spectrum disorder",
+        "Gene regulatory network",
+        "Autism Spectrum Disorder Research",
+        "Genetics and Neurodevelopmental Disorders",
+        "Child Nutrition and Feeding Issues"
+      ],
+      "readTime": "1 min",
+      "citedBy": 21,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-26T12:54:41.756904+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -2116,39 +2148,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.306867+00:00"
-    },
-    {
-      "id": "openalex-c26e7cdc853b",
-      "discipline": "bio",
-      "type": "paper",
-      "title": "Transcriptomic convergence and the female protective effect in autism",
-      "authors": "Rebecca Andersen, Maya Talukdar, Tyler Sakamoto, David Exposito-Alonso, Janet H. T. Song, Xuyu Qian",
-      "abstract": "Autism spectrum disorder (ASD) is highly heritable, and mutations in hundreds of genes have been implicated as individually rare causes of ASD1-3. Understanding how disruptions to these functionally diverse genes lead to the core features of ASD remains a major challenge4. Moreover, ASD is three- to four-fold more common in male than in female individuals5, and female autistic people tend to carry more autosomal risk alleles for ASD compared with their male counterparts6,7; however, the biological basis of this 'female protective effect' (FPE) has remained unknown8,9. Here we show that individual perturbations of 18 ASD genes in human neural progenitor cells converge on shared effects on gene expression, including widespread downregulation of other ASD genes. De novo reconstruction of a gene regulatory network enabled identification of central transcriptional regulators that drive thi...",
-      "date": "2026-11-04",
-      "year": 2026,
-      "journal": "Nature",
-      "source": "Nature",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1038/s41586-026-11236-6",
-      "doi": "10.1038/s41586-026-11236-6",
-      "pdfUrl": "https://www.nature.com/articles/s41586-026-11236-6.pdf",
-      "keywords": [
-        "Gene",
-        "Autism",
-        "Biology",
-        "Autism spectrum disorder",
-        "Gene regulatory network",
-        "Autism Spectrum Disorder Research",
-        "Genetics and Neurodevelopmental Disorders",
-        "Child Nutrition and Feeding Issues"
-      ],
-      "readTime": "1 min",
-      "citedBy": 20,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.307319+00:00"
+      "_retrievedAt": "2026-12-26T12:54:41.757152+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -2180,7 +2180,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.306190+00:00"
+      "_retrievedAt": "2026-12-26T12:54:41.756252+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -2212,7 +2212,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.914786+00:00"
+      "_retrievedAt": "2026-12-26T12:54:44.843234+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2240,11 +2240,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 435,
+      "citedBy": 436,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.228278+00:00"
+      "_retrievedAt": "2026-12-26T12:54:40.958740+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2276,7 +2276,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.306391+00:00"
+      "_retrievedAt": "2026-12-26T12:54:41.756457+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2304,11 +2304,11 @@ window.LIVE_FEED_DATA = {
         "Explainable Artificial Intelligence (XAI)"
       ],
       "readTime": "1 min",
-      "citedBy": 364,
+      "citedBy": 365,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.229160+00:00"
+      "_retrievedAt": "2026-12-26T12:54:40.959643+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2340,7 +2340,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.305233+00:00"
+      "_retrievedAt": "2026-12-26T12:54:41.755294+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2372,7 +2372,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.097512+00:00"
+      "_retrievedAt": "2026-12-26T12:54:42.749029+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2404,7 +2404,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.098410+00:00"
+      "_retrievedAt": "2026-12-26T12:54:42.749775+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2436,7 +2436,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.915237+00:00"
+      "_retrievedAt": "2026-12-26T12:54:44.843691+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2468,7 +2468,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.096209+00:00"
+      "_retrievedAt": "2026-12-26T12:54:42.747851+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2500,7 +2500,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.915489+00:00"
+      "_retrievedAt": "2026-12-26T12:54:44.843944+00:00"
+    },
+    {
+      "id": "openalex-84e3fa65288d",
+      "discipline": "cs",
+      "type": "paper",
+      "title": "An open vision-language model for diverse medical applications",
+      "authors": "Andrew B. Sellergren, Sahar Kazemzadeh, Fereshteh Mahvar, Atilla P. Kiraly, Madeleine Traverse, Timo Kohlberger",
+      "abstract": "Artificial intelligence has high potential for impact in healthcare applications, but its training and deployment are challenging due to diverse data, a complex spectrum of possible tasks and important privacy needs. High-performing foundation models that enable data-efficient fine-tuning for diverse downstream tasks can meaningfully accelerate development in this domain. We introduce MedGemma, a collection of medical vision-language foundation models based on Gemma 3. MedGemma demonstrates advanced medical understanding and reasoning across images and text and multiple medical imaging domains, exceeding the performance of similarly sized generative models while maintaining the general capabilities of the Gemma base models. For out-of-distribution tasks, MedGemma achieves improvements of 2.6-10% in medical image question answering, 15.5-18.1% in chest X-ray finding classification and...",
+      "date": "2026-10-06",
+      "year": 2026,
+      "journal": "Nature Medicine",
+      "source": "Nature Medicine",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1038/s41591-026-04626-w",
+      "doi": "10.1038/s41591-026-04626-w",
+      "pdfUrl": "https://www.nature.com/articles/s41591-026-04626-w.pdf",
+      "keywords": [
+        "Computer science",
+        "Artificial intelligence",
+        "Software deployment",
+        "Foundation (evidence)",
+        "Data science",
+        "Multimodal Machine Learning Applications",
+        "Artificial Intelligence in Healthcare and Education",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "readTime": "1 min",
+      "citedBy": 1304,
+      "qualityScore": 88.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-26T12:54:40.956498+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2532,39 +2564,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.912896+00:00"
-    },
-    {
-      "id": "openalex-84e3fa65288d",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "An open vision-language model for diverse medical applications",
-      "authors": "Andrew B. Sellergren, Sahar Kazemzadeh, Fereshteh Mahvar, Atilla P. Kiraly, Madeleine Traverse, Timo Kohlberger",
-      "abstract": "Artificial intelligence has high potential for impact in healthcare applications, but its training and deployment are challenging due to diverse data, a complex spectrum of possible tasks and important privacy needs. High-performing foundation models that enable data-efficient fine-tuning for diverse downstream tasks can meaningfully accelerate development in this domain. We introduce MedGemma, a collection of medical vision-language foundation models based on Gemma 3. MedGemma demonstrates advanced medical understanding and reasoning across images and text and multiple medical imaging domains, exceeding the performance of similarly sized generative models while maintaining the general capabilities of the Gemma base models. For out-of-distribution tasks, MedGemma achieves improvements of 2.6-10% in medical image question answering, 15.5-18.1% in chest X-ray finding classification and...",
-      "date": "2026-10-01",
-      "year": 2026,
-      "journal": "Nature Medicine",
-      "source": "Nature Medicine",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1038/s41591-026-04626-w",
-      "doi": "10.1038/s41591-026-04626-w",
-      "pdfUrl": "https://www.nature.com/articles/s41591-026-04626-w.pdf",
-      "keywords": [
-        "Computer science",
-        "Artificial intelligence",
-        "Software deployment",
-        "Foundation (evidence)",
-        "Data science",
-        "Multimodal Machine Learning Applications",
-        "Artificial Intelligence in Healthcare and Education",
-        "Domain Adaptation and Few-Shot Learning"
-      ],
-      "readTime": "1 min",
-      "citedBy": 1299,
-      "qualityScore": 88.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.226101+00:00"
+      "_retrievedAt": "2026-12-26T12:54:44.841347+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2596,7 +2596,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.914164+00:00"
+      "_retrievedAt": "2026-12-26T12:54:44.842612+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2624,11 +2624,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 884,
+      "citedBy": 888,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.226376+00:00"
+      "_retrievedAt": "2026-12-26T12:54:40.956813+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2656,11 +2656,11 @@ window.LIVE_FEED_DATA = {
         "Software Engineering Research"
       ],
       "readTime": "1 min",
-      "citedBy": 598,
+      "citedBy": 599,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.227581+00:00"
+      "_retrievedAt": "2026-12-26T12:54:40.958027+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2688,11 +2688,11 @@ window.LIVE_FEED_DATA = {
         "Topic Modeling"
       ],
       "readTime": "1 min",
-      "citedBy": 436,
+      "citedBy": 437,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.228055+00:00"
+      "_retrievedAt": "2026-12-26T12:54:40.958510+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2720,11 +2720,11 @@ window.LIVE_FEED_DATA = {
         "Ethics and Social Impacts of AI"
       ],
       "readTime": "1 min",
-      "citedBy": 379,
+      "citedBy": 380,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.228721+00:00"
+      "_retrievedAt": "2026-12-26T12:54:40.959190+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2752,11 +2752,11 @@ window.LIVE_FEED_DATA = {
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 372,
+      "citedBy": 375,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.228951+00:00"
+      "_retrievedAt": "2026-12-26T12:54:40.959426+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2784,11 +2784,11 @@ window.LIVE_FEED_DATA = {
         "Neural Networks and Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 343,
+      "citedBy": 344,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.229370+00:00"
+      "_retrievedAt": "2026-12-26T12:54:40.959875+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2816,11 +2816,11 @@ window.LIVE_FEED_DATA = {
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 302,
+      "citedBy": 305,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.229823+00:00"
+      "_retrievedAt": "2026-12-26T12:54:40.960120+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2852,7 +2852,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.305498+00:00"
+      "_retrievedAt": "2026-12-26T12:54:41.755560+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2884,7 +2884,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.912189+00:00"
+      "_retrievedAt": "2026-12-26T12:54:44.840669+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2916,7 +2916,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.912694+00:00"
+      "_retrievedAt": "2026-12-26T12:54:44.841149+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2948,7 +2948,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.304251+00:00"
+      "_retrievedAt": "2026-12-26T12:54:41.754295+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2980,7 +2980,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.095382+00:00"
+      "_retrievedAt": "2026-12-26T12:54:42.747138+00:00"
     },
     {
       "id": "openalex-1ebcb56d41d3",
@@ -3012,7 +3012,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.097075+00:00"
+      "_retrievedAt": "2026-12-26T12:54:42.748589+00:00"
     },
     {
       "id": "openalex-bb495dcdfd86",
@@ -3044,7 +3044,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.097821+00:00"
+      "_retrievedAt": "2026-12-26T12:54:42.749305+00:00"
     },
     {
       "id": "openalex-3dd652be759c",
@@ -3076,7 +3076,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.098676+00:00"
+      "_retrievedAt": "2026-12-26T12:54:42.750022+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -3108,7 +3108,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.305793+00:00"
+      "_retrievedAt": "2026-12-26T12:54:41.755851+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -3136,11 +3136,11 @@ window.LIVE_FEED_DATA = {
         "Biomedical Text Mining and Ontologies"
       ],
       "readTime": "1 min",
-      "citedBy": 42,
+      "citedBy": 43,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.096009+00:00"
+      "_retrievedAt": "2026-12-26T12:54:42.747647+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -3172,7 +3172,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.913146+00:00"
+      "_retrievedAt": "2026-12-26T12:54:44.841596+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -3200,11 +3200,11 @@ window.LIVE_FEED_DATA = {
         "Academic Writing and Publishing"
       ],
       "readTime": "1 min",
-      "citedBy": 148,
+      "citedBy": 149,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.304005+00:00"
+      "_retrievedAt": "2026-12-26T12:54:41.754048+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3236,7 +3236,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.912444+00:00"
+      "_retrievedAt": "2026-12-26T12:54:44.840926+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3268,7 +3268,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.915834+00:00"
+      "_retrievedAt": "2026-12-26T12:54:44.844278+00:00"
+    },
+    {
+      "id": "openalex-021b339d4b20",
+      "discipline": "geo",
+      "type": "paper",
+      "title": "From graphs to qubits: a critical review of quantum graph neural networks",
+      "authors": "Andrea Ceschini, Francesco Mauro, Francesca De Falco, Alessandro Sebastianelli, Alessio Verdone, Antonello Rosato",
+      "abstract": "Quantum Graph Neural Networks represent a novel fusion of quantum computing and Graph Neural Networks, aimed at overcoming the computational and scalability challenges inherent in classical models that are powerful tools for analyzing data with complex relational structures but suffer from limitations such as high computational complexity and over-smoothing in large-scale applications. Quantum computing, leveraging principles like superposition and entanglement, offers a pathway to enhanced computational capabilities. This paper critically reviews the state-of-the-art in Quantum Graph Neural Networks, exploring various architectures. We discuss their applications across diverse fields such as high-energy physics, molecular chemistry, finance and earth sciences, highlighting the potential for quantum advantage. Additionally, we address the significant challenges faced by Quantum Graph...",
+      "date": "2026-09-11",
+      "year": 2026,
+      "journal": "Neural Computing and Applications",
+      "source": "Neural Computing and Applications",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1007/s00521-026-12428-x",
+      "doi": "10.1007/s00521-026-12428-x",
+      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s00521-026-12428-x.pdf",
+      "keywords": [
+        "Qubit",
+        "Quantum",
+        "Artificial neural network",
+        "Computer science",
+        "Quantum mechanics",
+        "Quantum Computing Algorithms and Architecture",
+        "Quantum many-body systems",
+        "Advanced Graph Neural Networks"
+      ],
+      "readTime": "1 min",
+      "citedBy": 23,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-26T12:54:44.842022+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3300,7 +3332,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.097278+00:00"
+      "_retrievedAt": "2026-12-26T12:54:42.748799+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3332,7 +3364,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.304981+00:00"
+      "_retrievedAt": "2026-12-26T12:54:41.755039+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3360,11 +3392,43 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 443,
+      "citedBy": 446,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.227852+00:00"
+      "_retrievedAt": "2026-12-26T12:54:40.958300+00:00"
+    },
+    {
+      "id": "openalex-11499c8e3175",
+      "discipline": "geo",
+      "type": "paper",
+      "title": "Toward an Improved Understanding of the Antarctic Coastal Zone and Its Contribution to Future Global Sea Level",
+      "authors": "Kenichi Matsuoka, Geir Moholdt, Jennifer F. Arthur, Julien A. Bodart, Xiangbin Cui, Fausto Ferraccioli",
+      "abstract": "Understanding the coastal zone of the Antarctic Ice Sheet (AIS), where it interacts with the Southern Ocean and warmer air masses, is crucial for predicting Antarctica's influence on the global climate and sea level. This region has multiple tipping mechanisms that could trigger large, rapid, and potentially irreversible changes in the AIS, the Southern Ocean and their global connections in the coming centuries. The AIS remains the largest source of uncertainty in future sea‐level projections. Bed topography beneath the ice shelves and the coastal ice sheet is not yet well documented, and is a major source of this uncertainty. This review assesses current knowledge of the coastal zone and highlights methods to investigate it, including aerogeophysical surveys, ground‐ and ship‐based measurements, satellite observations, and computer modeling. An ensemble analysis of published bed topo...",
+      "date": "2026-09-02",
+      "year": 2026,
+      "journal": "Reviews of Geophysics",
+      "source": "Reviews of Geophysics",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1029/2022rg000803",
+      "doi": "10.1029/2022rg000803",
+      "pdfUrl": "https://doi.org/10.1029/2022rg000803",
+      "keywords": [
+        "Oceanography",
+        "Antarctic ice sheet",
+        "Context (archaeology)",
+        "Ice sheet",
+        "Climate change",
+        "Cryospheric studies and observations",
+        "Polar Research and Ecology",
+        "Geology and Paleoclimatology Research"
+      ],
+      "readTime": "1 min",
+      "citedBy": 16,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-26T12:54:44.842287+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3396,7 +3460,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.229570+00:00"
+      "_retrievedAt": "2026-12-26T12:54:40.960293+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3428,7 +3492,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.303723+00:00"
+      "_retrievedAt": "2026-12-26T12:54:41.753770+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3460,71 +3524,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.096818+00:00"
-    },
-    {
-      "id": "openalex-021b339d4b20",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "From graphs to qubits: a critical review of quantum graph neural networks",
-      "authors": "Andrea Ceschini, Francesco Mauro, Francesca De Falco, Alessandro Sebastianelli, Alessio Verdone, Antonello Rosato",
-      "abstract": "Quantum Graph Neural Networks represent a novel fusion of quantum computing and Graph Neural Networks, aimed at overcoming the computational and scalability challenges inherent in classical models that are powerful tools for analyzing data with complex relational structures but suffer from limitations such as high computational complexity and over-smoothing in large-scale applications. Quantum computing, leveraging principles like superposition and entanglement, offers a pathway to enhanced computational capabilities. This paper critically reviews the state-of-the-art in Quantum Graph Neural Networks, exploring various architectures. We discuss their applications across diverse fields such as high-energy physics, molecular chemistry, finance and earth sciences, highlighting the potential for quantum advantage. Additionally, we address the significant challenges faced by Quantum Graph...",
-      "date": "2026-09-01",
-      "year": 2026,
-      "journal": "Neural Computing and Applications",
-      "source": "Neural Computing and Applications",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1007/s00521-026-12428-x",
-      "doi": "10.1007/s00521-026-12428-x",
-      "pdfUrl": "https://link.springer.com/content/pdf/10.1007/s00521-026-12428-x.pdf",
-      "keywords": [
-        "Qubit",
-        "Quantum",
-        "Artificial neural network",
-        "Computer science",
-        "Quantum mechanics",
-        "Quantum Computing Algorithms and Architecture",
-        "Quantum many-body systems",
-        "Advanced Graph Neural Networks"
-      ],
-      "readTime": "1 min",
-      "citedBy": 23,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.913569+00:00"
-    },
-    {
-      "id": "openalex-11499c8e3175",
-      "discipline": "geo",
-      "type": "paper",
-      "title": "Toward an Improved Understanding of the Antarctic Coastal Zone and Its Contribution to Future Global Sea Level",
-      "authors": "Kenichi Matsuoka, Geir Moholdt, Jennifer F. Arthur, Julien A. Bodart, Xiangbin Cui, Fausto Ferraccioli",
-      "abstract": "Understanding the coastal zone of the Antarctic Ice Sheet (AIS), where it interacts with the Southern Ocean and warmer air masses, is crucial for predicting Antarctica's influence on the global climate and sea level. This region has multiple tipping mechanisms that could trigger large, rapid, and potentially irreversible changes in the AIS, the Southern Ocean and their global connections in the coming centuries. The AIS remains the largest source of uncertainty in future sea‐level projections. Bed topography beneath the ice shelves and the coastal ice sheet is not yet well documented, and is a major source of this uncertainty. This review assesses current knowledge of the coastal zone and highlights methods to investigate it, including aerogeophysical surveys, ground‐ and ship‐based measurements, satellite observations, and computer modeling. An ensemble analysis of published bed topo...",
-      "date": "2026-09-01",
-      "year": 2026,
-      "journal": "Reviews of Geophysics",
-      "source": "Reviews of Geophysics",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1029/2022rg000803",
-      "doi": "10.1029/2022rg000803",
-      "pdfUrl": "https://doi.org/10.1029/2022rg000803",
-      "keywords": [
-        "Oceanography",
-        "Antarctic ice sheet",
-        "Context (archaeology)",
-        "Ice sheet",
-        "Climate change",
-        "Cryospheric studies and observations",
-        "Polar Research and Ecology",
-        "Geology and Paleoclimatology Research"
-      ],
-      "readTime": "1 min",
-      "citedBy": 16,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.913836+00:00"
+      "_retrievedAt": "2026-12-26T12:54:42.748340+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3556,14 +3556,14 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.095729+00:00"
+      "_retrievedAt": "2026-12-26T12:54:42.747450+00:00"
     },
     {
       "id": "openalex-4e0ac9f277d3",
       "discipline": "cs",
       "type": "paper",
       "title": "Bayesian Workflow",
-      "authors": "Andrew E. Gelman, Aki Vehtari, Richard McElreath, Daniel Simpson, Charles C. Margossian, Yuling Yao",
+      "authors": "Andrew Gelman, Aki Vehtari, Richard McElreath, Daniel Simpson, Charles C. Margossian, Yuling Yao",
       "abstract": "Bayesian statistics and statistical practice have evolved over the years, driven by advancements in theory, methods, and computational tools. Bayesian Workflow explores the intricate workflows of applied Bayesian statistics, aiming to uncover the tacit knowledge often overlooked in published papers and textbooks. By systematizing the process of Bayesian model development, the book seeks to improve applied analyses and inspire future innovations in theory, methods, and software. It emphasizes the importance of iterative model building, model checking, computational troubleshooting, and simulated-data experimentation, offering a comprehensive perspective on statistical analysis. Through detailed examples and practical guidance, the book bridges the gap between theory and application, empowering practitioners and researchers to navigate the complexities of Bayesian inference. It is not a...",
       "date": "2026-08-28",
       "year": 2026,
@@ -3588,7 +3588,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:33.226755+00:00"
+      "_retrievedAt": "2026-12-26T12:54:40.957176+00:00"
     },
     {
       "id": "openalex-a3a6db878676",
@@ -3616,11 +3616,11 @@ window.LIVE_FEED_DATA = {
         "Cardiac Ischemia and Reperfusion"
       ],
       "readTime": "21 min",
-      "citedBy": 107,
+      "citedBy": 108,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.092104+00:00"
+      "_retrievedAt": "2026-12-26T12:54:42.744010+00:00"
     },
     {
       "id": "openalex-76c84c6076eb",
@@ -3652,7 +3652,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:34.304455+00:00"
+      "_retrievedAt": "2026-12-26T12:54:41.754501+00:00"
     },
     {
       "id": "openalex-693e4ce4acb8",
@@ -3680,11 +3680,11 @@ window.LIVE_FEED_DATA = {
         "Cardiovascular and exercise physiology"
       ],
       "readTime": "19 min",
-      "citedBy": 94,
+      "citedBy": 95,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-26T05:45:35.094886+00:00"
+      "_retrievedAt": "2026-12-26T12:54:42.746653+00:00"
     }
   ]
 };
