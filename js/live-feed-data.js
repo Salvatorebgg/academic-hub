@@ -1,5 +1,5 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-12-27T13:05:44.009289+00:00",
+  "generatedAt": "2026-12-27T22:10:32.367560+00:00",
   "total": 115,
   "sources": [
     "RSS",
@@ -36,7 +36,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.289350+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.714112+00:00"
     },
     {
       "id": "rss-5922349a83f3",
@@ -68,7 +68,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.289555+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.714248+00:00"
     },
     {
       "id": "rss-8749792417e6",
@@ -100,7 +100,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.289812+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.714402+00:00"
     },
     {
       "id": "rss-ea1c5efda419",
@@ -132,7 +132,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.290008+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.714524+00:00"
     },
     {
       "id": "rss-a8afa76d7f38",
@@ -164,7 +164,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.290205+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.714650+00:00"
     },
     {
       "id": "rss-c9bf4bd468e4",
@@ -196,7 +196,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.290390+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.714768+00:00"
     },
     {
       "id": "rss-19b399f6b521",
@@ -228,7 +228,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.290590+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.714895+00:00"
     },
     {
       "id": "rss-299d522e3921",
@@ -260,7 +260,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.290761+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.715001+00:00"
     },
     {
       "id": "rss-9669e1a284d9",
@@ -292,7 +292,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.290987+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.715140+00:00"
     },
     {
       "id": "rss-e321d9effb95",
@@ -324,7 +324,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.291138+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.715237+00:00"
     },
     {
       "id": "rss-8bc86c8a99bf",
@@ -356,7 +356,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.291297+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.715338+00:00"
     },
     {
       "id": "rss-1c7d2cdb7d2a",
@@ -388,7 +388,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.291474+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.715447+00:00"
     },
     {
       "id": "rss-9d5593403b6d",
@@ -420,7 +420,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.291640+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.715550+00:00"
     },
     {
       "id": "rss-aa773f73937c",
@@ -452,7 +452,71 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.291870+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.715684+00:00"
+    },
+    {
+      "id": "rss-847d61288330",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "authors": "TechCrunch AI",
+      "abstract": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "date": "2026-12-27",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "google",
+        "says",
+        "adding",
+        "guardrails",
+        "prevent",
+        "gemini",
+        "weakening",
+        "cryptography"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-27T22:10:31.778207+00:00"
+    },
+    {
+      "id": "rss-4e282e32231c",
+      "discipline": "cs",
+      "type": "news",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "authors": "TechCrunch AI",
+      "abstract": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "date": "2026-12-27",
+      "year": 2026,
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
+      "sourceApi": "RSS",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "ends",
+        "high",
+        "cyber",
+        "alert",
+        "asia-pacific",
+        "asia",
+        "suspected",
+        "ai-assisted"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-27T22:10:31.778332+00:00"
     },
     {
       "id": "rss-8df752f8282d",
@@ -484,7 +548,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.357800+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.778421+00:00"
     },
     {
       "id": "rss-b3b4874329a6",
@@ -516,7 +580,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.357980+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.778499+00:00"
     },
     {
       "id": "rss-429339b11ae4",
@@ -548,7 +612,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.358130+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.778583+00:00"
     },
     {
       "id": "rss-8a749822d6a5",
@@ -580,7 +644,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.358270+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.778666+00:00"
     },
     {
       "id": "rss-080ad6cce1c5",
@@ -612,7 +676,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.358386+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.778735+00:00"
     },
     {
       "id": "rss-63d09d3d1ccd",
@@ -644,7 +708,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.358498+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.778803+00:00"
     },
     {
       "id": "rss-b7eccefe0063",
@@ -676,7 +740,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.491716+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.915462+00:00"
     },
     {
       "id": "rss-2305edc28e19",
@@ -708,7 +772,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.358682+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.778880+00:00"
     },
     {
       "id": "rss-7345904f066a",
@@ -740,7 +804,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.358828+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.778970+00:00"
     },
     {
       "id": "rss-b32e0a2958d3",
@@ -772,7 +836,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.358946+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.779039+00:00"
     },
     {
       "id": "rss-0127e90b7b89",
@@ -804,7 +868,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.359065+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.779111+00:00"
     },
     {
       "id": "rss-f2cfbcec9bc0",
@@ -836,7 +900,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.491864+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.915555+00:00"
     },
     {
       "id": "openalex-666a8e6f3aeb",
@@ -868,7 +932,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.838169+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.899108+00:00"
     },
     {
       "id": "openalex-0c2092d51f84",
@@ -900,7 +964,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.318292+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.519415+00:00"
     },
     {
       "id": "rss-91c35a86d9b9",
@@ -932,7 +996,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.359184+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.779184+00:00"
     },
     {
       "id": "rss-786cde5e94a4",
@@ -964,71 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.359304+00:00"
-    },
-    {
-      "id": "rss-d55798b81f07",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "authors": "TechCrunch AI",
-      "abstract": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "date": "2026-12-22",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "coding",
-        "cognition",
-        "brings",
-        "agent",
-        "devin",
-        "iphone",
-        "ipad",
-        "developers"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.359416+00:00"
-    },
-    {
-      "id": "rss-211372157a7e",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "authors": "TechCrunch AI",
-      "abstract": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "date": "2026-12-22",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "your",
-        "muse",
-        "have",
-        "talk",
-        "something",
-        "calendar",
-        "meta",
-        "vision"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.359537+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.779259+00:00"
     },
     {
       "id": "rss-d8401627f28e",
@@ -1060,7 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.491982+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.915630+00:00"
     },
     {
       "id": "rss-6911046c35f9",
@@ -1092,7 +1092,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.492098+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.915702+00:00"
     },
     {
       "id": "rss-c0001ac19065",
@@ -1124,7 +1124,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.667155+00:00"
+      "_retrievedAt": "2026-12-27T22:10:32.150306+00:00"
     },
     {
       "id": "rss-41c46ba2397e",
@@ -1156,7 +1156,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.667729+00:00"
+      "_retrievedAt": "2026-12-27T22:10:32.150679+00:00"
     },
     {
       "id": "rss-a15fd7fa7acd",
@@ -1188,7 +1188,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.492230+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.915788+00:00"
     },
     {
       "id": "openalex-f458c1a85b64",
@@ -1220,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.085484+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.162835+00:00"
     },
     {
       "id": "rss-b0f6398c8ae9",
@@ -1252,7 +1252,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.492366+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.915866+00:00"
     },
     {
       "id": "openalex-7d507d4dcb2f",
@@ -1284,7 +1284,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.086858+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.163680+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -1316,7 +1316,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.837918+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.898961+00:00"
     },
     {
       "id": "rss-cb4a75ce97ee",
@@ -1348,7 +1348,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.667905+00:00"
+      "_retrievedAt": "2026-12-27T22:10:32.150781+00:00"
     },
     {
       "id": "rss-3ba4d3d6f899",
@@ -1380,7 +1380,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.668030+00:00"
+      "_retrievedAt": "2026-12-27T22:10:32.150860+00:00"
     },
     {
       "id": "rss-cd07239d90af",
@@ -1412,7 +1412,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.668394+00:00"
+      "_retrievedAt": "2026-12-27T22:10:32.151104+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -1444,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.836352+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.897979+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1476,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.492501+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.915947+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1508,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.492619+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.916032+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1540,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.492771+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.916115+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1572,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.492891+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.916188+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1604,7 +1604,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.493015+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.916264+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1636,7 +1636,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.493134+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.916338+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1668,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.493251+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.916409+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1700,7 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.493375+00:00"
+      "_retrievedAt": "2026-12-27T22:10:31.916485+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1732,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.837087+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.898436+00:00"
     },
     {
       "id": "openalex-be654df9b090",
@@ -1764,7 +1764,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:36.640856+00:00"
+      "_retrievedAt": "2026-12-27T22:10:25.650079+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1796,7 +1796,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.668610+00:00"
+      "_retrievedAt": "2026-12-27T22:10:32.151216+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1828,7 +1828,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.668824+00:00"
+      "_retrievedAt": "2026-12-27T22:10:32.151333+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1860,7 +1860,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.669013+00:00"
+      "_retrievedAt": "2026-12-27T22:10:32.151450+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1892,7 +1892,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.319624+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.520208+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1924,7 +1924,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.669477+00:00"
+      "_retrievedAt": "2026-12-27T22:10:32.151748+00:00"
     },
     {
       "id": "rss-f201ba31898f",
@@ -1956,7 +1956,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:43.669747+00:00"
+      "_retrievedAt": "2026-12-27T22:10:32.151908+00:00"
     },
     {
       "id": "openalex-3cbd583f93c5",
@@ -1988,7 +1988,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.321418+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.521497+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -2020,7 +2020,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:36.639070+00:00"
+      "_retrievedAt": "2026-12-27T22:10:25.648982+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -2052,7 +2052,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.320209+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.520741+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -2084,7 +2084,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.085217+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.162666+00:00"
     },
     {
       "id": "openalex-b62e88c6db99",
@@ -2116,7 +2116,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.834932+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.897078+00:00"
     },
     {
       "id": "openalex-c26e7cdc853b",
@@ -2148,7 +2148,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.837366+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.898613+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -2180,7 +2180,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.837662+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.898798+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -2212,7 +2212,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.836587+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.898129+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -2244,7 +2244,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.319961+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.520512+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2276,7 +2276,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.086614+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.163537+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2308,7 +2308,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.836845+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.898284+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2340,7 +2340,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.087644+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.164196+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2372,7 +2372,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.835486+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.897431+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2404,7 +2404,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:36.639985+00:00"
+      "_retrievedAt": "2026-12-27T22:10:25.649536+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2436,7 +2436,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:36.641104+00:00"
+      "_retrievedAt": "2026-12-27T22:10:25.650231+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2468,7 +2468,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.320473+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.520903+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2500,7 +2500,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:36.638775+00:00"
+      "_retrievedAt": "2026-12-27T22:10:25.648812+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2532,7 +2532,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.320760+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.521093+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2564,7 +2564,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.084445+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.162197+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2596,7 +2596,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.317768+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.519101+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2628,7 +2628,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:36.641962+00:00"
+      "_retrievedAt": "2026-12-27T22:10:25.650751+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2660,7 +2660,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.319269+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.519984+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2692,7 +2692,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.084796+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.162404+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2724,7 +2724,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.085790+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.163030+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2756,7 +2756,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.086358+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.163374+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2788,7 +2788,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.087133+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.163853+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2820,7 +2820,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.087396+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.164037+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2852,7 +2852,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.087926+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.164347+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2884,7 +2884,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.088198+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.164515+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2916,7 +2916,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.835807+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.897625+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2948,7 +2948,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.316964+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.518602+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2980,7 +2980,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.317507+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.518945+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -3012,7 +3012,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.834576+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.896846+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -3044,7 +3044,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:36.637920+00:00"
+      "_retrievedAt": "2026-12-27T22:10:25.648291+00:00"
     },
     {
       "id": "openalex-1ebcb56d41d3",
@@ -3076,7 +3076,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:36.639704+00:00"
+      "_retrievedAt": "2026-12-27T22:10:25.649367+00:00"
     },
     {
       "id": "openalex-bb495dcdfd86",
@@ -3108,7 +3108,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:36.640543+00:00"
+      "_retrievedAt": "2026-12-27T22:10:25.649882+00:00"
     },
     {
       "id": "openalex-3dd652be759c",
@@ -3140,7 +3140,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:36.641385+00:00"
+      "_retrievedAt": "2026-12-27T22:10:25.650407+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -3172,7 +3172,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.836132+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.897830+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -3204,7 +3204,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:36.638526+00:00"
+      "_retrievedAt": "2026-12-27T22:10:25.648671+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -3236,7 +3236,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.318056+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.519274+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -3268,7 +3268,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.834297+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.896633+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3300,7 +3300,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.317253+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.518786+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3332,7 +3332,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.321135+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.521322+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3364,7 +3364,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.318531+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.519565+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3396,7 +3396,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:36.640223+00:00"
+      "_retrievedAt": "2026-12-27T22:10:25.649683+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3428,7 +3428,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.835196+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.897244+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3460,7 +3460,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:36.641699+00:00"
+      "_retrievedAt": "2026-12-27T22:10:25.650600+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3492,7 +3492,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.086112+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.163228+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3524,7 +3524,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:37.318847+00:00"
+      "_retrievedAt": "2026-12-27T22:10:26.519746+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3556,7 +3556,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.088396+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.164638+00:00"
     },
     {
       "id": "openalex-ee7054085a86",
@@ -3588,7 +3588,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.088656+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.164802+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3620,7 +3620,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:35.833972+00:00"
+      "_retrievedAt": "2026-12-27T22:10:24.896415+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3652,7 +3652,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:36.639397+00:00"
+      "_retrievedAt": "2026-12-27T22:10:25.649183+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3684,7 +3684,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T13:05:36.638291+00:00"
+      "_retrievedAt": "2026-12-27T22:10:25.648523+00:00"
     }
   ]
 };
