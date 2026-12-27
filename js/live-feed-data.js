@@ -1,11 +1,43 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-12-27T05:37:33.580198+00:00",
-  "total": 105,
+  "generatedAt": "2026-12-27T13:05:44.009289+00:00",
+  "total": 115,
   "sources": [
     "RSS",
     "OpenAlex"
   ],
   "papers": [
+    {
+      "id": "rss-25625b145180",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Leisure-time exercise linked to lower risk of depression, anxiety and PTSD",
+      "authors": "Medical Xpress",
+      "abstract": "The various health benefits of physical activity are widely known and well-documented. In addition to helping with weight management and improving the function of the heart, lungs, muscles and bones, exercise can improve people's mood and contribute to their mental health.",
+      "date": "2026-12-27",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "exercise",
+        "health",
+        "leisure-time",
+        "linked",
+        "lower",
+        "risk",
+        "depression",
+        "anxiety"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-27T13:05:43.289350+00:00"
+    },
     {
       "id": "rss-5922349a83f3",
       "discipline": "clinical",
@@ -36,7 +68,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.390988+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.289555+00:00"
     },
     {
       "id": "rss-8749792417e6",
@@ -68,7 +100,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.391206+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.289812+00:00"
     },
     {
       "id": "rss-ea1c5efda419",
@@ -100,7 +132,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.391362+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.290008+00:00"
     },
     {
       "id": "rss-a8afa76d7f38",
@@ -132,7 +164,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.391548+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.290205+00:00"
     },
     {
       "id": "rss-c9bf4bd468e4",
@@ -164,7 +196,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.391703+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.290390+00:00"
     },
     {
       "id": "rss-19b399f6b521",
@@ -196,7 +228,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.391889+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.290590+00:00"
     },
     {
       "id": "rss-299d522e3921",
@@ -228,7 +260,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.392018+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.290761+00:00"
     },
     {
       "id": "rss-9669e1a284d9",
@@ -260,7 +292,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.392203+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.290987+00:00"
     },
     {
       "id": "rss-e321d9effb95",
@@ -292,7 +324,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.392328+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.291138+00:00"
     },
     {
       "id": "rss-8bc86c8a99bf",
@@ -324,7 +356,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.392457+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.291297+00:00"
     },
     {
       "id": "rss-1c7d2cdb7d2a",
@@ -356,7 +388,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.392598+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.291474+00:00"
     },
     {
       "id": "rss-9d5593403b6d",
@@ -388,7 +420,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.392732+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.291640+00:00"
     },
     {
       "id": "rss-aa773f73937c",
@@ -420,39 +452,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.392930+00:00"
-    },
-    {
-      "id": "rss-31b8e3e30467",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Synapse map reveals the hidden architecture of the brain's signaling stations",
-      "authors": "Medical Xpress",
-      "abstract": "In the brain, messages are passed between neurons through tiny junctions called synapses. Each synapse can be composed of a unique set of molecules depending on the type of cell it interfaces with. This calls for further investigation into how the makeup of synapses shapes neural behavior and how disruptions in synaptic function contribute to brain disorders.",
-      "date": "2026-12-27",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-synapse-reveals-hidden-architecture-brain.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "brain",
-        "synapse",
-        "synapses",
-        "reveals",
-        "hidden",
-        "architecture",
-        "signaling",
-        "stations"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.393085+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.291870+00:00"
     },
     {
       "id": "rss-8df752f8282d",
@@ -484,7 +484,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.435351+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.357800+00:00"
     },
     {
       "id": "rss-b3b4874329a6",
@@ -516,7 +516,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.435513+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.357980+00:00"
     },
     {
       "id": "rss-429339b11ae4",
@@ -548,7 +548,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.435636+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.358130+00:00"
     },
     {
       "id": "rss-8a749822d6a5",
@@ -580,7 +580,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.435749+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.358270+00:00"
     },
     {
       "id": "rss-080ad6cce1c5",
@@ -612,7 +612,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.435866+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.358386+00:00"
     },
     {
       "id": "rss-63d09d3d1ccd",
@@ -644,7 +644,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.435957+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.358498+00:00"
     },
     {
       "id": "rss-b7eccefe0063",
@@ -676,7 +676,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.508376+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.491716+00:00"
     },
     {
       "id": "rss-2305edc28e19",
@@ -708,7 +708,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.436061+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.358682+00:00"
     },
     {
       "id": "rss-7345904f066a",
@@ -740,7 +740,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.436167+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.358828+00:00"
     },
     {
       "id": "rss-b32e0a2958d3",
@@ -772,7 +772,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.436257+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.358946+00:00"
     },
     {
       "id": "rss-0127e90b7b89",
@@ -804,7 +804,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.436357+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.359065+00:00"
     },
     {
       "id": "rss-f2cfbcec9bc0",
@@ -836,7 +836,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.508489+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.491864+00:00"
     },
     {
       "id": "openalex-666a8e6f3aeb",
@@ -868,7 +868,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.735168+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.838169+00:00"
     },
     {
       "id": "openalex-0c2092d51f84",
@@ -900,7 +900,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.404128+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.318292+00:00"
     },
     {
       "id": "rss-91c35a86d9b9",
@@ -932,7 +932,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.436454+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.359184+00:00"
     },
     {
       "id": "rss-786cde5e94a4",
@@ -964,7 +964,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.436550+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.359304+00:00"
     },
     {
       "id": "rss-d55798b81f07",
@@ -996,7 +996,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.436641+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.359416+00:00"
     },
     {
       "id": "rss-211372157a7e",
@@ -1028,7 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.436739+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.359537+00:00"
     },
     {
       "id": "rss-d8401627f28e",
@@ -1060,7 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.508582+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.491982+00:00"
     },
     {
       "id": "rss-6911046c35f9",
@@ -1092,7 +1092,71 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.508675+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.492098+00:00"
+    },
+    {
+      "id": "rss-c0001ac19065",
+      "discipline": "geo",
+      "type": "news",
+      "title": "New, experimental high-tide flooding outlook predicts up to 6 months ahead",
+      "authors": "NOAA News",
+      "abstract": "New, experimental high-tide flooding outlook predicts up to 6 months ahead The oceanfront Marine Room restaurant being battered by large waves and high tides on November 26, 2026, in San Diego, California. (Image credit: Sean M. Haffey/Getty Images) Download Image December 21, 2026 Research Weather tides and currents flooding forecasts 0 Off",
+      "date": "2026-12-21",
+      "year": 2026,
+      "journal": "NOAA News",
+      "source": "NOAA News",
+      "sourceApi": "RSS",
+      "url": "https://www.noaa.gov/stories/new-experimental-noaa-high-tide-flooding-outlook-predicts-up-to-6-months-ahead-ext",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "flooding",
+        "experimental",
+        "high-tide",
+        "outlook",
+        "predicts",
+        "months",
+        "ahead",
+        "tides"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-27T13:05:43.667155+00:00"
+    },
+    {
+      "id": "rss-41c46ba2397e",
+      "discipline": "geo",
+      "type": "news",
+      "title": "Holiday week weather: Strong winter storm to bring arctic blast, travel troubles",
+      "authors": "NOAA News",
+      "abstract": "Holiday week weather: Strong winter storm to bring arctic blast, travel troubles A car drives along a road during a winter storm on January 21, 2025, in Tallahassee, Florida (Image credit: M. Rodriguez/Getty Images) December 22, 2026 Weather this week will likely bring major holiday hassles to many Americans trying to get to their destinations — whether traveling by road, rail or air. A powerful winter storm will barrel through the Central U.S., bringing a wild temperature swing as well as a threat for both snow and severe weather. Here’s a Christmas week forecast summary from NOAA’s Weather Prediction Center : Wednesday, Dec. 23: Potent winter storm brings treacherous travel A large and very powerful winter storm will push through the central U.S. midweek, bringing wide-ranging weather threats from dangerous cold to heavy snow and severe thunderstorms. The heavy snow threat will stre...",
+      "date": "2026-12-21",
+      "year": 2026,
+      "journal": "NOAA News",
+      "source": "NOAA News",
+      "sourceApi": "RSS",
+      "url": "https://www.noaa.gov/news/holiday-week-weather-strong-winter-storm-to-bring-arctic-blast-travel-troubles",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "weather",
+        "winter",
+        "storm",
+        "week",
+        "will",
+        "holiday",
+        "bring",
+        "travel"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-27T13:05:43.667729+00:00"
     },
     {
       "id": "rss-a15fd7fa7acd",
@@ -1124,7 +1188,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.508805+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.492230+00:00"
     },
     {
       "id": "openalex-f458c1a85b64",
@@ -1156,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.767211+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.085484+00:00"
     },
     {
       "id": "rss-b0f6398c8ae9",
@@ -1188,7 +1252,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.508913+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.492366+00:00"
     },
     {
       "id": "openalex-7d507d4dcb2f",
@@ -1216,11 +1280,11 @@ window.LIVE_FEED_DATA = {
         "Advanced Software Engineering Methodologies"
       ],
       "readTime": "1 min",
-      "citedBy": 410,
+      "citedBy": 411,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.768316+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.086858+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -1252,7 +1316,103 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.734983+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.837918+00:00"
+    },
+    {
+      "id": "rss-cb4a75ce97ee",
+      "discipline": "geo",
+      "type": "news",
+      "title": "Dive into the most loved marine content from 2026",
+      "authors": "NOAA News",
+      "abstract": "Dive into the most loved marine content from 2026 Sea lions swim underwater. Credit: NOAA Fisheries/David Huff (Image credit: NOAA Fisheries/David Huff) Download Image December 15, 2026 0 Off",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "NOAA News",
+      "source": "NOAA News",
+      "sourceApi": "RSS",
+      "url": "https://www.noaa.gov/stories/making-splash-2026s-most-popular-ocean-stories-videos-and-posts-ext",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "dive",
+        "most",
+        "loved",
+        "marine",
+        "content",
+        "credit",
+        "noaa",
+        "fisheries"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-27T13:05:43.667905+00:00"
+    },
+    {
+      "id": "rss-3ba4d3d6f899",
+      "discipline": "geo",
+      "type": "news",
+      "title": "Festive fisheries holiday cards",
+      "authors": "NOAA News",
+      "abstract": "Festive fisheries holiday cards (Image credit: NOAA Fisheries) Download Image December 15, 2026 0 Off",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "NOAA News",
+      "source": "NOAA News",
+      "sourceApi": "RSS",
+      "url": "https://www.noaa.gov/stories/shell-ebrate-holidays-with-festive-fisheries-cards-ext",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "fisheries",
+        "festive",
+        "holiday",
+        "cards",
+        "image",
+        "credit",
+        "noaa",
+        "download"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-27T13:05:43.668030+00:00"
+    },
+    {
+      "id": "rss-cd07239d90af",
+      "discipline": "geo",
+      "type": "news",
+      "title": "NOAA academic partnership program honors the legacy of Congressman José E. Serrano",
+      "authors": "NOAA News",
+      "abstract": "NOAA academic partnership program honors the legacy of Congressman José E. Serrano The university campuses of the four lead Cooperative Science Center institutions. Clockwise from the top left: University of Maryland Eastern Shore, City College of the City University of New York, Florida A&M University, Howard University. (Image credit: Courtesy of the Cooperative Science Centers) Download Image December 15, 2026 Congressman José E. Serrano passed away on December 14, 2026. He was 83 years old. Congressman Serrano devoted his career in local, state, and federal politics to supporting education, economic prosperity, and environmental restoration. In 2019, after announcing his intention to retire, Congress renamed NOAA’s Educational Partnership Program with Minority Serving Institutions in his honor, citing his support for increasing participation in the sciences. The José E. Serrano Ed...",
+      "date": "2026-12-15",
+      "year": 2026,
+      "journal": "NOAA News",
+      "source": "NOAA News",
+      "sourceApi": "RSS",
+      "url": "https://www.noaa.gov/office-education/epp-msi/news/noaa-academic-partnership-program-honors-legacy-of-congressman-jos-e-serrano",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "serrano",
+        "university",
+        "congressman",
+        "noaa",
+        "partnership",
+        "program",
+        "academic",
+        "honors"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-27T13:05:43.668394+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -1284,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.733787+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.836352+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1316,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.509018+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.492501+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1348,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.509111+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.492619+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1380,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.509221+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.492771+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1412,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.509317+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.492891+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1444,7 +1604,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.509417+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.493015+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1476,7 +1636,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.509512+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.493134+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1508,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.509608+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.493251+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1540,7 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:21.509703+00:00"
+      "_retrievedAt": "2026-12-27T13:05:43.493375+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1572,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.734346+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.837087+00:00"
     },
     {
       "id": "openalex-be654df9b090",
@@ -1604,7 +1764,103 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:16.571165+00:00"
+      "_retrievedAt": "2026-12-27T13:05:36.640856+00:00"
+    },
+    {
+      "id": "rss-279aa5b81267",
+      "discipline": "geo",
+      "type": "news",
+      "title": "Join us for #CoralsWeek 2026",
+      "authors": "NOAA News",
+      "abstract": "Join us for #CoralsWeek 2026 Embrace the beauty and importance of coral reef ecosystems A group of parrotfish swim over a healthy coral reef at Wake Atoll in the western Pacific Ocean. (Image credit: NOAA Pacific Islands Fisheries Science Center) Download Image December 4, 2026 Ocean & Coasts Corals Week coral coral reefs 0 Off",
+      "date": "2026-12-04",
+      "year": 2026,
+      "journal": "NOAA News",
+      "source": "NOAA News",
+      "sourceApi": "RSS",
+      "url": "https://www.noaa.gov/news/join-us-for-coralsweek-2026-ext",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "coral",
+        "join",
+        "coralsweek",
+        "reef",
+        "pacific",
+        "ocean",
+        "image",
+        "embrace"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-27T13:05:43.668610+00:00"
+    },
+    {
+      "id": "rss-44aeedfd1d61",
+      "discipline": "geo",
+      "type": "news",
+      "title": "10 unusual sights captured by NOAA’s GOES-R satellites",
+      "authors": "NOAA News",
+      "abstract": "10 unusual sights captured by NOAA’s GOES-R satellites GOES-17 image of the moon rising over the northeast edge of Earth on March 6, 2020 (Image credit: NOAA/CIRA) Download Image December 4, 2026 Satellites satellite images geostationary satellite (GOES) 0 Off",
+      "date": "2026-12-04",
+      "year": 2026,
+      "journal": "NOAA News",
+      "source": "NOAA News",
+      "sourceApi": "RSS",
+      "url": "https://www.noaa.gov/news/10-unusual-sights-captured-by-noaas-goes-r-series-satellites-ext",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "noaa",
+        "satellites",
+        "image",
+        "unusual",
+        "sights",
+        "captured",
+        "goes-r",
+        "satellite"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-27T13:05:43.668824+00:00"
+    },
+    {
+      "id": "rss-c185f0abc4b4",
+      "discipline": "geo",
+      "type": "news",
+      "title": "As El Nino menaces, NOAA debuts ocean forecast for northeast Pacific",
+      "authors": "NOAA News",
+      "abstract": "As El Nino menaces, NOAA debuts ocean forecast for northeast Pacific Marine heatwaves can drive up strandings of sea lions by disrupting their prey, increasing harmful algal blooms, and driving up strandings and mortality. (Image credit: NOAA Monterey Bay National Marine Sanctuary) Download Image December 4, 2026 Research Ocean & Coasts El Nino, La Nina, ENSO Pacific Ocean forecasts 0 Off",
+      "date": "2026-12-04",
+      "year": 2026,
+      "journal": "NOAA News",
+      "source": "NOAA News",
+      "sourceApi": "RSS",
+      "url": "https://www.noaa.gov/news/as-el-nino-menaces-noaa-debuts-ocean-forecast-for-northeast-pacific-ext",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "ocean",
+        "nino",
+        "noaa",
+        "pacific",
+        "menaces",
+        "debuts",
+        "forecast",
+        "northeast"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-27T13:05:43.669013+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1636,7 +1892,71 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.405124+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.319624+00:00"
+    },
+    {
+      "id": "rss-66972f9c556c",
+      "discipline": "geo",
+      "type": "news",
+      "title": "NOAA advances the future of fire detection",
+      "authors": "NOAA News",
+      "abstract": "NOAA advances the future of fire detection Next-Generation Fire System strengthens wildfire monitoring and forecasting December 3, 2026 A firefighter sprays water on a burning home after the Norte Fire moved through the area on October 16, 2026 in San Juan Capistrano, California. At the time, the Norte Fire had burned nearly 500 acres and destroyed multiple structures in a matter of hours, as high winds had pushed it into neighborhoods. (Image credit: Justin Sullivan/Getty Images) Download Image After several years of successful development and testing, NOAA's Next Generation Fire System (NGFS) is now being used 24 hours a day, 7 days a week to more rapidly detect wildfires. This transition from research to operations ensures the continued delivery of cutting-edge satellite products for the early detection and near-continuous tracking and monitoring of wildfires. Using NOAA’s cloud co...",
+      "date": "2026-12-02",
+      "year": 2026,
+      "journal": "NOAA News",
+      "source": "NOAA News",
+      "sourceApi": "RSS",
+      "url": "https://www.noaa.gov/news-release/noaa-advances-future-of-fire-detection",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "fire",
+        "noaa",
+        "detection",
+        "advances",
+        "future",
+        "system",
+        "monitoring",
+        "after"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-27T13:05:43.669477+00:00"
+    },
+    {
+      "id": "rss-f201ba31898f",
+      "discipline": "geo",
+      "type": "news",
+      "title": "Test NOAA News Item",
+      "authors": "NOAA News",
+      "abstract": "Test NOAA News Item Subtitle - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque sit amet diam porta rhoncus. Suspendisse a rutrum quam, et semper odio. Nam elit ipsum, lacinia non sodales fringilla, sodales in leo. Download Image December 2, 2026 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque sit amet diam porta rhoncus. Suspendisse a rutrum quam, et semper odio. Nam elit ipsum, lacinia non sodales fringil...",
+      "date": "2026-12-02",
+      "year": 2026,
+      "journal": "NOAA News",
+      "source": "NOAA News",
+      "sourceApi": "RSS",
+      "url": "https://www.noaa.gov/news/test-noaa-news-item",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "ipsum",
+        "amet",
+        "elit",
+        "diam",
+        "odio",
+        "tincidunt",
+        "fringilla",
+        "sodales"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-27T13:05:43.669747+00:00"
     },
     {
       "id": "openalex-3cbd583f93c5",
@@ -1668,7 +1988,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.406532+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.321418+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -1700,7 +2020,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:16.569751+00:00"
+      "_retrievedAt": "2026-12-27T13:05:36.639070+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -1732,7 +2052,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.405574+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.320209+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -1760,11 +2080,11 @@ window.LIVE_FEED_DATA = {
         "Information and Cyber Security"
       ],
       "readTime": "2 min",
-      "citedBy": 657,
+      "citedBy": 660,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.766998+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.085217+00:00"
     },
     {
       "id": "openalex-b62e88c6db99",
@@ -1792,11 +2112,11 @@ window.LIVE_FEED_DATA = {
         "Genetics, Bioinformatics, and Biomedical Research"
       ],
       "readTime": "1 min",
-      "citedBy": 52,
+      "citedBy": 53,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.732644+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.834932+00:00"
     },
     {
       "id": "openalex-c26e7cdc853b",
@@ -1828,7 +2148,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.734555+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.837366+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -1860,7 +2180,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.734789+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.837662+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -1892,7 +2212,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.733977+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.836587+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -1924,7 +2244,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.405378+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.319961+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -1956,7 +2276,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.768130+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.086614+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -1988,7 +2308,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.734165+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.836845+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2016,11 +2336,11 @@ window.LIVE_FEED_DATA = {
         "Explainable Artificial Intelligence (XAI)"
       ],
       "readTime": "1 min",
-      "citedBy": 365,
+      "citedBy": 367,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.768962+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.087644+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2052,7 +2372,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.733105+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.835486+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2080,11 +2400,11 @@ window.LIVE_FEED_DATA = {
         "Human auditory perception and evaluation"
       ],
       "readTime": "1 min",
-      "citedBy": 23,
+      "citedBy": 24,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:16.570664+00:00"
+      "_retrievedAt": "2026-12-27T13:05:36.639985+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2116,7 +2436,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:16.571356+00:00"
+      "_retrievedAt": "2026-12-27T13:05:36.641104+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2148,7 +2468,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.405791+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.320473+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2180,7 +2500,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:16.569550+00:00"
+      "_retrievedAt": "2026-12-27T13:05:36.638775+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2212,7 +2532,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.406018+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.320760+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2240,11 +2560,11 @@ window.LIVE_FEED_DATA = {
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 1304,
+      "citedBy": 1305,
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.766395+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.084445+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2276,7 +2596,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.403681+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.317768+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2308,7 +2628,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:16.572054+00:00"
+      "_retrievedAt": "2026-12-27T13:05:36.641962+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2340,7 +2660,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.404841+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.319269+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2372,7 +2692,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.766660+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.084796+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2404,7 +2724,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.767446+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.085790+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2436,7 +2756,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.767921+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.086358+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2464,11 +2784,11 @@ window.LIVE_FEED_DATA = {
         "Ethics and Social Impacts of AI"
       ],
       "readTime": "1 min",
-      "citedBy": 380,
+      "citedBy": 381,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.768535+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.087133+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2500,7 +2820,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.768748+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.087396+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2528,11 +2848,11 @@ window.LIVE_FEED_DATA = {
         "Neural Networks and Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 344,
+      "citedBy": 345,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.769153+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.087926+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2564,7 +2884,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.769364+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.088198+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2596,7 +2916,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.733349+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.835807+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2628,7 +2948,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.403043+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.316964+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2660,7 +2980,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.403493+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.317507+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -2692,7 +3012,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.732379+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.834576+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -2724,14 +3044,14 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:16.568881+00:00"
+      "_retrievedAt": "2026-12-27T13:05:36.637920+00:00"
     },
     {
       "id": "openalex-1ebcb56d41d3",
       "discipline": "clinical",
       "type": "paper",
       "title": "Performance of a multi-cancer early detection test in the randomized controlled NHS-Galleri trial",
-      "authors": "Richard D Neal, Saoirse Olivia Dolly, Peter W.M. Johnson, Helen Jones, Sir Harpal Kumar, Lennard Y. W. Lee",
+      "authors": "Richard David Neal, Saoirse Olivia Dolly, Peter W.M. Johnson, Helen Jones, Sir Harpal Kumar, Lennard Y. W. Lee",
       "abstract": "The NHS-Galleri trial was a randomized controlled trial evaluating a multi-cancer early detection (MCED) test added to usual care. We reported elsewhere that the primary endpoint of a reduction in the incidence of stage III/IV cancer diagnoses in the intervention arm versus control arm was not met. Here we report prespecified secondary test performance endpoints among evaluable intervention arm participants across three annual screening rounds. These analyses were descriptive; there was no hypothesis testing. Participants aged 50-77 years (N = 142,250) were randomized 1:1 into intervention (MCED) or control arms. Intervention arm participants with positive MCED results were referred to National Health Service (NHS) standard-of-care pathways for diagnostic workup, with referrals informed by the predicted cancer signal origin (CSO). Positive test results were returned for 722 of 70,325...",
       "date": "2026-09-22",
       "year": 2026,
@@ -2756,7 +3076,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:16.570268+00:00"
+      "_retrievedAt": "2026-12-27T13:05:36.639704+00:00"
     },
     {
       "id": "openalex-bb495dcdfd86",
@@ -2788,7 +3108,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:16.570928+00:00"
+      "_retrievedAt": "2026-12-27T13:05:36.640543+00:00"
     },
     {
       "id": "openalex-3dd652be759c",
@@ -2820,7 +3140,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:16.571597+00:00"
+      "_retrievedAt": "2026-12-27T13:05:36.641385+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -2852,7 +3172,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.733596+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.836132+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -2884,7 +3204,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:16.569368+00:00"
+      "_retrievedAt": "2026-12-27T13:05:36.638526+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -2916,7 +3236,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.403927+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.318056+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -2948,7 +3268,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.732150+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.834297+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -2980,7 +3300,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.403273+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.317253+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3012,7 +3332,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.406308+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.321135+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3044,7 +3364,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.404314+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.318531+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3076,7 +3396,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:16.570452+00:00"
+      "_retrievedAt": "2026-12-27T13:05:36.640223+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3108,7 +3428,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.732868+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.835196+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3140,7 +3460,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:16.571859+00:00"
+      "_retrievedAt": "2026-12-27T13:05:36.641699+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3172,7 +3492,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.767698+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.086112+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3204,7 +3524,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:17.404550+00:00"
+      "_retrievedAt": "2026-12-27T13:05:37.318847+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3236,7 +3556,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.769519+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.088396+00:00"
     },
     {
       "id": "openalex-ee7054085a86",
@@ -3268,7 +3588,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:14.769722+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.088656+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3300,7 +3620,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:15.731875+00:00"
+      "_retrievedAt": "2026-12-27T13:05:35.833972+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3332,7 +3652,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:16.570027+00:00"
+      "_retrievedAt": "2026-12-27T13:05:36.639397+00:00"
     },
     {
       "id": "openalex-be864332263f",
@@ -3364,7 +3684,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-27T05:37:16.569179+00:00"
+      "_retrievedAt": "2026-12-27T13:05:36.638291+00:00"
     }
   ]
 };
