@@ -1,11 +1,267 @@
 {
-  "generatedAt": "2026-12-29T14:56:08.948393+00:00",
+  "generatedAt": "2026-12-29T23:30:28.128315+00:00",
   "total": 115,
   "sources": [
     "RSS",
     "OpenAlex"
   ],
   "papers": [
+    {
+      "id": "rss-990b286384f8",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Still tired after 10 hours of sleep? Here's what could be behind it",
+      "authors": "Medical Xpress",
+      "abstract": "Your eyes close and your mind shuts down the second your head hits the pillow, but you wake up 10 hours later still feeling tired. Many people complain about sleeping too little, but some struggle with the opposite problem: oversleeping.",
+      "date": "2026-12-29",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-hours.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "your",
+        "still",
+        "tired",
+        "hours",
+        "after",
+        "sleep",
+        "here",
+        "what"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-29T23:30:27.361979+00:00"
+    },
+    {
+      "id": "rss-3239fd276d87",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Women aren't 'small men,' and people come in all sizes. So why does medicine use a 70kg male 'reference body'?",
+      "authors": "Medical Xpress",
+      "abstract": "Scientists often use \"reference bodies\" to estimate things like medication doses, nutritional requirements and safe levels of radiation exposure. The problem is, the reference person is a 70kg (154-pound) white man. And what began as a mathematical reference point gradually shaped assumptions about what counted as \"normal\" and then as \"healthy\" or \"ideal.\" So how did we get here, and what does this mean for everyone else?",
+      "date": "2026-12-29",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-women-small-men-people-sizes.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "reference",
+        "what",
+        "does",
+        "women",
+        "aren",
+        "small",
+        "people",
+        "come"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-29T23:30:27.362161+00:00"
+    },
+    {
+      "id": "rss-66eebeb783c5",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Brain proteins provide new clues about alcohol use disorder",
+      "authors": "Medical Xpress",
+      "abstract": "In people with alcohol use disorder, there are differences in how certain proteins are distributed within brain cells. This is shown by a study in which researchers at Karolinska Institutet, Lund University, and Columbia University mapped thousands of proteins in the brain.",
+      "date": "2026-12-29",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "brain",
+        "proteins",
+        "alcohol",
+        "disorder",
+        "university",
+        "provide",
+        "clues",
+        "about"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-29T23:30:27.362286+00:00"
+    },
+    {
+      "id": "rss-d09685162d33",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "A chemistry shortcut toward personalized mRNA cancer vaccines",
+      "authors": "Medical Xpress",
+      "abstract": "Nagoya University researchers have developed a way to produce and purify mRNA within one week without using DNA templates. An mRNA vaccine for colon cancer made using this technique slowed down tumor growth in mice. The findings have been published in the Journal of the American Chemical Society.",
+      "date": "2026-12-29",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-chemistry-shortcut-personalized-mrna-cancer.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "mrna",
+        "cancer",
+        "have",
+        "chemistry",
+        "shortcut",
+        "toward",
+        "personalized",
+        "vaccines"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-29T23:30:27.362410+00:00"
+    },
+    {
+      "id": "rss-c83415df2300",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Blood stem cell discovery offers new insights into childhood blood diseases",
+      "authors": "Medical Xpress",
+      "abstract": "Some of the most devastating childhood blood diseases begin before a child is even born. Now, researchers at the University of California San Diego and Rady Children's Hospital San Diego have uncovered fundamental differences in the biology of developing blood stem cells that could help explain why these cells are particularly vulnerable to disease.",
+      "date": "2026-12-29",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-blood-stem-cell-discovery-insights.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "blood",
+        "stem",
+        "childhood",
+        "diseases",
+        "diego",
+        "cells",
+        "cell",
+        "discovery"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-29T23:30:27.362540+00:00"
+    },
+    {
+      "id": "rss-8d33255d1a18",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Age-related macular degeneration linked with broader changes in immunity",
+      "authors": "Medical Xpress",
+      "abstract": "Researchers at Trinity College Dublin have shown that age-related macular degeneration, or AMD, can be linked with broader processes of aging in the immune system. AMD is the most common cause of central vision loss in people over the age of 50.",
+      "date": "2026-12-29",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-age-macular-degeneration-linked-broader.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "age-related",
+        "macular",
+        "degeneration",
+        "linked",
+        "broader",
+        "changes",
+        "immunity",
+        "researchers"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-29T23:30:27.362656+00:00"
+    },
+    {
+      "id": "rss-c5ad892a34ae",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Researchers teach AI to link brain structure and activity, improving depression classification",
+      "authors": "Medical Xpress",
+      "abstract": "Depression is a complex mental health condition associated with differences in brain structure and communication between brain regions. These patterns vary considerably among individuals, making consistent brain-based patterns difficult to identify. While clinical assessments remain essential, AI and neuroimaging offer opportunities to investigate this biological diversity.",
+      "date": "2026-12-29",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-ai-link-brain-depression-classification.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "brain",
+        "structure",
+        "depression",
+        "patterns",
+        "researchers",
+        "teach",
+        "link",
+        "activity"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-29T23:30:27.362782+00:00"
+    },
+    {
+      "id": "rss-34fb7b9e16f8",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "10 unusual ways to die in early modern London—and what they reveal about how people explained death",
+      "authors": "Medical Xpress",
+      "abstract": "If we want to understand the lives of people in the past, sometimes it helps to look at the ways they died. The Bills of Mortality were records of deaths in London produced from the early 16th century to the mid-19th century.",
+      "date": "2026-12-29",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-unusual-ways-die-early-modern.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "ways",
+        "early",
+        "london",
+        "they",
+        "people",
+        "century",
+        "unusual",
+        "modern"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-29T23:30:27.362916+00:00"
+    },
     {
       "id": "rss-b1e79f3a21f4",
       "discipline": "clinical",
@@ -36,7 +292,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.522908+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.363040+00:00"
     },
     {
       "id": "rss-52c28e3c2cf3",
@@ -68,7 +324,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.523183+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.363168+00:00"
     },
     {
       "id": "rss-c797a22b259d",
@@ -100,7 +356,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.523462+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.363301+00:00"
     },
     {
       "id": "rss-be15d4ffc0b9",
@@ -132,7 +388,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.523768+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.363426+00:00"
     },
     {
       "id": "rss-283e2c903ae9",
@@ -164,7 +420,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.524075+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.363565+00:00"
     },
     {
       "id": "rss-e7e877288d44",
@@ -196,263 +452,167 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.524356+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.363692+00:00"
     },
     {
-      "id": "rss-bf6d88164c5c",
-      "discipline": "clinical",
+      "id": "rss-09dbdc4e4608",
+      "discipline": "cs",
       "type": "news",
-      "title": "Study identifies new strategy to overcome treatment resistance in breast cancer",
-      "authors": "Medical Xpress",
-      "abstract": "Researchers at The University of Texas MD Anderson Cancer Center have discovered how some hormone receptor (HR)-positive breast cancers keep growing after becoming resistant to standard treatment, and they uncovered two gene signatures that may help identify patients most likely to benefit from a new treatment strategy that showed promise in preclinical models.",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "authors": "TechCrunch AI",
+      "abstract": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
       "date": "2026-12-29",
       "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-strategy-treatment-resistance-breast-cancer.html",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "treatment",
-        "strategy",
-        "breast",
-        "cancer",
-        "that",
-        "identifies",
-        "overcome",
-        "resistance"
+        "pestered",
+        "published",
+        "favorite",
+        "scoops",
+        "below",
+        "list",
+        "some",
+        "favorites"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.524629+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.439267+00:00"
     },
     {
-      "id": "rss-a8fd8422fc9c",
-      "discipline": "clinical",
+      "id": "rss-c5c3b187b0b9",
+      "discipline": "cs",
       "type": "news",
-      "title": "What we know (and don't know) about the neurobiological origins of autism",
-      "authors": "Medical Xpress",
-      "abstract": "The brain is not built solely from instructions set out in our genes. Its development depends on many interrelated things, including when those genes are activated, how cells get their energy and how neurons and immune cells communicate with one another.",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "authors": "TechCrunch AI",
+      "abstract": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "date": "2026-12-29",
       "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-dont-neurobiological-autism.html",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "know",
-        "genes",
-        "cells",
-        "what",
-        "about",
-        "neurobiological",
-        "origins",
-        "autism"
+        "xpeng",
+        "humanoid",
+        "more",
+        "than",
+        "business",
+        "says",
+        "robots",
+        "could"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.524872+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.439399+00:00"
     },
     {
-      "id": "rss-7a45ec596d8c",
-      "discipline": "clinical",
+      "id": "rss-980945ab9574",
+      "discipline": "cs",
       "type": "news",
-      "title": "Shoulder arthritis is often found on X-rays even in adults without pain",
-      "authors": "Medical Xpress",
-      "abstract": "A population-based study found that radiographic glenohumeral osteoarthritis, or shoulder arthritis found on X-rays, is common among middle-aged and older adults, but most adults with the condition do not have shoulder pain. Researchers found that 85% of shoulders with radiographic evidence of osteoarthritis had no current symptoms, suggesting that age-related changes seen on imaging may not necessarily be the cause of shoulder pain. The study is published in Annals of Internal Medicine.",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "authors": "TechCrunch AI",
+      "abstract": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
       "date": "2026-12-29",
       "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-shoulder-arthritis-rays-adults-pain.html",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "shoulder",
-        "found",
-        "adults",
-        "pain",
-        "that",
-        "arthritis",
-        "x-rays",
-        "radiographic"
+        "nvidia",
+        "biggest",
+        "startup",
+        "bets",
+        "since",
+        "labs",
+        "robots",
+        "over"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.525147+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.439486+00:00"
     },
     {
-      "id": "rss-7ce4afaa33a0",
-      "discipline": "clinical",
+      "id": "rss-de051521d7d3",
+      "discipline": "cs",
       "type": "news",
-      "title": "Insulin resistance accelerates during the transition into menopause, new study shows",
-      "authors": "Medical Xpress",
-      "abstract": "Doctors have long known that insulin resistance, a precursor to developing type 2 diabetes, amps up in midlife. A new study led by physician researchers at UCLA Health has found for the first time that the increase actually accelerates during a woman's menopause transition.",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "authors": "TechCrunch AI",
+      "abstract": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
       "date": "2026-12-29",
       "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-insulin-resistance-transition-menopause.html",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "insulin",
-        "resistance",
-        "accelerates",
-        "during",
-        "transition",
-        "menopause",
-        "that",
-        "shows"
+        "cheaper",
+        "investors",
+        "will",
+        "pricier",
+        "build",
+        "founders",
+        "predict",
+        "intelligence"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.525384+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.439581+00:00"
     },
     {
-      "id": "rss-0d66d993c092",
-      "discipline": "clinical",
+      "id": "rss-9ca6211363d7",
+      "discipline": "geo",
       "type": "news",
-      "title": "Preclinical study explores a drug target for obesity-related atrial fibrillation",
-      "authors": "Medical Xpress",
-      "abstract": "Obesity is a known risk factor for atrial fibrillation (AFib), a common type of heart arrhythmia that can lead to stroke or heart failure if left untreated. However, there are no drugs that target the pathways through which obesity impacts AFib risk.",
+      "title": "OUT OF THIS WORLD: NOAA's most stunning satellite images of 2026",
+      "authors": "NOAA News",
+      "abstract": "OUT OF THIS WORLD: NOAA's most stunning satellite images of 2026 A photo collage of some of NOAA’s most stunning satellite images from 2026. (Image credit: NOAA Satellites) Download Image December 29, 2026 Satellites space satellite images satellites 0 Off",
       "date": "2026-12-29",
       "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
+      "journal": "NOAA News",
+      "source": "NOAA News",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-preclinical-explores-drug-obesity-atrial.html",
+      "url": "https://www.noaa.gov/stories/noaas-most-stunning-satellite-images-of-2026-ext",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
-        "target",
-        "atrial",
-        "fibrillation",
-        "obesity",
-        "risk",
-        "afib",
-        "heart",
-        "that"
+        "noaa",
+        "satellite",
+        "images",
+        "most",
+        "stunning",
+        "satellites",
+        "this",
+        "world"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.525629+00:00"
-    },
-    {
-      "id": "rss-9311b3af073b",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "AI measures fat around the heart to uncover signs of cardiovascular risk",
-      "authors": "Medical Xpress",
-      "abstract": "Traditional methods of assessing cardiovascular disease risk don't always capture the full picture. Measuring the fat enveloping the heart and its arteries can offer another useful layer of insight into cardiometabolic health, but it's not yet a routine part of clinical workflows. There are a few reasons for this, including the time and expertise it takes to quantify cardiac fat manually and the limitations of existing automated tools.",
-      "date": "2026-12-29",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-ai-fat-heart-uncover-cardiovascular.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "heart",
-        "cardiovascular",
-        "risk",
-        "measures",
-        "around",
-        "uncover",
-        "signs",
-        "traditional"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.525902+00:00"
-    },
-    {
-      "id": "rss-426653e3fe15",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Mouse brain map unveils connections between specialized circuits",
-      "authors": "Medical Xpress",
-      "abstract": "To fulfill its many functions, including the processing of sensory information, emotional responses, movement, perception and decision-making, the brain relies on many interconnected regions. Neuroscientists have long been trying to map the connections between different brain regions and understand how they contribute to different functions.",
-      "date": "2026-12-29",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-mouse-brain-unveils-specialized-circuits.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "brain",
-        "connections",
-        "many",
-        "functions",
-        "regions",
-        "different",
-        "mouse",
-        "unveils"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.526141+00:00"
-    },
-    {
-      "id": "rss-f638100d3e3f",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "New tool assesses older adults' protein intake",
-      "authors": "Medical Xpress",
-      "abstract": "As we age, our protein needs increase as muscle mass naturally decreases, posing a risk for loss of function and injury. A new tool developed by UConn researchers provides a convenient way to estimate whether older adults are getting enough protein in their diets before elective joint replacement surgery.",
-      "date": "2026-12-29",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-tool-older-adults-protein-intake.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "protein",
-        "tool",
-        "older",
-        "adults",
-        "assesses",
-        "intake",
-        "needs",
-        "increase"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.526378+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.778661+00:00"
     },
     {
       "id": "rss-7064ad2e6ff1",
@@ -484,7 +644,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.609651+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.439665+00:00"
     },
     {
       "id": "rss-763eaef72b1c",
@@ -516,7 +676,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.609892+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.439738+00:00"
     },
     {
       "id": "rss-ae2a9289bf07",
@@ -548,7 +708,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.610082+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.439815+00:00"
     },
     {
       "id": "rss-3273b9be0605",
@@ -580,7 +740,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.610276+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.439898+00:00"
     },
     {
       "id": "rss-847d61288330",
@@ -612,7 +772,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.610443+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.439970+00:00"
     },
     {
       "id": "rss-4e282e32231c",
@@ -644,7 +804,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.610659+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.440051+00:00"
     },
     {
       "id": "rss-8df752f8282d",
@@ -676,7 +836,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.610852+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.440153+00:00"
     },
     {
       "id": "rss-b3b4874329a6",
@@ -708,7 +868,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.611021+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.440254+00:00"
     },
     {
       "id": "rss-429339b11ae4",
@@ -740,7 +900,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.611201+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.440337+00:00"
     },
     {
       "id": "rss-8a749822d6a5",
@@ -772,71 +932,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.611377+00:00"
-    },
-    {
-      "id": "rss-080ad6cce1c5",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Why tech made us feel insane this year",
-      "authors": "TechCrunch AI",
-      "abstract": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "date": "2026-12-24",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "tech",
-        "year",
-        "made",
-        "feel",
-        "insane",
-        "this",
-        "eccentricities",
-        "industry"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.611527+00:00"
-    },
-    {
-      "id": "rss-63d09d3d1ccd",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "authors": "TechCrunch AI",
-      "abstract": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "date": "2026-12-24",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "things",
-        "their",
-        "popular",
-        "to-do",
-        "works",
-        "chatgpt",
-        "claude",
-        "users"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.611698+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.440418+00:00"
     },
     {
       "id": "rss-b7eccefe0063",
@@ -868,71 +964,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.655690+00:00"
-    },
-    {
-      "id": "rss-2305edc28e19",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "authors": "TechCrunch AI",
-      "abstract": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "date": "2026-12-23",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "altman",
-        "federal",
-        "proposes",
-        "agency",
-        "says",
-        "safety",
-        "requires",
-        "attention"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.611872+00:00"
-    },
-    {
-      "id": "rss-7345904f066a",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "authors": "TechCrunch AI",
-      "abstract": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "date": "2026-12-23",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "inside",
-        "anthropic",
-        "agents",
-        "humans",
-        "catch",
-        "show",
-        "first",
-        "publicly"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.612046+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.581906+00:00"
     },
     {
       "id": "rss-f2cfbcec9bc0",
@@ -964,7 +996,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.655876+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.582004+00:00"
     },
     {
       "id": "openalex-666a8e6f3aeb",
@@ -996,7 +1028,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.349070+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.592945+00:00"
     },
     {
       "id": "openalex-0c2092d51f84",
@@ -1028,7 +1060,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.908284+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.947285+00:00"
     },
     {
       "id": "rss-d8401627f28e",
@@ -1060,7 +1092,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.656037+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.582094+00:00"
     },
     {
       "id": "rss-6911046c35f9",
@@ -1092,7 +1124,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.656196+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.582170+00:00"
     },
     {
       "id": "rss-c0001ac19065",
@@ -1124,7 +1156,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.804749+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.778802+00:00"
     },
     {
       "id": "rss-41c46ba2397e",
@@ -1156,7 +1188,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.805511+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.779179+00:00"
     },
     {
       "id": "rss-a15fd7fa7acd",
@@ -1188,7 +1220,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.656374+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.582258+00:00"
     },
     {
       "id": "openalex-f458c1a85b64",
@@ -1220,7 +1252,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.047947+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.042894+00:00"
     },
     {
       "id": "rss-b0f6398c8ae9",
@@ -1252,7 +1284,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.656546+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.582339+00:00"
     },
     {
       "id": "openalex-7d507d4dcb2f",
@@ -1284,7 +1316,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.049606+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.043742+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -1316,7 +1348,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.348729+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.592798+00:00"
     },
     {
       "id": "rss-cb4a75ce97ee",
@@ -1348,7 +1380,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.805748+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.779278+00:00"
     },
     {
       "id": "rss-3ba4d3d6f899",
@@ -1380,7 +1412,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.805926+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.779356+00:00"
     },
     {
       "id": "rss-cd07239d90af",
@@ -1412,7 +1444,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.806365+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.779581+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -1444,7 +1476,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.346781+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.591821+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1476,7 +1508,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.656746+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.582424+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1508,7 +1540,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.656907+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.582499+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1540,7 +1572,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.657087+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.582586+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1572,7 +1604,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.657250+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.582661+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1604,7 +1636,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.657417+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.582739+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1636,7 +1668,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.657577+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.582814+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1668,7 +1700,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.657759+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.582888+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1700,7 +1732,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.658020+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.582966+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -1732,7 +1764,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.347676+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.592280+00:00"
     },
     {
       "id": "openalex-be654df9b090",
@@ -1764,7 +1796,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.600043+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.444179+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1796,7 +1828,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.806590+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.779689+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1828,7 +1860,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.806845+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.779803+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1860,7 +1892,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.807079+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.779915+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1892,7 +1924,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.909836+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.948099+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1924,39 +1956,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.807635+00:00"
-    },
-    {
-      "id": "rss-f201ba31898f",
-      "discipline": "geo",
-      "type": "news",
-      "title": "Test NOAA News Item",
-      "authors": "NOAA News",
-      "abstract": "Test NOAA News Item Subtitle - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque sit amet diam porta rhoncus. Suspendisse a rutrum quam, et semper odio. Nam elit ipsum, lacinia non sodales fringilla, sodales in leo. Download Image December 2, 2026 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam non leo eu diam feugiat pellentesque. In non nisl odio. In molestie faucibus velit, vel tempor justo convallis quis. Nulla imperdiet nisi sed mattis tincidunt. Nunc viverra tincidunt mi vulputate fringilla. Aliquam facilisis neque sit amet diam porta rhoncus. Suspendisse a rutrum quam, et semper odio. Nam elit ipsum, lacinia non sodales fringil...",
-      "date": "2026-12-02",
-      "year": 2026,
-      "journal": "NOAA News",
-      "source": "NOAA News",
-      "sourceApi": "RSS",
-      "url": "https://www.noaa.gov/news/test-noaa-news-item",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "ipsum",
-        "amet",
-        "elit",
-        "diam",
-        "odio",
-        "tincidunt",
-        "fringilla",
-        "sodales"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:08.807960+00:00"
+      "_retrievedAt": "2026-12-29T23:30:27.780263+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -1988,7 +1988,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.597927+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.443020+00:00"
     },
     {
       "id": "openalex-b11d43e8145b",
@@ -2020,7 +2020,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.601511+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.444930+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -2052,7 +2052,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.910534+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.948469+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -2084,7 +2084,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.047599+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.042726+00:00"
     },
     {
       "id": "openalex-b62e88c6db99",
@@ -2116,7 +2116,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.345009+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.590917+00:00"
     },
     {
       "id": "openalex-c26e7cdc853b",
@@ -2148,7 +2148,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.348031+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.592456+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -2180,7 +2180,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.348399+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.592642+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -2212,7 +2212,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.347077+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.591968+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -2244,7 +2244,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.910228+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.948308+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2276,7 +2276,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.049023+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.043453+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2308,7 +2308,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.347368+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.592126+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2340,7 +2340,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.050645+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.044255+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2372,7 +2372,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.345704+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.591285+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2404,7 +2404,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.599005+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.443622+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2436,7 +2436,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.600339+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.444333+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2468,7 +2468,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.910872+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.948637+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2500,7 +2500,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.597603+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.442859+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2532,7 +2532,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.911211+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.948815+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2564,7 +2564,7 @@
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.046744+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.042252+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2596,7 +2596,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.907635+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.946936+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2628,7 +2628,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.601371+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.444860+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2660,7 +2660,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.909381+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.947863+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2692,7 +2692,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.047120+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.042460+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2724,7 +2724,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.048298+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.043089+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2756,7 +2756,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.049323+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.043599+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2788,7 +2788,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.049976+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.043915+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2820,7 +2820,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.050317+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.044096+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2852,7 +2852,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.050952+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.044407+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2884,7 +2884,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.051290+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.044578+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2916,7 +2916,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.346077+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.591478+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2948,7 +2948,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.906665+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.946436+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -2980,7 +2980,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.907337+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.946791+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -3012,7 +3012,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.344573+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.590700+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -3044,7 +3044,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.597034+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.442559+00:00"
     },
     {
       "id": "openalex-1ebcb56d41d3",
@@ -3076,7 +3076,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.598278+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.443242+00:00"
     },
     {
       "id": "openalex-bb495dcdfd86",
@@ -3108,7 +3108,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.599679+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.443968+00:00"
     },
     {
       "id": "openalex-3dd652be759c",
@@ -3140,7 +3140,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.600691+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.444512+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -3172,7 +3172,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.346482+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.591681+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -3204,7 +3204,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.597326+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.442714+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -3236,7 +3236,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.907995+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.947136+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -3268,7 +3268,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.344195+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.590516+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3300,7 +3300,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.907023+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.946626+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3332,7 +3332,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.911668+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.949055+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3364,7 +3364,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.908569+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.947436+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3396,7 +3396,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.599285+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.443768+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3428,7 +3428,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.345332+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.591098+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3460,7 +3460,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.601076+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.444707+00:00"
     },
     {
       "id": "openalex-3d0d090d179c",
@@ -3492,7 +3492,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.912215+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.949359+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3524,7 +3524,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.048697+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.043289+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3556,7 +3556,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.908948+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.947628+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3588,7 +3588,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.051539+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.044704+00:00"
     },
     {
       "id": "openalex-ee7054085a86",
@@ -3620,7 +3620,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.051888+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.044872+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3652,7 +3652,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.343755+00:00"
+      "_retrievedAt": "2026-12-29T23:30:20.590299+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3684,7 +3684,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-29T14:56:03.598668+00:00"
+      "_retrievedAt": "2026-12-29T23:30:21.443448+00:00"
     }
   ]
 }
