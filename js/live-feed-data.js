@@ -1,5 +1,5 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-12-30T14:12:59.561418+00:00",
+  "generatedAt": "2026-12-30T23:34:18.925911+00:00",
   "total": 115,
   "sources": [
     "OpenAlex",
@@ -36,7 +36,167 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.196714+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.551137+00:00"
+    },
+    {
+      "id": "rss-bd47d6e07cfa",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "High-intensity exercise improves young adults' mood and helps reduce symptoms of depression",
+      "authors": "Medical Xpress",
+      "abstract": "High-intensity interval training has beneficial effects on mood. It reduces anger and hostility, anxiety, sadness, and symptoms of depression. Furthermore, this type of exercise, known as HIIT, can be combined with moderate alcohol consumption, although experts warn that drinking alcohol may have other negative health consequences.",
+      "date": "2026-12-30",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-high-intensity-young-adults-mood.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "high-intensity",
+        "exercise",
+        "mood",
+        "symptoms",
+        "depression",
+        "alcohol",
+        "improves",
+        "young"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-30T23:34:18.389814+00:00"
+    },
+    {
+      "id": "rss-02729ed7a236",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "New study could help bring therapeutic singing to more people living with Parkinson's disease",
+      "authors": "Medical Xpress",
+      "abstract": "On a chilly weekday afternoon, cheerful music drifts down the hallway of a church near the Iowa State University campus, where a group of singers has gathered to rehearse. Near the front of a cozy community room, Elizabeth Stegemoller sits at a piano, leading the group through a lineup of holiday favorites. But this is no ordinary choir rehearsal.",
+      "date": "2026-12-30",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-therapeutic-people-parkinson-disease.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "near",
+        "group",
+        "could",
+        "help",
+        "bring",
+        "therapeutic",
+        "singing",
+        "more"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-30T23:34:18.390002+00:00"
+    },
+    {
+      "id": "rss-8dce43f06c28",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Physical health-related quality of life linked to infection outcomes in patients undergoing hemodialysis",
+      "authors": "Medical Xpress",
+      "abstract": "The physical component summary (PCS) score of the Medical Outcomes Study Short Form 36 questionnaire predicts death from infection and subsequent death after hospitalization for infection among patients undergoing hemodialysis (HD), according to a study published in Kidney Medicine.",
+      "date": "2026-12-30",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-physical-health-quality-life-linked.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "infection",
+        "physical",
+        "outcomes",
+        "patients",
+        "undergoing",
+        "hemodialysis",
+        "death",
+        "health-related"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-30T23:34:18.390151+00:00"
+    },
+    {
+      "id": "rss-1bc47e55d26b",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Rare 'eye stroke' behind GLP-1 warning linked to common eye trait",
+      "authors": "Medical Xpress",
+      "abstract": "A common eye trait may help show who is more likely to have a rare type of sudden vision loss, a new study suggests. The trait is called a crowded optic disk. The disk sits at the front of the optic nerve that connects the eye to the brain, and in about 1 in 10 people, the nerve fibers there have less space than usual.",
+      "date": "2026-12-30",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-rare-eye-glp-linked-common.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "trait",
+        "rare",
+        "common",
+        "have",
+        "optic",
+        "disk",
+        "nerve",
+        "stroke"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-30T23:34:18.390325+00:00"
+    },
+    {
+      "id": "rss-e472132cca7f",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Don't let New Year's Eve become an unsafe celebration",
+      "authors": "Medical Xpress",
+      "abstract": "New Year's Eve marks the last burst of holiday fun, but it can be marred by an emergency room visit, experts warn. There are some easy steps people can take to keep their kids, families and friends safe through the New Year, experts at Johns Hopkins Children's Center in Baltimore say.",
+      "date": "2026-12-30",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-dont-year-eve-unsafe-celebration.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "year",
+        "experts",
+        "become",
+        "unsafe",
+        "celebration",
+        "marks",
+        "last",
+        "burst"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-30T23:34:18.390476+00:00"
     },
     {
       "id": "rss-1ec4df31fd39",
@@ -68,7 +228,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.046903+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.390635+00:00"
     },
     {
       "id": "rss-78e6a935948c",
@@ -100,7 +260,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.047085+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.390781+00:00"
     },
     {
       "id": "rss-5d19a5696816",
@@ -132,7 +292,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.047252+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.390935+00:00"
     },
     {
       "id": "rss-6beb2a085a4a",
@@ -164,7 +324,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.047417+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.391111+00:00"
     },
     {
       "id": "rss-398043947973",
@@ -196,7 +356,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.047566+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.391262+00:00"
     },
     {
       "id": "rss-d4caeca1edfa",
@@ -228,7 +388,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.047714+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.391425+00:00"
     },
     {
       "id": "rss-bef5f77dbd03",
@@ -260,7 +420,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.047847+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.391543+00:00"
     },
     {
       "id": "rss-0da1eca8650e",
@@ -292,7 +452,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.047962+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.391652+00:00"
     },
     {
       "id": "rss-af2fb074cffb",
@@ -324,167 +484,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.048103+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.391789+00:00"
     },
     {
-      "id": "rss-990b286384f8",
-      "discipline": "clinical",
+      "id": "rss-26db4b49216d",
+      "discipline": "cs",
       "type": "news",
-      "title": "Still tired after 10 hours of sleep? Here's what could be behind it",
-      "authors": "Medical Xpress",
-      "abstract": "Your eyes close and your mind shuts down the second your head hits the pillow, but you wake up 10 hours later still feeling tired. Many people complain about sleeping too little, but some struggle with the opposite problem: oversleeping.",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "authors": "TechCrunch AI",
+      "abstract": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
       "date": "2026-12-30",
       "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-hours.html",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
+        "pop-ups",
+        "away",
         "your",
-        "still",
-        "tired",
-        "hours",
-        "after",
-        "sleep",
+        "google",
+        "docs",
         "here",
-        "what"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.048241+00:00"
-    },
-    {
-      "id": "rss-3239fd276d87",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Women aren't 'small men,' and people come in all sizes. So why does medicine use a 70kg male 'reference body'?",
-      "authors": "Medical Xpress",
-      "abstract": "Scientists often use \"reference bodies\" to estimate things like medication doses, nutritional requirements and safe levels of radiation exposure. The problem is, the reference person is a 70kg (154-pound) white man. And what began as a mathematical reference point gradually shaped assumptions about what counted as \"normal\" and then as \"healthy\" or \"ideal.\" So how did we get here, and what does this mean for everyone else?",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-women-small-men-people-sizes.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "reference",
         "what",
-        "does",
-        "women",
-        "aren",
-        "small",
-        "people",
-        "come"
+        "need"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.048409+00:00"
-    },
-    {
-      "id": "rss-66eebeb783c5",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Brain proteins provide new clues about alcohol use disorder",
-      "authors": "Medical Xpress",
-      "abstract": "In people with alcohol use disorder, there are differences in how certain proteins are distributed within brain cells. This is shown by a study in which researchers at Karolinska Institutet, Lund University, and Columbia University mapped thousands of proteins in the brain.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-brain-proteins-clues-alcohol-disorder.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "brain",
-        "proteins",
-        "alcohol",
-        "disorder",
-        "university",
-        "provide",
-        "clues",
-        "about"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.048543+00:00"
-    },
-    {
-      "id": "rss-d09685162d33",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "A chemistry shortcut toward personalized mRNA cancer vaccines",
-      "authors": "Medical Xpress",
-      "abstract": "Nagoya University researchers have developed a way to produce and purify mRNA within one week without using DNA templates. An mRNA vaccine for colon cancer made using this technique slowed down tumor growth in mice. The findings have been published in the Journal of the American Chemical Society.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-chemistry-shortcut-personalized-mrna-cancer.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "mrna",
-        "cancer",
-        "have",
-        "chemistry",
-        "shortcut",
-        "toward",
-        "personalized",
-        "vaccines"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.048680+00:00"
-    },
-    {
-      "id": "rss-c83415df2300",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Blood stem cell discovery offers new insights into childhood blood diseases",
-      "authors": "Medical Xpress",
-      "abstract": "Some of the most devastating childhood blood diseases begin before a child is even born. Now, researchers at the University of California San Diego and Rady Children's Hospital San Diego have uncovered fundamental differences in the biology of developing blood stem cells that could help explain why these cells are particularly vulnerable to disease.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-blood-stem-cell-discovery-insights.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "blood",
-        "stem",
-        "childhood",
-        "diseases",
-        "diego",
-        "cells",
-        "cell",
-        "discovery"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.048840+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.428489+00:00"
     },
     {
       "id": "rss-b13020ccfdbb",
@@ -516,7 +548,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.088899+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.428621+00:00"
     },
     {
       "id": "openalex-4b9eb50a7ec7",
@@ -548,7 +580,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.286737+00:00"
+      "_retrievedAt": "2026-12-30T23:34:13.999592+00:00"
     },
     {
       "id": "rss-09dbdc4e4608",
@@ -580,7 +612,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.089031+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.428719+00:00"
     },
     {
       "id": "rss-c5c3b187b0b9",
@@ -612,7 +644,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.089149+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.428832+00:00"
     },
     {
       "id": "rss-980945ab9574",
@@ -644,7 +676,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.089265+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.428939+00:00"
     },
     {
       "id": "rss-de051521d7d3",
@@ -676,7 +708,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.089380+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.429043+00:00"
     },
     {
       "id": "rss-9ca6211363d7",
@@ -708,7 +740,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.386033+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.710151+00:00"
     },
     {
       "id": "rss-7064ad2e6ff1",
@@ -740,7 +772,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.089487+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.429143+00:00"
     },
     {
       "id": "rss-763eaef72b1c",
@@ -772,7 +804,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.089579+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.429231+00:00"
     },
     {
       "id": "rss-ae2a9289bf07",
@@ -804,7 +836,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.089676+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.429342+00:00"
     },
     {
       "id": "rss-3273b9be0605",
@@ -836,7 +868,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.089783+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.429458+00:00"
     },
     {
       "id": "rss-847d61288330",
@@ -868,7 +900,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.089897+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.429549+00:00"
     },
     {
       "id": "rss-4e282e32231c",
@@ -900,7 +932,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.090002+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.429651+00:00"
     },
     {
       "id": "rss-8df752f8282d",
@@ -932,7 +964,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.090104+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.429752+00:00"
     },
     {
       "id": "rss-b3b4874329a6",
@@ -964,39 +996,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.090198+00:00"
-    },
-    {
-      "id": "rss-429339b11ae4",
-      "discipline": "cs",
-      "type": "news",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "authors": "TechCrunch AI",
-      "abstract": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "date": "2026-12-25",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "pace-quitting",
-        "that",
-        "year",
-        "became",
-        "thing",
-        "forget",
-        "rage-quitting",
-        "researchers"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.090299+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.429846+00:00"
     },
     {
       "id": "rss-b7eccefe0063",
@@ -1028,7 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.150100+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.496848+00:00"
     },
     {
       "id": "rss-f2cfbcec9bc0",
@@ -1060,7 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.150208+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.496954+00:00"
     },
     {
       "id": "openalex-666a8e6f3aeb",
@@ -1092,7 +1092,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.197586+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.552003+00:00"
     },
     {
       "id": "openalex-0c2092d51f84",
@@ -1124,7 +1124,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.132732+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.861998+00:00"
     },
     {
       "id": "rss-d8401627f28e",
@@ -1156,7 +1156,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.150298+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.497046+00:00"
     },
     {
       "id": "rss-6911046c35f9",
@@ -1188,7 +1188,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.150392+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.497134+00:00"
     },
     {
       "id": "rss-c0001ac19065",
@@ -1220,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.386196+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.710339+00:00"
     },
     {
       "id": "rss-41c46ba2397e",
@@ -1252,7 +1252,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.386606+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.710759+00:00"
     },
     {
       "id": "rss-a15fd7fa7acd",
@@ -1284,7 +1284,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.150494+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.497234+00:00"
     },
     {
       "id": "openalex-f458c1a85b64",
@@ -1316,7 +1316,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.285508+00:00"
+      "_retrievedAt": "2026-12-30T23:34:13.998503+00:00"
     },
     {
       "id": "rss-b0f6398c8ae9",
@@ -1348,7 +1348,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.150593+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.497353+00:00"
     },
     {
       "id": "openalex-7d507d4dcb2f",
@@ -1380,7 +1380,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.286941+00:00"
+      "_retrievedAt": "2026-12-30T23:34:13.999765+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -1412,7 +1412,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.197396+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.551821+00:00"
     },
     {
       "id": "rss-cb4a75ce97ee",
@@ -1444,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.386732+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.710879+00:00"
     },
     {
       "id": "rss-3ba4d3d6f899",
@@ -1476,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.386845+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.710986+00:00"
     },
     {
       "id": "rss-cd07239d90af",
@@ -1508,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.387116+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.711270+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -1540,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.196160+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.550550+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1572,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.150692+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.497460+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1604,7 +1604,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.150781+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.497551+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1636,7 +1636,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.150906+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.497654+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1668,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.150997+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.497745+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1700,7 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.151090+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.497844+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1732,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.151180+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.497935+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1764,7 +1764,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.151267+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.498023+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1796,7 +1796,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.151361+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.498119+00:00"
     },
     {
       "id": "openalex-be654df9b090",
@@ -1828,7 +1828,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:26.773882+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.003973+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1860,7 +1860,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.387252+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.711427+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1892,7 +1892,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.387391+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.711571+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1924,7 +1924,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.387528+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.711720+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1956,7 +1956,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.133775+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.863015+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1988,7 +1988,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:59.387884+00:00"
+      "_retrievedAt": "2026-12-30T23:34:18.712076+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -2020,7 +2020,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:26.773128+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.003226+00:00"
     },
     {
       "id": "openalex-b11d43e8145b",
@@ -2052,7 +2052,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:26.775493+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.005573+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -2084,7 +2084,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.133998+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.863218+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -2116,7 +2116,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.285191+00:00"
+      "_retrievedAt": "2026-12-30T23:34:13.998273+00:00"
     },
     {
       "id": "openalex-b62e88c6db99",
@@ -2148,7 +2148,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.195026+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.549428+00:00"
     },
     {
       "id": "openalex-c26e7cdc853b",
@@ -2180,7 +2180,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.196943+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.551377+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -2212,7 +2212,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.197191+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.551618+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -2244,7 +2244,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.196342+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.550738+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -2276,7 +2276,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.134258+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.863491+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2308,7 +2308,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.286524+00:00"
+      "_retrievedAt": "2026-12-30T23:34:13.999381+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2340,7 +2340,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.196530+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.550930+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2372,7 +2372,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.287573+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.000374+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2404,7 +2404,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.195478+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.549873+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2436,7 +2436,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:26.774100+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.004188+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2468,7 +2468,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:26.774726+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.004818+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2500,7 +2500,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.134466+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.863700+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2532,7 +2532,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:26.772914+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.003011+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2564,7 +2564,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.134683+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.863921+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2596,7 +2596,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.284407+00:00"
+      "_retrievedAt": "2026-12-30T23:34:13.997712+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2628,7 +2628,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.132307+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.861579+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2660,7 +2660,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:26.775407+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.005486+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2692,7 +2692,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.133491+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.862727+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2724,7 +2724,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.284691+00:00"
+      "_retrievedAt": "2026-12-30T23:34:13.997957+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2756,7 +2756,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.285854+00:00"
+      "_retrievedAt": "2026-12-30T23:34:13.998731+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2788,7 +2788,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.286322+00:00"
+      "_retrievedAt": "2026-12-30T23:34:13.999165+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2820,7 +2820,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.287157+00:00"
+      "_retrievedAt": "2026-12-30T23:34:13.999964+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2852,7 +2852,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.287379+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.000172+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2884,7 +2884,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.287765+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.000566+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2916,7 +2916,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.287997+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.000772+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2948,7 +2948,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.195718+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.550110+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2980,7 +2980,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.131634+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.860925+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -3012,7 +3012,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.132123+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.861394+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -3044,7 +3044,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.194736+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.549146+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -3076,7 +3076,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:26.772521+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.002625+00:00"
     },
     {
       "id": "openalex-1ebcb56d41d3",
@@ -3108,7 +3108,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:26.773369+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.003479+00:00"
     },
     {
       "id": "openalex-bb495dcdfd86",
@@ -3140,7 +3140,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:26.774536+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.004628+00:00"
     },
     {
       "id": "openalex-3dd652be759c",
@@ -3172,7 +3172,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:26.774968+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.005037+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -3204,7 +3204,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.195984+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.550374+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -3236,7 +3236,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:26.772711+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.002816+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -3268,7 +3268,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.132540+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.861811+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -3300,7 +3300,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.194512+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.548924+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3332,7 +3332,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.131910+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.861156+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3364,7 +3364,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.134995+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.864211+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3396,7 +3396,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.132942+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.862183+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3428,7 +3428,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:26.774286+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.004381+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3460,7 +3460,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.195241+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.549645+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3492,7 +3492,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:26.775214+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.005276+00:00"
     },
     {
       "id": "openalex-3d0d090d179c",
@@ -3524,7 +3524,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.135366+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.864592+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3556,7 +3556,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.286130+00:00"
+      "_retrievedAt": "2026-12-30T23:34:13.998966+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3588,7 +3588,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:29.133199+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.862435+00:00"
     },
     {
       "id": "openalex-518b9bf6cea9",
@@ -3620,7 +3620,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:23.288151+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.000925+00:00"
     },
     {
       "id": "openalex-d371db060c93",
@@ -3652,7 +3652,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:24.194250+00:00"
+      "_retrievedAt": "2026-12-30T23:34:14.548671+00:00"
     },
     {
       "id": "openalex-beb74fbd6dd4",
@@ -3684,7 +3684,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T14:12:26.773622+00:00"
+      "_retrievedAt": "2026-12-30T23:34:15.003734+00:00"
     }
   ]
 };
