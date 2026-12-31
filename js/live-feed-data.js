@@ -1,11 +1,459 @@
 window.LIVE_FEED_DATA = {
-  "generatedAt": "2026-12-30T23:34:18.925911+00:00",
+  "generatedAt": "2026-12-31T06:09:35.864420+00:00",
   "total": 115,
   "sources": [
-    "OpenAlex",
-    "RSS"
+    "RSS",
+    "OpenAlex"
   ],
   "papers": [
+    {
+      "id": "rss-ed9ef2d3eb26",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Adjuvant chemo use above 4-cm threshold does not improve survival in early-stage node-negative NSCLC",
+      "authors": "Medical Xpress",
+      "abstract": "For node-negative, surgically resected non-small cell lung cancer (NSCLC), an observed increase in use of adjuvant chemotherapy above the 4.0-cm threshold does not yield a meaningful survival difference, according to a study published in the Annals of Internal Medicine.",
+      "date": "2026-12-31",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-adjuvant-chemo-cm-threshold-survival.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "adjuvant",
+        "above",
+        "threshold",
+        "does",
+        "survival",
+        "node-negative",
+        "nsclc",
+        "chemo"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:35.394928+00:00"
+    },
+    {
+      "id": "rss-bd47d6e07cfa",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "High-intensity exercise improves young adults' mood and helps reduce symptoms of depression",
+      "authors": "Medical Xpress",
+      "abstract": "High-intensity interval training has beneficial effects on mood. It reduces anger and hostility, anxiety, sadness, and symptoms of depression. Furthermore, this type of exercise, known as HIIT, can be combined with moderate alcohol consumption, although experts warn that drinking alcohol may have other negative health consequences.",
+      "date": "2026-12-31",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-high-intensity-young-adults-mood.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "high-intensity",
+        "exercise",
+        "mood",
+        "symptoms",
+        "depression",
+        "alcohol",
+        "improves",
+        "young"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:35.395219+00:00"
+    },
+    {
+      "id": "rss-02729ed7a236",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "New study could help bring therapeutic singing to more people living with Parkinson's disease",
+      "authors": "Medical Xpress",
+      "abstract": "On a chilly weekday afternoon, cheerful music drifts down the hallway of a church near the Iowa State University campus, where a group of singers has gathered to rehearse. Near the front of a cozy community room, Elizabeth Stegemoller sits at a piano, leading the group through a lineup of holiday favorites. But this is no ordinary choir rehearsal.",
+      "date": "2026-12-31",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-therapeutic-people-parkinson-disease.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "near",
+        "group",
+        "could",
+        "help",
+        "bring",
+        "therapeutic",
+        "singing",
+        "more"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:35.395512+00:00"
+    },
+    {
+      "id": "rss-8dce43f06c28",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Physical health-related quality of life linked to infection outcomes in patients undergoing hemodialysis",
+      "authors": "Medical Xpress",
+      "abstract": "The physical component summary (PCS) score of the Medical Outcomes Study Short Form 36 questionnaire predicts death from infection and subsequent death after hospitalization for infection among patients undergoing hemodialysis (HD), according to a study published in Kidney Medicine.",
+      "date": "2026-12-31",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-physical-health-quality-life-linked.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "infection",
+        "physical",
+        "outcomes",
+        "patients",
+        "undergoing",
+        "hemodialysis",
+        "death",
+        "health-related"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:35.395761+00:00"
+    },
+    {
+      "id": "rss-1bc47e55d26b",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Rare 'eye stroke' behind GLP-1 warning linked to common eye trait",
+      "authors": "Medical Xpress",
+      "abstract": "A common eye trait may help show who is more likely to have a rare type of sudden vision loss, a new study suggests. The trait is called a crowded optic disk. The disk sits at the front of the optic nerve that connects the eye to the brain, and in about 1 in 10 people, the nerve fibers there have less space than usual.",
+      "date": "2026-12-31",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-rare-eye-glp-linked-common.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "trait",
+        "rare",
+        "common",
+        "have",
+        "optic",
+        "disk",
+        "nerve",
+        "stroke"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:35.396080+00:00"
+    },
+    {
+      "id": "rss-e472132cca7f",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Don't let New Year's Eve become an unsafe celebration",
+      "authors": "Medical Xpress",
+      "abstract": "New Year's Eve marks the last burst of holiday fun, but it can be marred by an emergency room visit, experts warn. There are some easy steps people can take to keep their kids, families and friends safe through the New Year, experts at Johns Hopkins Children's Center in Baltimore say.",
+      "date": "2026-12-31",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-dont-year-eve-unsafe-celebration.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "year",
+        "experts",
+        "become",
+        "unsafe",
+        "celebration",
+        "marks",
+        "last",
+        "burst"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:35.396334+00:00"
+    },
+    {
+      "id": "rss-1ec4df31fd39",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Doctors' phone habits reveal a more nuanced story about the effects of screen time",
+      "authors": "Medical Xpress",
+      "abstract": "A call from your best friend and a cute puppy video on social media can make your day, but an influencer's problematic take on something you care about can easily derail your mood for the entire day. This is the kind of power smartphone use has over our lives. Smartphone use has become a linchpin for social connections that are key to human mental health and well-being.",
+      "date": "2026-12-31",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-doctors-habits-reveal-nuanced-story.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "your",
+        "about",
+        "social",
+        "smartphone",
+        "doctors",
+        "phone",
+        "habits",
+        "reveal"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:35.396606+00:00"
+    },
+    {
+      "id": "rss-78e6a935948c",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Patients of high-performing endoscopists have lower colorectal cancer risk",
+      "authors": "Medical Xpress",
+      "abstract": "A retrospective cohort study found that patients whose colonoscopies were performed by endoscopists with higher adenoma detection rates (ADRs), a key measure of colonoscopy quality, were significantly less likely to develop colorectal cancer over the following decade than those treated by physicians with lower detection rates.",
+      "date": "2026-12-31",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-patients-high-endoscopists-colorectal-cancer.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "patients",
+        "endoscopists",
+        "lower",
+        "colorectal",
+        "cancer",
+        "were",
+        "detection",
+        "rates"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:35.396886+00:00"
+    },
+    {
+      "id": "rss-5d19a5696816",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Is AI good for our mental health, or is it making it worse?",
+      "authors": "Medical Xpress",
+      "abstract": "In July 2025, Zane Shamblin began a conversation with ChatGPT. He disclosed he was planning to end his life later that night and asked the chatbot to keep him company. Court documents allege the chatbot willingly played this role, affirmed Shamblin's decision to end his life, complimented him on his plan and reassured him he would be reunited with his childhood cat once he was dead.",
+      "date": "2026-12-31",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-ai-good-mental-health-worse.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "shamblin",
+        "life",
+        "chatbot",
+        "good",
+        "mental",
+        "health",
+        "making",
+        "worse"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:35.397161+00:00"
+    },
+    {
+      "id": "rss-6beb2a085a4a",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Waist circumference decreased among users of a weight management app",
+      "authors": "Medical Xpress",
+      "abstract": "Participants using the Onnikka weight management app in a University of Oulu study published in BMC Medicine lost weight, and some maintained their weight loss through the end of the 18-month follow-up. Weight changes varied widely from person to person, however. By the end of follow-up, participants' waist circumference was smaller on average than at the start of the study, and researchers also observed favorable long-term changes in blood pressure.",
+      "date": "2026-12-31",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-waist-circumference-decreased-users-weight.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "weight",
+        "waist",
+        "circumference",
+        "management",
+        "participants",
+        "follow-up",
+        "changes",
+        "person"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:35.397431+00:00"
+    },
+    {
+      "id": "rss-398043947973",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "New study highlights potential connection between hospital closures and medical debt",
+      "authors": "Medical Xpress",
+      "abstract": "Medical debt and access to medical care are two of the biggest challenges facing the American health care system today. A recent study from the University of Alabama at Birmingham School of Public Health suggests that hospital closures in Alabama may have contributed to an increase in medical debt.",
+      "date": "2026-12-31",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-highlights-potential-hospital-closures-medical.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "medical",
+        "debt",
+        "hospital",
+        "closures",
+        "care",
+        "health",
+        "alabama",
+        "highlights"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:35.397684+00:00"
+    },
+    {
+      "id": "rss-d4caeca1edfa",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Indigenous cultural practices shape new approach to heart health",
+      "authors": "Medical Xpress",
+      "abstract": "A University of Hawaiʻi at Mānoa researcher has co-led a study showing positive initial findings on how Indigenous languages, cultural teachings and mindfulness practices can help lower blood pressure and improve heart health in Indigenous communities.",
+      "date": "2026-12-31",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-indigenous-cultural-approach-heart-health.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "indigenous",
+        "cultural",
+        "practices",
+        "heart",
+        "health",
+        "shape",
+        "approach",
+        "university"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:35.397955+00:00"
+    },
+    {
+      "id": "rss-bef5f77dbd03",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Ask your doctor: How prescription drug ads took over the US airwaves",
+      "authors": "Medical Xpress",
+      "abstract": "The familiar rhythms are instantly recognizable to just about every American with a television or computer.",
+      "date": "2026-12-31",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-doctor-prescription-drug-ads-airwaves.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "your",
+        "doctor",
+        "prescription",
+        "drug",
+        "took",
+        "over",
+        "airwaves",
+        "familiar"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:35.398163+00:00"
+    },
+    {
+      "id": "rss-0da1eca8650e",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Measles surges toward 10,000 US cases",
+      "authors": "Medical Xpress",
+      "abstract": "Measles continues to surge in the United States, with cases now approaching 10,000 this year.",
+      "date": "2026-12-31",
+      "year": 2026,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-measles-surges-cases.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "measles",
+        "cases",
+        "surges",
+        "toward",
+        "continues",
+        "surge",
+        "united",
+        "states"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:35.398358+00:00"
+    },
     {
       "id": "openalex-e8155aa12ec4",
       "discipline": "bio",
@@ -36,455 +484,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.551137+00:00"
-    },
-    {
-      "id": "rss-bd47d6e07cfa",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "High-intensity exercise improves young adults' mood and helps reduce symptoms of depression",
-      "authors": "Medical Xpress",
-      "abstract": "High-intensity interval training has beneficial effects on mood. It reduces anger and hostility, anxiety, sadness, and symptoms of depression. Furthermore, this type of exercise, known as HIIT, can be combined with moderate alcohol consumption, although experts warn that drinking alcohol may have other negative health consequences.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-high-intensity-young-adults-mood.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "high-intensity",
-        "exercise",
-        "mood",
-        "symptoms",
-        "depression",
-        "alcohol",
-        "improves",
-        "young"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.389814+00:00"
-    },
-    {
-      "id": "rss-02729ed7a236",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "New study could help bring therapeutic singing to more people living with Parkinson's disease",
-      "authors": "Medical Xpress",
-      "abstract": "On a chilly weekday afternoon, cheerful music drifts down the hallway of a church near the Iowa State University campus, where a group of singers has gathered to rehearse. Near the front of a cozy community room, Elizabeth Stegemoller sits at a piano, leading the group through a lineup of holiday favorites. But this is no ordinary choir rehearsal.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-therapeutic-people-parkinson-disease.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "near",
-        "group",
-        "could",
-        "help",
-        "bring",
-        "therapeutic",
-        "singing",
-        "more"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.390002+00:00"
-    },
-    {
-      "id": "rss-8dce43f06c28",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Physical health-related quality of life linked to infection outcomes in patients undergoing hemodialysis",
-      "authors": "Medical Xpress",
-      "abstract": "The physical component summary (PCS) score of the Medical Outcomes Study Short Form 36 questionnaire predicts death from infection and subsequent death after hospitalization for infection among patients undergoing hemodialysis (HD), according to a study published in Kidney Medicine.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-physical-health-quality-life-linked.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "infection",
-        "physical",
-        "outcomes",
-        "patients",
-        "undergoing",
-        "hemodialysis",
-        "death",
-        "health-related"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.390151+00:00"
-    },
-    {
-      "id": "rss-1bc47e55d26b",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Rare 'eye stroke' behind GLP-1 warning linked to common eye trait",
-      "authors": "Medical Xpress",
-      "abstract": "A common eye trait may help show who is more likely to have a rare type of sudden vision loss, a new study suggests. The trait is called a crowded optic disk. The disk sits at the front of the optic nerve that connects the eye to the brain, and in about 1 in 10 people, the nerve fibers there have less space than usual.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-rare-eye-glp-linked-common.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "trait",
-        "rare",
-        "common",
-        "have",
-        "optic",
-        "disk",
-        "nerve",
-        "stroke"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.390325+00:00"
-    },
-    {
-      "id": "rss-e472132cca7f",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Don't let New Year's Eve become an unsafe celebration",
-      "authors": "Medical Xpress",
-      "abstract": "New Year's Eve marks the last burst of holiday fun, but it can be marred by an emergency room visit, experts warn. There are some easy steps people can take to keep their kids, families and friends safe through the New Year, experts at Johns Hopkins Children's Center in Baltimore say.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-dont-year-eve-unsafe-celebration.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "year",
-        "experts",
-        "become",
-        "unsafe",
-        "celebration",
-        "marks",
-        "last",
-        "burst"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.390476+00:00"
-    },
-    {
-      "id": "rss-1ec4df31fd39",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Doctors' phone habits reveal a more nuanced story about the effects of screen time",
-      "authors": "Medical Xpress",
-      "abstract": "A call from your best friend and a cute puppy video on social media can make your day, but an influencer's problematic take on something you care about can easily derail your mood for the entire day. This is the kind of power smartphone use has over our lives. Smartphone use has become a linchpin for social connections that are key to human mental health and well-being.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-doctors-habits-reveal-nuanced-story.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "your",
-        "about",
-        "social",
-        "smartphone",
-        "doctors",
-        "phone",
-        "habits",
-        "reveal"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.390635+00:00"
-    },
-    {
-      "id": "rss-78e6a935948c",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Patients of high-performing endoscopists have lower colorectal cancer risk",
-      "authors": "Medical Xpress",
-      "abstract": "A retrospective cohort study found that patients whose colonoscopies were performed by endoscopists with higher adenoma detection rates (ADRs), a key measure of colonoscopy quality, were significantly less likely to develop colorectal cancer over the following decade than those treated by physicians with lower detection rates.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-patients-high-endoscopists-colorectal-cancer.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "patients",
-        "endoscopists",
-        "lower",
-        "colorectal",
-        "cancer",
-        "were",
-        "detection",
-        "rates"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.390781+00:00"
-    },
-    {
-      "id": "rss-5d19a5696816",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Is AI good for our mental health, or is it making it worse?",
-      "authors": "Medical Xpress",
-      "abstract": "In July 2025, Zane Shamblin began a conversation with ChatGPT. He disclosed he was planning to end his life later that night and asked the chatbot to keep him company. Court documents allege the chatbot willingly played this role, affirmed Shamblin's decision to end his life, complimented him on his plan and reassured him he would be reunited with his childhood cat once he was dead.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-ai-good-mental-health-worse.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "shamblin",
-        "life",
-        "chatbot",
-        "good",
-        "mental",
-        "health",
-        "making",
-        "worse"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.390935+00:00"
-    },
-    {
-      "id": "rss-6beb2a085a4a",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Waist circumference decreased among users of a weight management app",
-      "authors": "Medical Xpress",
-      "abstract": "Participants using the Onnikka weight management app in a University of Oulu study published in BMC Medicine lost weight, and some maintained their weight loss through the end of the 18-month follow-up. Weight changes varied widely from person to person, however. By the end of follow-up, participants' waist circumference was smaller on average than at the start of the study, and researchers also observed favorable long-term changes in blood pressure.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-waist-circumference-decreased-users-weight.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "weight",
-        "waist",
-        "circumference",
-        "management",
-        "participants",
-        "follow-up",
-        "changes",
-        "person"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.391111+00:00"
-    },
-    {
-      "id": "rss-398043947973",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "New study highlights potential connection between hospital closures and medical debt",
-      "authors": "Medical Xpress",
-      "abstract": "Medical debt and access to medical care are two of the biggest challenges facing the American health care system today. A recent study from the University of Alabama at Birmingham School of Public Health suggests that hospital closures in Alabama may have contributed to an increase in medical debt.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-highlights-potential-hospital-closures-medical.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "medical",
-        "debt",
-        "hospital",
-        "closures",
-        "care",
-        "health",
-        "alabama",
-        "highlights"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.391262+00:00"
-    },
-    {
-      "id": "rss-d4caeca1edfa",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Indigenous cultural practices shape new approach to heart health",
-      "authors": "Medical Xpress",
-      "abstract": "A University of Hawaiʻi at Mānoa researcher has co-led a study showing positive initial findings on how Indigenous languages, cultural teachings and mindfulness practices can help lower blood pressure and improve heart health in Indigenous communities.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-indigenous-cultural-approach-heart-health.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "indigenous",
-        "cultural",
-        "practices",
-        "heart",
-        "health",
-        "shape",
-        "approach",
-        "university"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.391425+00:00"
-    },
-    {
-      "id": "rss-bef5f77dbd03",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Ask your doctor: How prescription drug ads took over the US airwaves",
-      "authors": "Medical Xpress",
-      "abstract": "The familiar rhythms are instantly recognizable to just about every American with a television or computer.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-doctor-prescription-drug-ads-airwaves.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "your",
-        "doctor",
-        "prescription",
-        "drug",
-        "took",
-        "over",
-        "airwaves",
-        "familiar"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.391543+00:00"
-    },
-    {
-      "id": "rss-0da1eca8650e",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Measles surges toward 10,000 US cases",
-      "authors": "Medical Xpress",
-      "abstract": "Measles continues to surge in the United States, with cases now approaching 10,000 this year.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-measles-surges-cases.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "measles",
-        "cases",
-        "surges",
-        "toward",
-        "continues",
-        "surge",
-        "united",
-        "states"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.391652+00:00"
-    },
-    {
-      "id": "rss-af2fb074cffb",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "RSV vaccine effectiveness wanes but still provides protection over 2 seasons",
-      "authors": "Medical Xpress",
-      "abstract": "Despite waning effectiveness with longer time since vaccination, respiratory syncytial virus (RSV) vaccination provides protection against RSV-associated emergency department encounters, hospitalization and critical illness across two RSV seasons, according to a study published online in the Annals of Internal Medicine.",
-      "date": "2026-12-30",
-      "year": 2026,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-rsv-vaccine-effectiveness-wanes-seasons.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "effectiveness",
-        "provides",
-        "protection",
-        "seasons",
-        "vaccination",
-        "vaccine",
-        "wanes",
-        "still"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.391789+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.798483+00:00"
     },
     {
       "id": "rss-26db4b49216d",
@@ -516,7 +516,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.428489+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.457718+00:00"
     },
     {
       "id": "rss-b13020ccfdbb",
@@ -548,7 +548,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.428621+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.457962+00:00"
     },
     {
       "id": "openalex-4b9eb50a7ec7",
@@ -580,7 +580,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:13.999592+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.501404+00:00"
     },
     {
       "id": "rss-09dbdc4e4608",
@@ -612,7 +612,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.428719+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.458131+00:00"
     },
     {
       "id": "rss-c5c3b187b0b9",
@@ -644,7 +644,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.428832+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.458324+00:00"
     },
     {
       "id": "rss-980945ab9574",
@@ -676,7 +676,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.428939+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.458502+00:00"
     },
     {
       "id": "rss-de051521d7d3",
@@ -708,7 +708,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.429043+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.458682+00:00"
     },
     {
       "id": "rss-9ca6211363d7",
@@ -740,7 +740,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.710151+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.720433+00:00"
     },
     {
       "id": "rss-7064ad2e6ff1",
@@ -772,7 +772,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.429143+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.458875+00:00"
     },
     {
       "id": "rss-763eaef72b1c",
@@ -804,7 +804,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.429231+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.459038+00:00"
     },
     {
       "id": "rss-ae2a9289bf07",
@@ -836,7 +836,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.429342+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.459205+00:00"
     },
     {
       "id": "rss-3273b9be0605",
@@ -868,7 +868,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.429458+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.459388+00:00"
     },
     {
       "id": "rss-847d61288330",
@@ -900,7 +900,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.429549+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.459547+00:00"
     },
     {
       "id": "rss-4e282e32231c",
@@ -932,7 +932,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.429651+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.459721+00:00"
     },
     {
       "id": "rss-8df752f8282d",
@@ -964,7 +964,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.429752+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.459910+00:00"
     },
     {
       "id": "rss-b3b4874329a6",
@@ -996,7 +996,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.429846+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.460080+00:00"
     },
     {
       "id": "rss-b7eccefe0063",
@@ -1028,7 +1028,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.496848+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.494980+00:00"
     },
     {
       "id": "rss-f2cfbcec9bc0",
@@ -1060,7 +1060,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.496954+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.495161+00:00"
     },
     {
       "id": "openalex-666a8e6f3aeb",
@@ -1092,7 +1092,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.552003+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.799764+00:00"
     },
     {
       "id": "openalex-0c2092d51f84",
@@ -1124,7 +1124,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.861998+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.273027+00:00"
     },
     {
       "id": "rss-d8401627f28e",
@@ -1156,7 +1156,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.497046+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.495321+00:00"
     },
     {
       "id": "rss-6911046c35f9",
@@ -1188,7 +1188,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.497134+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.495483+00:00"
     },
     {
       "id": "rss-c0001ac19065",
@@ -1220,7 +1220,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.710339+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.720687+00:00"
     },
     {
       "id": "rss-41c46ba2397e",
@@ -1252,7 +1252,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.710759+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.721335+00:00"
     },
     {
       "id": "rss-a15fd7fa7acd",
@@ -1284,7 +1284,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.497234+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.495659+00:00"
     },
     {
       "id": "openalex-f458c1a85b64",
@@ -1316,7 +1316,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:13.998503+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.499727+00:00"
     },
     {
       "id": "rss-b0f6398c8ae9",
@@ -1348,7 +1348,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.497353+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.495859+00:00"
     },
     {
       "id": "openalex-7d507d4dcb2f",
@@ -1380,7 +1380,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:13.999765+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.501678+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -1412,7 +1412,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.551821+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.799480+00:00"
     },
     {
       "id": "rss-cb4a75ce97ee",
@@ -1444,7 +1444,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.710879+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.721536+00:00"
     },
     {
       "id": "rss-3ba4d3d6f899",
@@ -1476,7 +1476,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.710986+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.721700+00:00"
     },
     {
       "id": "rss-cd07239d90af",
@@ -1508,7 +1508,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.711270+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.722138+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -1540,7 +1540,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.550550+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.797594+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1572,7 +1572,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.497460+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.496041+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1604,7 +1604,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.497551+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.496200+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1636,7 +1636,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.497654+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.496378+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1668,7 +1668,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.497745+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.496538+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1700,7 +1700,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.497844+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.496702+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1732,7 +1732,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.497935+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.496878+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1764,7 +1764,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.498023+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.497040+00:00"
     },
     {
       "id": "rss-07f61c2908e3",
@@ -1796,7 +1796,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.498119+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.497208+00:00"
     },
     {
       "id": "openalex-be654df9b090",
@@ -1828,7 +1828,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.003973+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.031790+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1860,7 +1860,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.711427+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.722361+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1892,7 +1892,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.711571+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.722591+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1924,7 +1924,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.711720+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.722822+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1956,7 +1956,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.863015+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.274589+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1988,7 +1988,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:18.712076+00:00"
+      "_retrievedAt": "2026-12-31T06:09:35.723376+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -2020,7 +2020,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.003226+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.031074+00:00"
     },
     {
       "id": "openalex-b11d43e8145b",
@@ -2052,7 +2052,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.005573+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.034270+00:00"
+    },
+    {
+      "id": "openalex-006d5aadaa68",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Recomendaciones para diagnóstico y tratamiento del cáncer de colon y recto en México",
+      "authors": "Laura Torrecillas-Torres, María G. Cervantes-Sánchez, Ignacio Adame-González, Leticia Bornstein-Quevedo, Germán Calderillo-Ruiz, Eduardo Cárdenas-Cárdenas",
+      "abstract": "ARTÍCULO ESPECIAL ResumenEl cáncer colorrectal (CCR) es la tercera causa mundial de muerte y afecta principalmente a mayores de 50 años, aunque en los últimos años se ha detectado un aumento de la incidencia en menores de esta edad. En el CCR es muy importante la prevención, la detección y tratamiento precoces con el fin de limitar su evolución. Los avances científicos y técnicos ocurridos en los últimos años han propiciado la elaboración de recomendaciones para el diagnóstico y tratamiento del CCR aplicables a la población mexicana y realizadas por un grupo de expertos mexicanos de todas las áreas implicadas en el cuidado de estos pacientes.A continuación, se presentan las recomendaciones del panel multidisciplinario mexicano de expertos en CCR.",
+      "date": "2026-11-25",
+      "year": 2026,
+      "journal": "Gaceta Mexicana de Oncología",
+      "source": "Gaceta Mexicana de Oncología",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.24875/j.gamo.m19000187",
+      "doi": "10.24875/j.gamo.m19000187",
+      "pdfUrl": "https://www.gamo-smeo.com/files/es/gamo_19_18_4_265-332.pdf",
+      "keywords": [
+        "Medicine",
+        "Colorectal Cancer Surgical Treatments",
+        "Colorectal Cancer Screening and Detection",
+        "Colorectal Cancer Treatments and Studies",
+        "recomendaciones",
+        "tratamiento",
+        "para",
+        "diagn"
+      ],
+      "readTime": "1 min",
+      "citedBy": 18,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:32.034524+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -2084,7 +2116,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.863218+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.274908+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -2116,7 +2148,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:13.998273+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.499413+00:00"
     },
     {
       "id": "openalex-b62e88c6db99",
@@ -2148,7 +2180,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.549428+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.795868+00:00"
     },
     {
       "id": "openalex-c26e7cdc853b",
@@ -2180,7 +2212,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.551377+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.798804+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -2212,7 +2244,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.551618+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.799171+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -2244,7 +2276,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.550738+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.797893+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -2276,7 +2308,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.863491+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.275307+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2308,7 +2340,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:13.999381+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.501081+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2340,7 +2372,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.550930+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.798192+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2372,7 +2404,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.000374+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.502662+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2404,7 +2436,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.549873+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.796543+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2436,7 +2468,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.004188+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.032136+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2468,7 +2500,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.004818+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.033103+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2500,7 +2532,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.863700+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.275622+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2532,7 +2564,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.003011+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.030749+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2564,7 +2596,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.863921+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.275975+00:00"
+    },
+    {
+      "id": "openalex-8df1dcdbdfd4",
+      "discipline": "bio",
+      "type": "paper",
+      "title": "Micronuclear ecDNA constrains tumor cell fitness and is associated with favorable patient survival",
+      "authors": "Lotte Brückner, Robin Xu, Jun Tang, Aditi Gnanasekar, Alexander Herrmann, Ivy Tsz-Lo Wong",
+      "abstract": "Extrachromosomal DNA (ecDNA) contributes to cancer genome instability by enabling high-copy oncogene amplification and genetic intratumoral heterogeneity. Micronuclei (MNs) are common in chromosomally unstable cancers, yet their role in ecDNA-driven tumors remains unclear. Here we investigate how ecDNA damage, mitotic segregation and MN formation are linked. We find that ecDNAs are a major source of MNs following their damage, particularly under replication stress. Replication stress promotes mitotic ecDNA clustering, asymmetric inheritance, mis-segregation into MNs and reduced transcriptional output. Single-MN sequencing reveals that multiple distinct ecDNA species coalesce within individual MNs. Cells inheriting ecDNA+ MNs display impaired proliferative capacity and are more likely to undergo cell death. In patients with MYCN-amplified neuroblastoma, higher frequencies of ecDNA+ MNs...",
+      "date": "2026-10-12",
+      "year": 2026,
+      "journal": "Nature Genetics",
+      "source": "Nature Genetics",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1038/s41588-026-02782-w",
+      "doi": "10.1038/s41588-026-02782-w",
+      "pdfUrl": "https://www.nature.com/articles/s41588-026-02782-w.pdf",
+      "keywords": [
+        "Biology",
+        "Cell",
+        "Internal medicine",
+        "Oncology",
+        "Cell survival",
+        "Genomic variations and chromosomal abnormalities",
+        "Microtubule and mitosis dynamics",
+        "DNA Repair Mechanisms"
+      ],
+      "readTime": "1 min",
+      "citedBy": 18,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:31.800060+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2596,7 +2660,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:13.997712+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.498565+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2628,7 +2692,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.861579+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.272380+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2660,7 +2724,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.005486+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.034130+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2692,7 +2756,39 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.862727+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.274162+00:00"
+    },
+    {
+      "id": "openalex-f5dc3633b103",
+      "discipline": "cs",
+      "type": "paper",
+      "title": "Mathematical discovery and exploration can be done at scale",
+      "authors": "Bogdan Georgiev, Javier Gómez-Serrano, Terence C. Tao, Adam Zsolt Wagner",
+      "abstract": "AlphaEvolve, introduced in A. Novikov et al. [\"AlphaEvolve: A coding agent for scientific and algorithmic discovery\" (Tech. Rep., Google DeepMind, 2025).], is a generic evolutionary coding agent that combines large language models (LLMs) with automated evaluation in a loop that proposes, tests, and refines algorithmic solutions. Here we showcase AlphaEvolve as a tool for autonomously discovering novel mathematical constructions and making progress on long-standing open problems. On 67 problems spanning mathematical analysis, combinatorics, geometry, and number theory, the system rediscovered the best known solutions in most cases and improved on them in several. In some instances, it also generalized results for finitely many input values into a formula valid for all inputs. Furthermore, we combine this methodology with Deep Think [Google DeepMind, Advanced Version of Gemini with Deep...",
+      "date": "2026-09-30",
+      "year": 2026,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "Proceedings of the National Academy of Sciences",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1073/pnas.2536158123",
+      "doi": "10.1073/pnas.2536158123",
+      "pdfUrl": "https://doi.org/10.1073/pnas.2536158123",
+      "keywords": [
+        "Computer science",
+        "Olympiad",
+        "Coding (social sciences)",
+        "Mathematical structure",
+        "Complement (music)",
+        "Evolutionary Algorithms and Applications",
+        "Artificial Intelligence Applications",
+        "Mathematics, Computing, and Information Processing"
+      ],
+      "readTime": "1 min",
+      "citedBy": 272,
+      "qualityScore": 84.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2026-12-31T06:09:31.503648+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2724,7 +2820,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:13.997957+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.498946+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2756,7 +2852,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:13.998731+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.500088+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2788,7 +2884,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:13.999165+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.500751+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -2820,7 +2916,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:13.999964+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.502028+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -2852,7 +2948,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.000172+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.502366+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -2884,7 +2980,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.000566+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.502987+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -2916,7 +3012,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.000772+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.503312+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -2948,7 +3044,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.550110+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.796923+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -2980,7 +3076,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.860925+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.271433+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -3012,7 +3108,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.861394+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.272103+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -3044,7 +3140,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.549146+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.795457+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -3076,7 +3172,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.002625+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.030174+00:00"
     },
     {
       "id": "openalex-1ebcb56d41d3",
@@ -3108,7 +3204,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.003479+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.031428+00:00"
     },
     {
       "id": "openalex-bb495dcdfd86",
@@ -3140,7 +3236,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.004628+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.032789+00:00"
     },
     {
       "id": "openalex-3dd652be759c",
@@ -3172,7 +3268,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.005037+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.033439+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -3204,7 +3300,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.550374+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.797322+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -3236,7 +3332,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.002816+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.030468+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -3268,7 +3364,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.861811+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.272720+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -3300,7 +3396,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.548924+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.795107+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3332,7 +3428,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.861156+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.271764+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3364,7 +3460,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.864211+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.276420+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3396,7 +3492,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.862183+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.273338+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3428,7 +3524,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.004381+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.032417+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3460,7 +3556,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.549645+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.796196+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3492,7 +3588,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.005276+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.033810+00:00"
     },
     {
       "id": "openalex-3d0d090d179c",
@@ -3524,7 +3620,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.864592+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.276981+00:00"
     },
     {
       "id": "openalex-7d5ef3fc71a6",
@@ -3556,7 +3652,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:13.998966+00:00"
+      "_retrievedAt": "2026-12-31T06:09:31.500473+00:00"
     },
     {
       "id": "openalex-11499c8e3175",
@@ -3588,103 +3684,7 @@ window.LIVE_FEED_DATA = {
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.862435+00:00"
-    },
-    {
-      "id": "openalex-518b9bf6cea9",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "PPI++: Efficient prediction-powered inference",
-      "authors": "Anastasios Nikolas Angelopoulos, John C. Duchi, Tijana Zrnic",
-      "abstract": "We present PPI++: a computationally lightweight methodology for estimation and inference based on a small labeled dataset and a typically much larger dataset of machine-learning predictions. The methods automatically adapt to the quality of available predictions, yielding easy-to-compute confidence sets—for parameters of any dimensionality—that always improve on classical intervals using only the labeled data. PPI++ builds on prediction-powered inference (PPI), which targets the same problem setting, improving its computational and statistical efficiency. Real and synthetic experiments demonstrate the benefits of the proposed adaptations.",
-      "date": "2026-09-01",
-      "year": 2026,
-      "journal": "The Annals of Applied Statistics",
-      "source": "The Annals of Applied Statistics",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1214/26-aoas2215",
-      "doi": "10.1214/26-aoas2215",
-      "pdfUrl": "https://arxiv.org/pdf/2311.01453",
-      "keywords": [
-        "Inference",
-        "Computer science",
-        "Curse of dimensionality",
-        "Machine learning",
-        "Artificial intelligence",
-        "Statistical Methods and Inference",
-        "Machine Learning and Data Classification",
-        "Probability and Statistical Research"
-      ],
-      "readTime": "1 min",
-      "citedBy": 309,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.000925+00:00"
-    },
-    {
-      "id": "openalex-d371db060c93",
-      "discipline": "bio",
-      "type": "paper",
-      "title": "Tahoe-100M: Mapping drug-induced molecular phenotypes at single-cell resolution",
-      "authors": "Jesse M. Zhang, Airol A. Ubas, Valentine Svensson, Nicole Thomas, Vishvak Subramanyam, Christopher Carpenter",
-      "abstract": "We present Tahoe-100M, a giga-scale single-cell perturbation atlas comprising 100 million transcriptomes from 50 diverse cancer cell lines treated with 1,100 drug-dose conditions. This parallel profiling of thousands of perturbations at single-cell resolution with minimal batch effects is enabled by the Mosaic platform, which multiplexes genetically distinct cell models into balanced \"cell villages.\" Beyond cataloging transcriptomic shifts, Tahoe-100M systematically quantifies cellular phenotypes, including proliferation, cytotoxicity, lineage-specific vulnerabilities, and cell-cycle changes. It captures population-level transcriptomic heterogeneity, characterizing whether drug responses drive cells toward divergent fates or convergent states. Pathway-based signatures define drug-induced expression programs, classify mechanisms of action, reveal off-target activities, and expose adapt...",
-      "date": "2026-09-01",
-      "year": 2026,
-      "journal": "Cell",
-      "source": "Cell",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1016/j.cell.2026.08.035",
-      "doi": "10.1016/j.cell.2026.08.035",
-      "pdfUrl": "https://doi.org/10.1016/j.cell.2026.08.035",
-      "keywords": [
-        "Biology",
-        "Resolution (logic)",
-        "Phenotype",
-        "Computational biology",
-        "Genetics",
-        "Single-cell and spatial transcriptomics",
-        "Gene Regulatory Network Analysis",
-        "Computational Drug Discovery Methods"
-      ],
-      "readTime": "1 min",
-      "citedBy": 254,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:14.548671+00:00"
-    },
-    {
-      "id": "openalex-beb74fbd6dd4",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Concerted changes in the pediatric single-cell intestinal ecosystem before and after anti-TNF blockade",
-      "authors": "Hengqi Betty Zheng, Benjamin A. Doran, Kyle Kimler, Alison Yu, Victor Tkachev, Veronika Niederlová",
-      "abstract": "Crohn's disease is an inflammatory bowel disease (IBD) commonly treated through anti-TNF blockade. However, most patients still relapse and inevitably progress. Comprehensive single-cell RNA-sequencing (scRNA-seq) atlases have largely sampled patients with established treatment-refractory IBD, limiting our understanding of which cell types, subsets, and states at diagnosis anticipate disease severity and response to treatment. Here, through combining clinical, flow cytometry, histology, and scRNA-seq methods, we profile diagnostic human biopsies from the terminal ileum of treatment-naive pediatric patients with Crohn's disease (pediCD; n = 14), matched repeat biopsies (pediCD-treated; n = 8) and from non-inflamed pediatric controls with functional gastrointestinal disorders (FGIDs; n = 13). To resolve and annotate epithelial, stromal, and immune cell states among the 201,883 baseline...",
-      "date": "2026-09-01",
-      "year": 2026,
-      "journal": "eLife",
-      "source": "eLife",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.7554/elife.91792.3",
-      "doi": "10.7554/elife.91792.3",
-      "pdfUrl": "https://elifesciences.org/download/aHR0cHM6Ly9jZG4uZWxpZmVzY2llbmNlcy5vcmcvYXJ0aWNsZXMvOTE3OTIvZWxpZmUtOTE3OTItdjEucGRmP2Nhbm9uaWNhbFVyaT1odHRwczovL2VsaWZlc2NpZW5jZXMub3JnL2FydGljbGVzLzkxNzky/elife-91792-v1.pdf?_hash=II34hMBTDNRTFE0vknwR88YH1aYn1wWZHHOBSIa37N0%3D",
-      "keywords": [
-        "Irritable bowel syndrome",
-        "Flow cytometry",
-        "Disease",
-        "Paneth cell",
-        "Cell",
-        "Inflammatory Bowel Disease",
-        "Single-cell and spatial transcriptomics",
-        "Gut microbiota and health"
-      ],
-      "readTime": "1 min",
-      "citedBy": 27,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2026-12-30T23:34:15.003734+00:00"
+      "_retrievedAt": "2026-12-31T06:09:32.273699+00:00"
     }
   ]
 };
