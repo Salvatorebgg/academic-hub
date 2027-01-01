@@ -1,11 +1,107 @@
 {
-  "generatedAt": "2027-01-01T06:44:12.983032+00:00",
+  "generatedAt": "2027-01-01T19:46:36.838886+00:00",
   "total": 116,
   "sources": [
     "RSS",
     "OpenAlex"
   ],
   "papers": [
+    {
+      "id": "rss-f8817c021be0",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Calcifications in body tissues driven by universal pathology",
+      "authors": "Medical Xpress",
+      "abstract": "The human kidney, heart and breast are very different organs and tissue types, but all suffer from disease-associated deposits of calcium minerals, from kidney stones to heart valve stiffening to breast lumps and cancers. Those calcifications all start to form the same way: with tiny, round droplets of amorphous calcium phosphate, researchers report in a new study that provides the first comprehensive look at the common pathways by which calcifications form across bodily tissues.",
+      "date": "2027-01-01",
+      "year": 2027,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-calcifications-body-tissues-driven-universal.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "calcifications",
+        "tissues",
+        "kidney",
+        "heart",
+        "breast",
+        "calcium",
+        "form",
+        "body"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2027-01-01T19:46:36.188904+00:00"
+    },
+    {
+      "id": "rss-614092e3fae4",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Timing is everything in new cancer vaccine design",
+      "authors": "Medical Xpress",
+      "abstract": "When it comes to training the immune system to fight cancer, slow and steady might win the race. By harnessing structural nanomedicine, Northwestern University scientists discovered that controlling where and how quickly immune cells process vaccine ingredients can generate more powerful cancer-fighting T cells.",
+      "date": "2027-01-01",
+      "year": 2027,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-cancer-vaccine.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "cancer",
+        "vaccine",
+        "immune",
+        "cells",
+        "timing",
+        "everything",
+        "design",
+        "when"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2027-01-01T19:46:36.189045+00:00"
+    },
+    {
+      "id": "rss-53e22b10139e",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "The molecular flexibility of 'good' cholesterol offers new clues about its function in familial hypercholesterolemia",
+      "authors": "Medical Xpress",
+      "abstract": "Having high blood levels of \"good\" cholesterol does not necessarily imply greater protection against cardiovascular disease. Just as important as the amount of cholesterol transported by high-density lipoproteins (HDL) is the ability of these particles to perform their biological functions.",
+      "date": "2027-01-01",
+      "year": 2027,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-molecular-flexibility-good-cholesterol-clues.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "cholesterol",
+        "good",
+        "molecular",
+        "flexibility",
+        "offers",
+        "clues",
+        "about",
+        "function"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2027-01-01T19:46:36.189167+00:00"
+    },
     {
       "id": "rss-a0d0553b4311",
       "discipline": "clinical",
@@ -36,7 +132,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.223590+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.189267+00:00"
     },
     {
       "id": "rss-b1720542e441",
@@ -68,7 +164,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.223836+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.189396+00:00"
     },
     {
       "id": "rss-6b45b2440199",
@@ -100,7 +196,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.224109+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.189532+00:00"
     },
     {
       "id": "rss-f2348b3eba6b",
@@ -132,7 +228,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.224295+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.189636+00:00"
     },
     {
       "id": "rss-66d0c6a01213",
@@ -164,7 +260,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.224485+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.189740+00:00"
     },
     {
       "id": "rss-5674e254a78c",
@@ -196,7 +292,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.224668+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.189849+00:00"
     },
     {
       "id": "rss-ed9ef2d3eb26",
@@ -228,7 +324,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.224853+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.189955+00:00"
     },
     {
       "id": "rss-bd47d6e07cfa",
@@ -260,7 +356,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.225064+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.190065+00:00"
     },
     {
       "id": "rss-02729ed7a236",
@@ -292,7 +388,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.225272+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.190181+00:00"
     },
     {
       "id": "rss-8dce43f06c28",
@@ -324,7 +420,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.225459+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.190285+00:00"
     },
     {
       "id": "rss-1bc47e55d26b",
@@ -356,103 +452,39 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.225655+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.190405+00:00"
     },
     {
-      "id": "rss-e472132cca7f",
-      "discipline": "clinical",
+      "id": "rss-11c46e78aa67",
+      "discipline": "cs",
       "type": "news",
-      "title": "Don't let New Year's Eve become an unsafe celebration",
-      "authors": "Medical Xpress",
-      "abstract": "New Year's Eve marks the last burst of holiday fun, but it can be marred by an emergency room visit, experts warn. There are some easy steps people can take to keep their kids, families and friends safe through the New Year, experts at Johns Hopkins Children's Center in Baltimore say.",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "authors": "TechCrunch AI",
+      "abstract": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
       "date": "2027-01-01",
       "year": 2027,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
+      "journal": "TechCrunch AI",
+      "source": "TechCrunch AI",
       "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-dont-year-eve-unsafe-celebration.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "year",
-        "experts",
-        "become",
-        "unsafe",
-        "celebration",
-        "marks",
-        "last",
-        "burst"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.225843+00:00"
-    },
-    {
-      "id": "rss-1ec4df31fd39",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Doctors' phone habits reveal a more nuanced story about the effects of screen time",
-      "authors": "Medical Xpress",
-      "abstract": "A call from your best friend and a cute puppy video on social media can make your day, but an influencer's problematic take on something you care about can easily derail your mood for the entire day. This is the kind of power smartphone use has over our lives. Smartphone use has become a linchpin for social connections that are key to human mental health and well-being.",
-      "date": "2027-01-01",
-      "year": 2027,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-doctors-habits-reveal-nuanced-story.html",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
       "doi": "",
       "pdfUrl": "",
       "keywords": [
         "your",
-        "about",
         "social",
-        "smartphone",
-        "doctors",
-        "phone",
-        "habits",
-        "reveal"
+        "media",
+        "feed",
+        "regain",
+        "control",
+        "sticking",
+        "quitting"
       ],
       "readTime": "1 min",
       "citedBy": 0,
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.226072+00:00"
-    },
-    {
-      "id": "rss-78e6a935948c",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Patients of high-performing endoscopists have lower colorectal cancer risk",
-      "authors": "Medical Xpress",
-      "abstract": "A retrospective cohort study found that patients whose colonoscopies were performed by endoscopists with higher adenoma detection rates (ADRs), a key measure of colonoscopy quality, were significantly less likely to develop colorectal cancer over the following decade than those treated by physicians with lower detection rates.",
-      "date": "2027-01-01",
-      "year": 2027,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-patients-high-endoscopists-colorectal-cancer.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "patients",
-        "endoscopists",
-        "lower",
-        "colorectal",
-        "cancer",
-        "were",
-        "detection",
-        "rates"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.226269+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.263910+00:00"
     },
     {
       "id": "rss-de9faf2d5e48",
@@ -484,7 +516,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.339622+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.264013+00:00"
     },
     {
       "id": "rss-914cd7353ec6",
@@ -516,7 +548,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.339817+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.264102+00:00"
     },
     {
       "id": "rss-34f2ccf9009e",
@@ -548,7 +580,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.507119+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.396203+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -580,7 +612,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.074073+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.257985+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -612,7 +644,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.075411+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.258920+00:00"
     },
     {
       "id": "rss-26db4b49216d",
@@ -644,7 +676,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.339937+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.264169+00:00"
     },
     {
       "id": "rss-b13020ccfdbb",
@@ -676,7 +708,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.340080+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.264241+00:00"
     },
     {
       "id": "openalex-4b9eb50a7ec7",
@@ -704,11 +736,11 @@
         "Environmental Impact and Sustainability"
       ],
       "readTime": "1 min",
-      "citedBy": 422,
+      "citedBy": 425,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.752491+00:00"
+      "_retrievedAt": "2027-01-01T19:46:30.767517+00:00"
     },
     {
       "id": "rss-09dbdc4e4608",
@@ -740,7 +772,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.340206+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.264312+00:00"
     },
     {
       "id": "rss-c5c3b187b0b9",
@@ -772,7 +804,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.340352+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.264407+00:00"
     },
     {
       "id": "rss-980945ab9574",
@@ -804,7 +836,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.340486+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.264484+00:00"
     },
     {
       "id": "rss-de051521d7d3",
@@ -836,7 +868,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.340632+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.264564+00:00"
     },
     {
       "id": "rss-9ca6211363d7",
@@ -868,7 +900,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.722032+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.599236+00:00"
     },
     {
       "id": "rss-7064ad2e6ff1",
@@ -900,7 +932,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.340781+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.264643+00:00"
     },
     {
       "id": "rss-763eaef72b1c",
@@ -932,7 +964,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.340902+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.264714+00:00"
     },
     {
       "id": "rss-ae2a9289bf07",
@@ -964,7 +996,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.341045+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.264788+00:00"
     },
     {
       "id": "rss-3273b9be0605",
@@ -996,7 +1028,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.341189+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.264868+00:00"
     },
     {
       "id": "rss-847d61288330",
@@ -1028,39 +1060,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.341311+00:00"
-    },
-    {
-      "id": "rss-4e282e32231c",
-      "discipline": "cs",
-      "type": "news",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "authors": "TechCrunch AI",
-      "abstract": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "date": "2026-12-27",
-      "year": 2026,
-      "journal": "TechCrunch AI",
-      "source": "TechCrunch AI",
-      "sourceApi": "RSS",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "ends",
-        "high",
-        "cyber",
-        "alert",
-        "asia-pacific",
-        "asia",
-        "suspected",
-        "ai-assisted"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.341443+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.264939+00:00"
     },
     {
       "id": "rss-b7eccefe0063",
@@ -1092,7 +1092,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.507265+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.396296+00:00"
     },
     {
       "id": "rss-f2cfbcec9bc0",
@@ -1124,7 +1124,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.507391+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.396385+00:00"
     },
     {
       "id": "openalex-666a8e6f3aeb",
@@ -1156,7 +1156,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.076219+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.259206+00:00"
     },
     {
       "id": "openalex-0c2092d51f84",
@@ -1188,7 +1188,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.942191+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.894247+00:00"
     },
     {
       "id": "rss-d8401627f28e",
@@ -1220,7 +1220,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.507506+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.396458+00:00"
     },
     {
       "id": "rss-6911046c35f9",
@@ -1252,7 +1252,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.507623+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.396532+00:00"
     },
     {
       "id": "rss-c0001ac19065",
@@ -1284,7 +1284,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.722255+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.599391+00:00"
     },
     {
       "id": "rss-41c46ba2397e",
@@ -1316,7 +1316,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.722813+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.599741+00:00"
     },
     {
       "id": "rss-a15fd7fa7acd",
@@ -1348,7 +1348,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.507757+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.396617+00:00"
     },
     {
       "id": "openalex-f458c1a85b64",
@@ -1376,11 +1376,11 @@
         "Machine Learning and Algorithms"
       ],
       "readTime": "1 min",
-      "citedBy": 640,
+      "citedBy": 642,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.751384+00:00"
+      "_retrievedAt": "2027-01-01T19:46:30.766871+00:00"
     },
     {
       "id": "rss-b0f6398c8ae9",
@@ -1412,7 +1412,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.507885+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.396695+00:00"
     },
     {
       "id": "openalex-7d507d4dcb2f",
@@ -1440,11 +1440,11 @@
         "Advanced Software Engineering Methodologies"
       ],
       "readTime": "1 min",
-      "citedBy": 417,
+      "citedBy": 418,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.752714+00:00"
+      "_retrievedAt": "2027-01-01T19:46:30.767653+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -1476,7 +1476,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.075973+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.259066+00:00"
     },
     {
       "id": "rss-cb4a75ce97ee",
@@ -1508,7 +1508,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.722988+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.599838+00:00"
     },
     {
       "id": "rss-3ba4d3d6f899",
@@ -1540,7 +1540,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.723123+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.599915+00:00"
     },
     {
       "id": "rss-cd07239d90af",
@@ -1572,7 +1572,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.723532+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.600140+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1604,7 +1604,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.508041+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.396774+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1636,7 +1636,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.508166+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.396844+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1668,7 +1668,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.508304+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.396923+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1700,7 +1700,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.508422+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.396993+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1732,7 +1732,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.508546+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.397066+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1764,7 +1764,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.508666+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.397137+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1796,7 +1796,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.508782+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.397206+00:00"
     },
     {
       "id": "openalex-be654df9b090",
@@ -1824,11 +1824,11 @@
         "Gene expression and cancer classification"
       ],
       "readTime": "1 min",
-      "citedBy": 27,
+      "citedBy": 30,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.573838+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.523899+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1860,7 +1860,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.723719+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.600251+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1892,7 +1892,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.723908+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.600375+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1924,7 +1924,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.724112+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.600488+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1956,7 +1956,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.943341+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.894873+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1988,7 +1988,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:12.724598+00:00"
+      "_retrievedAt": "2027-01-01T19:46:36.600781+00:00"
     },
     {
       "id": "openalex-3cbd583f93c5",
@@ -2020,7 +2020,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.946438+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.896297+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -2052,7 +2052,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.573167+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.524171+00:00"
     },
     {
       "id": "openalex-b11d43e8145b",
@@ -2084,7 +2084,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.575948+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.527134+00:00"
     },
     {
       "id": "openalex-006d5aadaa68",
@@ -2116,7 +2116,39 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.576185+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.527389+00:00"
+    },
+    {
+      "id": "openalex-66dccd8e1494",
+      "discipline": "clinical",
+      "type": "paper",
+      "title": "Frequency of pharmacogenomic variation and medication exposures among participants in the All of Us Research Program",
+      "authors": "Andrew Haddad, Aparna Radhakrishnan, Sean R. McGee, Joshua D. Smith, Jason H. Karnes, Eric Venner",
+      "abstract": "Pharmacogenomics promises improved outcomes through individualized prescribing. However, the lack of diversity in pharmacogenomics studies impedes clinical translation and the application of precision medicine across populations. We evaluated the frequencies of variants in 16 pharmacogenes (ABCG2, CACNA1S, CYP2D6, CYP2C Cluster, CYP2C19, CYP2C9, CYP3A5, CYP4F2, DPYD, G6PD, NUDT15, RYR1, SLCO1B1, TPMT, UGT1A1, and VKORC1) and predicted phenotypes and medication exposures using whole-genome sequencing and electronic health record data from nearly 100,000 All of Us Research Program participants. We report that 100% of participants carried at least one pharmacogenomic variant and nearly all (99.5%) had a predicted phenotype with prescribing recommendations. Clinical impact was high with 24.4% of participants having both an actionable phenotype for these pharmacogenes and a prior exposure...",
+      "date": "2026-11-11",
+      "year": 2026,
+      "journal": "Science Translational Medicine",
+      "source": "Science Translational Medicine",
+      "sourceApi": "OpenAlex",
+      "url": "https://doi.org/10.1126/scitranslmed.adt8040",
+      "doi": "10.1126/scitranslmed.adt8040",
+      "pdfUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13917150/pdf/nihms-2223063.pdf",
+      "keywords": [
+        "Pharmacogenomics",
+        "Variation (astronomy)",
+        "Medicine",
+        "Psychology",
+        "Pharmacology",
+        "Pharmacogenetics and Drug Metabolism",
+        "Genetic Associations and Epidemiology",
+        "Genomics and Rare Diseases"
+      ],
+      "readTime": "1 min",
+      "citedBy": 21,
+      "qualityScore": 80.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2027-01-01T19:46:31.526324+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -2148,7 +2180,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.943727+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.895025+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -2176,11 +2208,11 @@
         "Information and Cyber Security"
       ],
       "readTime": "2 min",
-      "citedBy": 667,
+      "citedBy": 671,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.751108+00:00"
+      "_retrievedAt": "2027-01-01T19:46:30.766712+00:00"
     },
     {
       "id": "openalex-b62e88c6db99",
@@ -2212,7 +2244,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.072551+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.257129+00:00"
     },
     {
       "id": "openalex-c26e7cdc853b",
@@ -2244,7 +2276,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.074598+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.258290+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -2276,7 +2308,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.075162+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.258778+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -2308,7 +2340,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.074314+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.258124+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -2340,7 +2372,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.944169+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.895221+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2368,11 +2400,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 447,
+      "citedBy": 448,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.752209+00:00"
+      "_retrievedAt": "2027-01-01T19:46:30.767353+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2404,7 +2436,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.074842+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.258443+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2436,7 +2468,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.753564+00:00"
+      "_retrievedAt": "2027-01-01T19:46:30.768120+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2468,7 +2500,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.073145+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.257480+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2500,7 +2532,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.574137+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.525142+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2528,11 +2560,11 @@
         "Anatomy and Medical Technology"
       ],
       "readTime": "1 min",
-      "citedBy": 22,
+      "citedBy": 23,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.574975+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.525722+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2564,7 +2596,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.944514+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.895446+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2596,7 +2628,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.572884+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.523566+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2628,71 +2660,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.944887+00:00"
-    },
-    {
-      "id": "openalex-e93dd4d183a9",
-      "discipline": "cs",
-      "type": "paper",
-      "title": "Beyond Efficiency: A Systematic Survey of Resource-Efficient Large Language Models",
-      "authors": "Guangji Bai, Zheng Chai, Ling Chen, Shiyu Wang, Jiaying Lu, Nan Zhang",
-      "abstract": "The burgeoning field of Large Language Models (LLMs), exemplified by sophisticated models like OpenAI’s ChatGPT, represents a significant advancement in artificial intelligence. These models, however, bring forth substantial challenges in high consumption of computational, memory, energy, and financial resources, especially in environments with limited resource capabilities. This survey aims to systematically address these challenges by reviewing a broad spectrum of techniques designed to enhance the resource efficiency of LLMs. We categorize methods based on their optimization focus—covering computational, memory, energy, financial, and network resources—and their applicability across various stages of an LLM’s lifecycle, including architecture design, pre-training, fine-tuning, and system design. Additionally, the survey introduces a nuanced categorization of resource efficiency tec...",
-      "date": "2026-10-12",
-      "year": 2026,
-      "journal": "ACM Computing Surveys",
-      "source": "ACM Computing Surveys",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1145/3845797",
-      "doi": "10.1145/3845797",
-      "pdfUrl": "https://doi.org/10.1145/3845797",
-      "keywords": [
-        "Computer science",
-        "Resource (disambiguation)",
-        "Categorization",
-        "Data science",
-        "Field (mathematics)",
-        "Topic Modeling",
-        "Advanced Neural Network Applications",
-        "Natural Language Processing Techniques"
-      ],
-      "readTime": "1 min",
-      "citedBy": 267,
-      "qualityScore": 84.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.754734+00:00"
-    },
-    {
-      "id": "openalex-8df1dcdbdfd4",
-      "discipline": "clinical",
-      "type": "paper",
-      "title": "Micronuclear ecDNA constrains tumor cell fitness and is associated with favorable patient survival",
-      "authors": "Lotte Brückner, Robin Xu, Jun Tang, Aditi Gnanasekar, Alexander Herrmann, Ivy Tsz-Lo Wong",
-      "abstract": "Extrachromosomal DNA (ecDNA) contributes to cancer genome instability by enabling high-copy oncogene amplification and genetic intratumoral heterogeneity. Micronuclei (MNs) are common in chromosomally unstable cancers, yet their role in ecDNA-driven tumors remains unclear. Here we investigate how ecDNA damage, mitotic segregation and MN formation are linked. We find that ecDNAs are a major source of MNs following their damage, particularly under replication stress. Replication stress promotes mitotic ecDNA clustering, asymmetric inheritance, mis-segregation into MNs and reduced transcriptional output. Single-MN sequencing reveals that multiple distinct ecDNA species coalesce within individual MNs. Cells inheriting ecDNA+ MNs display impaired proliferative capacity and are more likely to undergo cell death. In patients with MYCN-amplified neuroblastoma, higher frequencies of ecDNA+ MNs...",
-      "date": "2026-10-12",
-      "year": 2026,
-      "journal": "Nature Genetics",
-      "source": "Nature Genetics",
-      "sourceApi": "OpenAlex",
-      "url": "https://doi.org/10.1038/s41588-026-02782-w",
-      "doi": "10.1038/s41588-026-02782-w",
-      "pdfUrl": "https://www.nature.com/articles/s41588-026-02782-w.pdf",
-      "keywords": [
-        "Biology",
-        "Cell",
-        "Internal medicine",
-        "Oncology",
-        "Cell survival",
-        "Genomic variations and chromosomal abnormalities",
-        "Microtubule and mitosis dynamics",
-        "DNA Repair Mechanisms"
-      ],
-      "readTime": "1 min",
-      "citedBy": 18,
-      "qualityScore": 80.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.576426+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.895620+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2720,11 +2688,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 1324,
+      "citedBy": 1331,
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.750353+00:00"
+      "_retrievedAt": "2027-01-01T19:46:30.766246+00:00"
     },
     {
       "id": "openalex-1e21fd5c8bf0",
@@ -2752,11 +2720,11 @@
         "Bioinformatics and Genomic Networks"
       ],
       "readTime": "1 min",
-      "citedBy": 21,
+      "citedBy": 24,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.075695+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.258609+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2788,7 +2756,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.941622+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.893927+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2820,7 +2788,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.575833+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.526990+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2852,7 +2820,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.942809+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.894664+00:00"
     },
     {
       "id": "openalex-f5dc3633b103",
@@ -2880,11 +2848,11 @@
         "Mathematics, Computing, and Information Processing"
       ],
       "readTime": "1 min",
-      "citedBy": 272,
+      "citedBy": 275,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.754405+00:00"
+      "_retrievedAt": "2027-01-01T19:46:30.768617+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2912,11 +2880,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 919,
+      "citedBy": 925,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.750675+00:00"
+      "_retrievedAt": "2027-01-01T19:46:30.766465+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2944,11 +2912,11 @@
         "Software Engineering Research"
       ],
       "readTime": "1 min",
-      "citedBy": 612,
+      "citedBy": 613,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.751689+00:00"
+      "_retrievedAt": "2027-01-01T19:46:30.767040+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2976,11 +2944,11 @@
         "Topic Modeling"
       ],
       "readTime": "1 min",
-      "citedBy": 451,
+      "citedBy": 453,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.751934+00:00"
+      "_retrievedAt": "2027-01-01T19:46:30.767180+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -3008,11 +2976,11 @@
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 392,
+      "citedBy": 396,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.752991+00:00"
+      "_retrievedAt": "2027-01-01T19:46:30.767815+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -3040,11 +3008,11 @@
         "Ethics and Social Impacts of AI"
       ],
       "readTime": "1 min",
-      "citedBy": 387,
+      "citedBy": 388,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.753277+00:00"
+      "_retrievedAt": "2027-01-01T19:46:30.767975+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -3072,11 +3040,11 @@
         "Neural Networks and Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 357,
+      "citedBy": 364,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.753820+00:00"
+      "_retrievedAt": "2027-01-01T19:46:30.768265+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -3104,11 +3072,43 @@
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 311,
+      "citedBy": 314,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:06.754104+00:00"
+      "_retrievedAt": "2027-01-01T19:46:30.768443+00:00"
+    },
+    {
+      "id": "openalex-d74f8c648099",
+      "discipline": "cs",
+      "type": "paper",
+      "title": "The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models",
+      "authors": "Christina Lu, Jack Gallagher, Jonathan Michala, Kyle Fish, Jack Lindsey",
+      "abstract": "Large language models can represent a variety of personas but typically default to a helpful Assistant identity cultivated during post-training. We investigate the structure of the space of model personas by extracting activation directions corresponding to diverse character archetypes. Across several different models, we find that the leading component of this persona space is an \"Assistant Axis,\" which captures the extent to which a model is operating in its default Assistant mode. Steering towards the Assistant direction reinforces helpful and harmless behavior; steering away increases the model's tendency to identify as other entities. Moreover, steering away with more extreme values often induces a mystical, theatrical speaking style. We find this axis is also present in pre-trained models, where it primarily promotes helpful human archetypes like consultants and coaches and inhi...",
+      "date": "2026-09-29",
+      "year": 2026,
+      "journal": "International Conference on Machine Learning",
+      "source": "International Conference on Machine Learning",
+      "sourceApi": "OpenAlex",
+      "url": "https://proceedings.mlr.press/v306/lu26g.html",
+      "doi": "10.48550/arxiv.2601.10387",
+      "pdfUrl": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lu26g/lu26g.pdf",
+      "keywords": [
+        "Persona",
+        "Adversarial system",
+        "Computer science",
+        "Human–computer interaction",
+        "Variety (cybernetics)",
+        "Adversarial Robustness in Machine Learning",
+        "Ethics and Social Impacts of AI",
+        "Topic Modeling"
+      ],
+      "readTime": "1 min",
+      "citedBy": 268,
+      "qualityScore": 84.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2027-01-01T19:46:30.768794+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -3136,11 +3136,11 @@
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 44,
+      "citedBy": 45,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.073461+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.257664+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -3172,7 +3172,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.940778+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.893454+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -3204,7 +3204,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.941386+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.893792+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -3236,7 +3236,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.072187+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.256930+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -3268,7 +3268,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.572377+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.523029+00:00"
     },
     {
       "id": "openalex-1ebcb56d41d3",
@@ -3296,11 +3296,11 @@
         "Lung Cancer Diagnosis and Treatment"
       ],
       "readTime": "1 min",
-      "citedBy": 28,
+      "citedBy": 29,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.573514+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.524492+00:00"
     },
     {
       "id": "openalex-bb495dcdfd86",
@@ -3328,11 +3328,11 @@
         "Colorectal Cancer Screening and Detection"
       ],
       "readTime": "1 min",
-      "citedBy": 24,
+      "citedBy": 25,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.574472+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.524842+00:00"
     },
     {
       "id": "openalex-3dd652be759c",
@@ -3364,7 +3364,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.575273+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.526043+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -3396,7 +3396,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.073834+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.257854+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -3428,7 +3428,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.572641+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.523304+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -3460,7 +3460,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.941916+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.894104+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -3488,11 +3488,11 @@
         "Academic Writing and Publishing"
       ],
       "readTime": "1 min",
-      "citedBy": 153,
+      "citedBy": 155,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.071865+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.256744+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3524,7 +3524,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.941113+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.893638+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3556,7 +3556,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.945364+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.895848+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3588,7 +3588,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.942439+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.894438+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3620,7 +3620,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.574714+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.525432+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3648,11 +3648,11 @@
         "Genomics and Chromatin Dynamics"
       ],
       "readTime": "1 min",
-      "citedBy": 55,
+      "citedBy": 56,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.072830+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.257287+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3684,7 +3684,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.575580+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.526695+00:00"
     },
     {
       "id": "openalex-3d0d090d179c",
@@ -3716,7 +3716,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-01T06:44:07.946031+00:00"
+      "_retrievedAt": "2027-01-01T19:46:31.896127+00:00"
     }
   ]
 }
