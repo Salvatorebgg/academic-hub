@@ -1,11 +1,43 @@
 {
-  "generatedAt": "2027-01-02T06:00:44.776594+00:00",
+  "generatedAt": "2027-01-02T13:34:52.704987+00:00",
   "total": 116,
   "sources": [
     "RSS",
     "OpenAlex"
   ],
   "papers": [
+    {
+      "id": "rss-70308ec1e361",
+      "discipline": "clinical",
+      "type": "news",
+      "title": "Probiotic helps blood pressure drug work better in preclinical study",
+      "authors": "Medical Xpress",
+      "abstract": "Researchers from the University of Granada (UGR) and the Granada Biomedical Research Institute (ibs.GRANADA) have demonstrated in a preclinical study published in Gut Microbes that a probiotic can enhance the effectiveness of one of the most widely used treatments for high blood pressure in rats without worsening the adverse effects the researchers measured.",
+      "date": "2027-01-02",
+      "year": 2027,
+      "journal": "Medical Xpress",
+      "source": "Medical Xpress",
+      "sourceApi": "RSS",
+      "url": "https://medicalxpress.com/news/2026-12-probiotic-blood-pressure-drug-preclinical.html",
+      "doi": "",
+      "pdfUrl": "",
+      "keywords": [
+        "granada",
+        "probiotic",
+        "blood",
+        "pressure",
+        "preclinical",
+        "researchers",
+        "helps",
+        "drug"
+      ],
+      "readTime": "1 min",
+      "citedBy": 0,
+      "qualityScore": 78.0,
+      "verified": true,
+      "_live": true,
+      "_retrievedAt": "2027-01-02T13:34:52.207046+00:00"
+    },
     {
       "id": "rss-2f58203bb88b",
       "discipline": "clinical",
@@ -36,7 +68,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.186107+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.207264+00:00"
     },
     {
       "id": "rss-f8817c021be0",
@@ -68,7 +100,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.186399+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.207526+00:00"
     },
     {
       "id": "rss-614092e3fae4",
@@ -100,7 +132,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.186613+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.207736+00:00"
     },
     {
       "id": "rss-53e22b10139e",
@@ -132,7 +164,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.186816+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.207954+00:00"
     },
     {
       "id": "rss-a0d0553b4311",
@@ -164,7 +196,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.186989+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.208136+00:00"
     },
     {
       "id": "rss-b1720542e441",
@@ -196,7 +228,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.187201+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.208527+00:00"
     },
     {
       "id": "rss-6b45b2440199",
@@ -228,7 +260,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.187457+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.209016+00:00"
     },
     {
       "id": "rss-f2348b3eba6b",
@@ -260,7 +292,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.187639+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.209315+00:00"
     },
     {
       "id": "rss-66d0c6a01213",
@@ -292,7 +324,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.187819+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.209648+00:00"
     },
     {
       "id": "rss-5674e254a78c",
@@ -324,7 +356,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.187997+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.209928+00:00"
     },
     {
       "id": "rss-ed9ef2d3eb26",
@@ -356,7 +388,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.188180+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.210254+00:00"
     },
     {
       "id": "rss-bd47d6e07cfa",
@@ -388,7 +420,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.188393+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.210511+00:00"
     },
     {
       "id": "rss-02729ed7a236",
@@ -420,39 +452,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.188603+00:00"
-    },
-    {
-      "id": "rss-8dce43f06c28",
-      "discipline": "clinical",
-      "type": "news",
-      "title": "Physical health-related quality of life linked to infection outcomes in patients undergoing hemodialysis",
-      "authors": "Medical Xpress",
-      "abstract": "The physical component summary (PCS) score of the Medical Outcomes Study Short Form 36 questionnaire predicts death from infection and subsequent death after hospitalization for infection among patients undergoing hemodialysis (HD), according to a study published in Kidney Medicine.",
-      "date": "2027-01-02",
-      "year": 2027,
-      "journal": "Medical Xpress",
-      "source": "Medical Xpress",
-      "sourceApi": "RSS",
-      "url": "https://medicalxpress.com/news/2026-12-physical-health-quality-life-linked.html",
-      "doi": "",
-      "pdfUrl": "",
-      "keywords": [
-        "infection",
-        "physical",
-        "outcomes",
-        "patients",
-        "undergoing",
-        "hemodialysis",
-        "death",
-        "health-related"
-      ],
-      "readTime": "1 min",
-      "citedBy": 0,
-      "qualityScore": 78.0,
-      "verified": true,
-      "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.188787+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.210845+00:00"
     },
     {
       "id": "rss-11c46e78aa67",
@@ -484,7 +484,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.279030+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.278057+00:00"
     },
     {
       "id": "rss-de9faf2d5e48",
@@ -516,7 +516,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.279199+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.278331+00:00"
     },
     {
       "id": "rss-914cd7353ec6",
@@ -548,7 +548,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.279388+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.278621+00:00"
     },
     {
       "id": "rss-34f2ccf9009e",
@@ -580,7 +580,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.353062+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.383783+00:00"
     },
     {
       "id": "openalex-3716b34a6272",
@@ -612,7 +612,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.445934+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.308433+00:00"
     },
     {
       "id": "openalex-e8155aa12ec4",
@@ -644,7 +644,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.447638+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.314688+00:00"
     },
     {
       "id": "rss-26db4b49216d",
@@ -676,7 +676,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.279518+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.278916+00:00"
     },
     {
       "id": "rss-b13020ccfdbb",
@@ -708,7 +708,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.279644+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.279097+00:00"
     },
     {
       "id": "openalex-4b9eb50a7ec7",
@@ -736,11 +736,11 @@
         "Environmental Impact and Sustainability"
       ],
       "readTime": "1 min",
-      "citedBy": 425,
+      "citedBy": 428,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.222763+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.644576+00:00"
     },
     {
       "id": "rss-09dbdc4e4608",
@@ -772,7 +772,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.279772+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.279271+00:00"
     },
     {
       "id": "rss-c5c3b187b0b9",
@@ -804,7 +804,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.279918+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.279492+00:00"
     },
     {
       "id": "rss-980945ab9574",
@@ -836,7 +836,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.280055+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.279680+00:00"
     },
     {
       "id": "rss-de051521d7d3",
@@ -868,7 +868,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.280194+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.280716+00:00"
     },
     {
       "id": "rss-9ca6211363d7",
@@ -900,7 +900,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.628432+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.499919+00:00"
     },
     {
       "id": "rss-7064ad2e6ff1",
@@ -932,7 +932,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.280343+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.281130+00:00"
     },
     {
       "id": "rss-763eaef72b1c",
@@ -964,7 +964,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.280471+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.281324+00:00"
     },
     {
       "id": "rss-ae2a9289bf07",
@@ -996,7 +996,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.280600+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.281534+00:00"
     },
     {
       "id": "rss-3273b9be0605",
@@ -1028,7 +1028,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.280742+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.281736+00:00"
     },
     {
       "id": "rss-847d61288330",
@@ -1060,7 +1060,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.280865+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.281909+00:00"
     },
     {
       "id": "rss-b7eccefe0063",
@@ -1092,7 +1092,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.353211+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.383944+00:00"
     },
     {
       "id": "rss-f2cfbcec9bc0",
@@ -1124,7 +1124,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.353384+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.384087+00:00"
     },
     {
       "id": "openalex-666a8e6f3aeb",
@@ -1156,7 +1156,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.448159+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.315284+00:00"
     },
     {
       "id": "openalex-0c2092d51f84",
@@ -1188,7 +1188,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.904292+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.512840+00:00"
     },
     {
       "id": "rss-d8401627f28e",
@@ -1220,7 +1220,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.353515+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.384224+00:00"
     },
     {
       "id": "rss-6911046c35f9",
@@ -1252,7 +1252,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.353641+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.384360+00:00"
     },
     {
       "id": "rss-c0001ac19065",
@@ -1284,7 +1284,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.628658+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.500226+00:00"
     },
     {
       "id": "rss-41c46ba2397e",
@@ -1316,7 +1316,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.629206+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.500976+00:00"
     },
     {
       "id": "rss-a15fd7fa7acd",
@@ -1348,7 +1348,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.353780+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.384544+00:00"
     },
     {
       "id": "openalex-f458c1a85b64",
@@ -1380,7 +1380,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.221494+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.643428+00:00"
     },
     {
       "id": "rss-b0f6398c8ae9",
@@ -1412,7 +1412,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.353912+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.384694+00:00"
     },
     {
       "id": "openalex-7d507d4dcb2f",
@@ -1444,7 +1444,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.222999+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.644820+00:00"
     },
     {
       "id": "openalex-04b6870dfac7",
@@ -1476,7 +1476,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.447902+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.315010+00:00"
     },
     {
       "id": "rss-cb4a75ce97ee",
@@ -1508,7 +1508,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.629378+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.501155+00:00"
     },
     {
       "id": "rss-3ba4d3d6f899",
@@ -1540,7 +1540,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.629512+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.501338+00:00"
     },
     {
       "id": "rss-cd07239d90af",
@@ -1572,7 +1572,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.629887+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.501822+00:00"
     },
     {
       "id": "rss-50300103dc9f",
@@ -1604,7 +1604,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.354049+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.384850+00:00"
     },
     {
       "id": "rss-b457f53fae15",
@@ -1636,7 +1636,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.354173+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.384988+00:00"
     },
     {
       "id": "rss-41ee8331e231",
@@ -1668,7 +1668,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.354317+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.385140+00:00"
     },
     {
       "id": "rss-a3749ea42394",
@@ -1700,7 +1700,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.354460+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.385278+00:00"
     },
     {
       "id": "rss-51f03a1ca352",
@@ -1732,7 +1732,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.354592+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.385438+00:00"
     },
     {
       "id": "rss-718356a403e3",
@@ -1764,7 +1764,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.354717+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.385584+00:00"
     },
     {
       "id": "rss-131cae97c1b1",
@@ -1796,7 +1796,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.354839+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.385721+00:00"
     },
     {
       "id": "openalex-be654df9b090",
@@ -1824,11 +1824,11 @@
         "Gene expression and cancer classification"
       ],
       "readTime": "1 min",
-      "citedBy": 30,
+      "citedBy": 31,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.704893+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.947155+00:00"
     },
     {
       "id": "rss-279aa5b81267",
@@ -1860,7 +1860,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.630069+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.502057+00:00"
     },
     {
       "id": "rss-44aeedfd1d61",
@@ -1892,7 +1892,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.630255+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.502272+00:00"
     },
     {
       "id": "rss-c185f0abc4b4",
@@ -1924,7 +1924,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.630460+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.502570+00:00"
     },
     {
       "id": "openalex-8d1091b566f0",
@@ -1956,7 +1956,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.905371+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.514850+00:00"
     },
     {
       "id": "rss-66972f9c556c",
@@ -1988,7 +1988,7 @@
       "qualityScore": 78.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T06:00:44.630931+00:00"
+      "_retrievedAt": "2027-01-02T13:34:52.503210+00:00"
     },
     {
       "id": "openalex-3cbd583f93c5",
@@ -2020,7 +2020,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.907249+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.518704+00:00"
     },
     {
       "id": "openalex-88c8bbfa038c",
@@ -2052,7 +2052,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.705402+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.947445+00:00"
     },
     {
       "id": "openalex-b11d43e8145b",
@@ -2084,7 +2084,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.710444+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.950297+00:00"
     },
     {
       "id": "openalex-006d5aadaa68",
@@ -2116,7 +2116,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.710696+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.950539+00:00"
     },
     {
       "id": "openalex-66dccd8e1494",
@@ -2148,7 +2148,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.709151+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.949557+00:00"
     },
     {
       "id": "openalex-2f8ba3b4c4c1",
@@ -2180,7 +2180,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.905643+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.515721+00:00"
     },
     {
       "id": "openalex-0b9047ccb233",
@@ -2208,11 +2208,11 @@
         "Information and Cyber Security"
       ],
       "readTime": "2 min",
-      "citedBy": 671,
+      "citedBy": 673,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.221175+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.643108+00:00"
     },
     {
       "id": "openalex-b62e88c6db99",
@@ -2244,7 +2244,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.444405+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.305200+00:00"
     },
     {
       "id": "openalex-c26e7cdc853b",
@@ -2276,7 +2276,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.446493+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.311366+00:00"
     },
     {
       "id": "openalex-1460ec1614d2",
@@ -2308,7 +2308,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.447374+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.313839+00:00"
     },
     {
       "id": "openalex-b76d52d91fce",
@@ -2340,7 +2340,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.446186+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.308969+00:00"
     },
     {
       "id": "openalex-11b5190cd445",
@@ -2372,7 +2372,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.905979+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.516827+00:00"
     },
     {
       "id": "openalex-c377d8711286",
@@ -2404,7 +2404,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.222472+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.644273+00:00"
     },
     {
       "id": "openalex-b9713b9a252a",
@@ -2436,7 +2436,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.446756+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.312449+00:00"
     },
     {
       "id": "openalex-818836e119b0",
@@ -2468,7 +2468,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.907626+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.519087+00:00"
     },
     {
       "id": "openalex-cb3cbda06d84",
@@ -2496,11 +2496,11 @@
         "Explainable Artificial Intelligence (XAI)"
       ],
       "readTime": "1 min",
-      "citedBy": 367,
+      "citedBy": 368,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.223871+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.645669+00:00"
     },
     {
       "id": "openalex-167b6533ff80",
@@ -2532,7 +2532,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.445013+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.306487+00:00"
     },
     {
       "id": "openalex-b6a1a7e57956",
@@ -2564,7 +2564,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.707128+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.948424+00:00"
     },
     {
       "id": "openalex-a364e3e2386e",
@@ -2596,7 +2596,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.708120+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.948969+00:00"
     },
     {
       "id": "openalex-5ab5668168ae",
@@ -2628,7 +2628,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.906254+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.518053+00:00"
     },
     {
       "id": "openalex-8824f3740ac6",
@@ -2660,7 +2660,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.704262+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.946822+00:00"
     },
     {
       "id": "openalex-c9e25d56c4a1",
@@ -2692,7 +2692,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.906566+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.518369+00:00"
     },
     {
       "id": "openalex-84e3fa65288d",
@@ -2720,11 +2720,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 1331,
+      "citedBy": 1334,
       "qualityScore": 88.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.220093+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.642315+00:00"
     },
     {
       "id": "openalex-1e21fd5c8bf0",
@@ -2752,11 +2752,11 @@
         "Bioinformatics and Genomic Networks"
       ],
       "readTime": "1 min",
-      "citedBy": 24,
+      "citedBy": 25,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.447054+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.309621+00:00"
     },
     {
       "id": "openalex-c40eb4a2963d",
@@ -2788,7 +2788,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.903732+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.512224+00:00"
     },
     {
       "id": "openalex-7a98c2b5c551",
@@ -2820,7 +2820,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.710234+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.950171+00:00"
     },
     {
       "id": "openalex-6922debe8e46",
@@ -2852,7 +2852,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.904973+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.513631+00:00"
     },
     {
       "id": "openalex-f5dc3633b103",
@@ -2880,11 +2880,11 @@
         "Mathematics, Computing, and Information Processing"
       ],
       "readTime": "1 min",
-      "citedBy": 275,
+      "citedBy": 276,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.224802+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.646571+00:00"
     },
     {
       "id": "openalex-498f632ef884",
@@ -2912,11 +2912,11 @@
         "Domain Adaptation and Few-Shot Learning"
       ],
       "readTime": "1 min",
-      "citedBy": 925,
+      "citedBy": 926,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.220653+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.642676+00:00"
     },
     {
       "id": "openalex-b66f3320b823",
@@ -2944,11 +2944,11 @@
         "Software Engineering Research"
       ],
       "readTime": "1 min",
-      "citedBy": 613,
+      "citedBy": 615,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.221806+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.643735+00:00"
     },
     {
       "id": "openalex-7b34ae166f70",
@@ -2980,7 +2980,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.222154+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.643989+00:00"
     },
     {
       "id": "openalex-a599a7711a7a",
@@ -3008,11 +3008,11 @@
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 396,
+      "citedBy": 398,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.223280+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.645105+00:00"
     },
     {
       "id": "openalex-e0ef974b405d",
@@ -3044,7 +3044,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.223602+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.645402+00:00"
     },
     {
       "id": "openalex-61f534b0474a",
@@ -3072,11 +3072,11 @@
         "Neural Networks and Applications"
       ],
       "readTime": "1 min",
-      "citedBy": 364,
+      "citedBy": 366,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.224138+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.645938+00:00"
     },
     {
       "id": "openalex-d7c355c004f5",
@@ -3104,11 +3104,11 @@
         "AI-based Problem Solving and Planning"
       ],
       "readTime": "1 min",
-      "citedBy": 314,
+      "citedBy": 315,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.224487+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.646236+00:00"
     },
     {
       "id": "openalex-d74f8c648099",
@@ -3136,11 +3136,11 @@
         "Topic Modeling"
       ],
       "readTime": "1 min",
-      "citedBy": 268,
+      "citedBy": 270,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.225118+00:00"
+      "_retrievedAt": "2027-01-02T13:34:47.646897+00:00"
     },
     {
       "id": "openalex-028e2853b852",
@@ -3172,7 +3172,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.445349+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.307164+00:00"
     },
     {
       "id": "openalex-1331590492a4",
@@ -3204,7 +3204,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.902881+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.511323+00:00"
     },
     {
       "id": "openalex-6a1f2ec1945a",
@@ -3236,7 +3236,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.903487+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.511966+00:00"
     },
     {
       "id": "openalex-4017ee65ef38",
@@ -3264,11 +3264,11 @@
         "Research, Science, and Academia"
       ],
       "readTime": "1 min",
-      "citedBy": 133,
+      "citedBy": 134,
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.444033+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.304443+00:00"
     },
     {
       "id": "openalex-181683777d7b",
@@ -3300,7 +3300,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.703370+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.946269+00:00"
     },
     {
       "id": "openalex-1ebcb56d41d3",
@@ -3332,7 +3332,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.705962+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.947769+00:00"
     },
     {
       "id": "openalex-bb495dcdfd86",
@@ -3364,7 +3364,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.706596+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.948119+00:00"
     },
     {
       "id": "openalex-3dd652be759c",
@@ -3396,7 +3396,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.708689+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.949278+00:00"
     },
     {
       "id": "openalex-690473c763d8",
@@ -3428,7 +3428,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.445695+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.307896+00:00"
     },
     {
       "id": "openalex-4b0e33566f22",
@@ -3460,7 +3460,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.703839+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.946568+00:00"
     },
     {
       "id": "openalex-e5cdcbb9f282",
@@ -3488,11 +3488,11 @@
         "Software Engineering Research"
       ],
       "readTime": "1 min",
-      "citedBy": 26,
+      "citedBy": 27,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.904034+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.512567+00:00"
     },
     {
       "id": "openalex-cd41132c9d18",
@@ -3524,7 +3524,7 @@
       "qualityScore": 84.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.443714+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.303749+00:00"
     },
     {
       "id": "openalex-014e44b613fc",
@@ -3556,7 +3556,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.903193+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.511678+00:00"
     },
     {
       "id": "openalex-0b799e38faca",
@@ -3584,11 +3584,11 @@
         "Urban Heat Island Mitigation"
       ],
       "readTime": "1 min",
-      "citedBy": 12,
+      "citedBy": 13,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.906955+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.517734+00:00"
     },
     {
       "id": "openalex-021b339d4b20",
@@ -3620,7 +3620,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.904569+00:00"
+      "_retrievedAt": "2027-01-02T13:34:49.513097+00:00"
     },
     {
       "id": "openalex-8391e68a705c",
@@ -3652,7 +3652,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.707635+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.948683+00:00"
     },
     {
       "id": "openalex-bb23e4ef92cf",
@@ -3680,11 +3680,11 @@
         "Genomics and Chromatin Dynamics"
       ],
       "readTime": "1 min",
-      "citedBy": 56,
+      "citedBy": 57,
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.444699+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.305826+00:00"
     },
     {
       "id": "openalex-ca255fd3798b",
@@ -3716,7 +3716,7 @@
       "qualityScore": 80.0,
       "verified": true,
       "_live": true,
-      "_retrievedAt": "2027-01-02T05:59:34.709765+00:00"
+      "_retrievedAt": "2027-01-02T13:34:48.949896+00:00"
     }
   ]
 }
